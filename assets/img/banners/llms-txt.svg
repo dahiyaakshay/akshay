@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Five crawlers passing straight over an llms.txt file to reach the site, while one coding agent diverts to read it" xmlns:c2pa="http://c2pa.org/manifest">
+  <style>
+    svg{--ground:#FAFAFA;--surface:#ECECEC;--line:#DBDBDB;--ink:#0E0E10;
+        --quiet:#BDBDBD;--label:#6E6E73;--sage:#697261;--sage-soft:#E7EAE4;--cycle:8s}
+    @media (prefers-color-scheme: dark){
+      svg{--ground:#141417;--surface:#1F1F24;--line:#2B2B32;--ink:#E8E8EA;
+          --quiet:#4A4A52;--label:#9A9AA2;--sage:#96A08D;--sage-soft:#262B24}
+    }
+    .on{opacity:0;animation:beat var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat{0%{opacity:0}3%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+    .on2{opacity:0;animation:beat2 var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat2{0%{opacity:0}4%{opacity:1}46%{opacity:1}50%{opacity:0}100%{opacity:0}}
+    .on6{opacity:0;animation:beat6 var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat6{0%{opacity:0}2%{opacity:1}15%{opacity:1}17%{opacity:0}100%{opacity:0}}
+    .halo{opacity:0;transform-box:fill-box;transform-origin:center;
+          animation:halo var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes halo{0%{opacity:0;transform:scale(.72)}3%{opacity:.18;transform:scale(1)}
+      22%{opacity:.18;transform:scale(1)}25%{opacity:0;transform:scale(1.25)}100%{opacity:0;transform:scale(.72)}}
+    .ping{transform-box:fill-box;transform-origin:center;opacity:0;
+          animation:ping calc(var(--cycle)/4) ease-out infinite}
+    @keyframes ping{0%{opacity:.5;transform:scale(.5)}70%{opacity:0;transform:scale(1.9)}100%{opacity:0;transform:scale(1.9)}}
+    .run{opacity:0;animation:run var(--cycle) cubic-bezier(.4,0,.5,1) infinite;animation-delay:var(--d,0s)}
+    @keyframes run{0%{opacity:0;transform:translateX(0)}4%{opacity:1}
+      40%{opacity:1;transform:translateX(var(--travel,200px))}
+      48%{opacity:0;transform:translateX(var(--travel,200px))}100%{opacity:0;transform:translateX(var(--travel,200px))}}
+    .grow{transform-box:fill-box;transform-origin:left center;
+          animation:grow var(--cycle) cubic-bezier(.22,.8,.3,1) infinite;animation-delay:var(--d,0s)}
+    @keyframes grow{0%{transform:scaleX(0)}10%{transform:scaleX(1)}80%{transform:scaleX(1)}92%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+    .scan{animation:scan var(--cycle) cubic-bezier(.5,0,.5,1) infinite}
+    @keyframes scan{0%{opacity:0;transform:translateY(0)}6%{opacity:1}
+      60%{opacity:1;transform:translateY(var(--sweep,240px))}
+      70%{opacity:0;transform:translateY(var(--sweep,240px))}100%{opacity:0;transform:translateY(0)}}
+    @media (prefers-reduced-motion: reduce){
+      .on,.on2,.on6,.halo,.ping,.run,.grow,.scan{animation:none}
+      .still{opacity:1}.halo.still{opacity:.18}.grow{transform:none}
+    }
+  </style>
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="166" y="118" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">CRAWLERS</text>
+      
+      <text x="152" y="152" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Googlebot</text>
+      <line x1="166" y1="148" x2="690" y2="148" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <g class="run" style="--d: 0.00s; --travel: 512px">
+        <circle cx="172" cy="148" r="5" fill="var(--quiet)"/>
+      </g>
+      <text x="152" y="194" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">GPTBot</text>
+      <line x1="166" y1="190" x2="690" y2="190" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <g class="run" style="--d: 0.46s; --travel: 512px">
+        <circle cx="172" cy="190" r="5" fill="var(--quiet)"/>
+      </g>
+      <text x="152" y="236" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">ClaudeBot</text>
+      <line x1="166" y1="232" x2="690" y2="232" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <g class="run" style="--d: 0.92s; --travel: 512px">
+        <circle cx="172" cy="232" r="5" fill="var(--quiet)"/>
+      </g>
+      <text x="152" y="278" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">PerplexityBot</text>
+      <line x1="166" y1="274" x2="690" y2="274" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <g class="run" style="--d: 1.38s; --travel: 512px">
+        <circle cx="172" cy="274" r="5" fill="var(--quiet)"/>
+      </g>
+      <text x="152" y="320" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Bingbot</text>
+      <line x1="166" y1="316" x2="690" y2="316" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <g class="run" style="--d: 1.84s; --travel: 512px">
+        <circle cx="172" cy="316" r="5" fill="var(--quiet)"/>
+      </g>
+
+      <rect x="392" y="118" width="96" height="266" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4" stroke-dasharray="5 5"/>
+      <text x="440" y="142" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="middle" font-family="Inter, sans-serif">/llms.txt</text>
+      <g fill="var(--quiet)" opacity="0.45">
+        <rect x="410" y="166" width="60" height="5" rx="2.5"/>
+        <rect x="410" y="180" width="44" height="5" rx="2.5"/>
+        <rect x="410" y="194" width="54" height="5" rx="2.5"/>
+      </g>
+      <text x="440" y="370" font-size="16.2" font-weight="400" fill="var(--label)" text-anchor="middle" font-family="Inter, sans-serif">ignored</text>
+
+      <text x="152" y="376" font-size="19.4" font-weight="400" fill="var(--sage)" text-anchor="end" font-family="Inter, sans-serif">Coding agent</text>
+      <path d="M166 372 C 300 372, 330 250, 392 250" fill="none" stroke="var(--quiet)" stroke-width="1.3" stroke-dasharray="3 5" opacity="0.6"/>
+      <g class="on2 still" style="--d: 0s">
+        <path d="M166 372 C 300 372, 330 250, 392 250" fill="none" stroke="var(--sage)" stroke-width="1.9"/>
+        <rect x="392" y="118" width="96" height="266" rx="8" fill="var(--sage)" opacity="0.14"/>
+        <rect x="392" y="118" width="96" height="266" rx="8" fill="none" stroke="var(--sage)" stroke-width="1.8"/>
+        <circle cx="392" cy="250" r="6" fill="var(--sage)"/>
+      </g>
+
+      <rect x="610" y="196" width="134" height="108" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <text x="677" y="190" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="middle" font-family="Inter, sans-serif" letter-spacing="0.07em">THE SITE</text>
+      <g fill="var(--quiet)" opacity="0.6">
+        <rect x="628" y="222" width="90" height="5" rx="2.5"/>
+        <rect x="628" y="238" width="70" height="5" rx="2.5"/>
+        <rect x="628" y="254" width="82" height="5" rx="2.5"/>
+      </g>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">No confirmed effect, outside one real use case</text>
+
+    </g>
+  
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjOTNlYjBhNi03ZjFmLTQ3MzAtYTBkZC1lNjNmNDQ3MzZmMmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI+RxtOI+qI1lQjQG3BKEfQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZDYxZjVkMi0xY2RjLTQ4ODgtYjI1NC1mNTMzMmZiZjkxYTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKmLNpLHqCXQ5IR0Kj+W5NAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggf1XGie656sN8jqZMAJcVsIdJprLHXxAHgpO2MHiecSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaN/245VvrsBV2k9c7hvTLbAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM7IN64TLoNtKuf8p00RBa77oj7tSSWdHGRBhYrHFhSDZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR3uZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM5M2ViMGE2LTdmMWYtNDczMC1hMGRkLWU2M2Y0NDczNmYyYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU3MDg4MGYyLTExYzMtNDlmZS05ZmJiLWZmNzNmMDA1MTg3YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCB/VcaJ7rnqw3yOpkwAlxWwh0mmssdfEAeCk7YweJ5xKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMgJMSEjGYq6cmCucc++6p5kl3rhEmwOHZW0li+yN87iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2EyoR3u1lQvReZIBbVQclg5nHWY9E6gKxbcK7uKuw/R0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCt7etDayt+LK+3Nv4aOANHSm7lOGqf/N2xSBfnKdwzNXGul5rEuD2NlCvkJgxgMa8HmCVBbS1J+ItErzuB1bMQ=</c2pa:manifest></metadata></svg>

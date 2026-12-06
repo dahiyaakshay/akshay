@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A scan moves down a page while a bar chart shows retrieval probability falling from 88 percent at the introduction to 26 percent at the conclusion" xmlns:c2pa="http://c2pa.org/manifest">
+  <style>
+    svg{--ground:#FAFAFA;--surface:#ECECEC;--line:#DBDBDB;--ink:#0E0E10;
+        --quiet:#BDBDBD;--label:#6E6E73;--sage:#697261;--sage-soft:#E7EAE4;--cycle:8s}
+    @media (prefers-color-scheme: dark){
+      svg{--ground:#141417;--surface:#1F1F24;--line:#2B2B32;--ink:#E8E8EA;
+          --quiet:#4A4A52;--label:#9A9AA2;--sage:#96A08D;--sage-soft:#262B24}
+    }
+    .on{opacity:0;animation:beat var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat{0%{opacity:0}3%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+    .on2{opacity:0;animation:beat2 var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat2{0%{opacity:0}4%{opacity:1}46%{opacity:1}50%{opacity:0}100%{opacity:0}}
+    .on6{opacity:0;animation:beat6 var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat6{0%{opacity:0}2%{opacity:1}15%{opacity:1}17%{opacity:0}100%{opacity:0}}
+    .halo{opacity:0;transform-box:fill-box;transform-origin:center;
+          animation:halo var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes halo{0%{opacity:0;transform:scale(.72)}3%{opacity:.18;transform:scale(1)}
+      22%{opacity:.18;transform:scale(1)}25%{opacity:0;transform:scale(1.25)}100%{opacity:0;transform:scale(.72)}}
+    .ping{transform-box:fill-box;transform-origin:center;opacity:0;
+          animation:ping calc(var(--cycle)/4) ease-out infinite}
+    @keyframes ping{0%{opacity:.5;transform:scale(.5)}70%{opacity:0;transform:scale(1.9)}100%{opacity:0;transform:scale(1.9)}}
+    .run{opacity:0;animation:run var(--cycle) cubic-bezier(.4,0,.5,1) infinite;animation-delay:var(--d,0s)}
+    @keyframes run{0%{opacity:0;transform:translateX(0)}4%{opacity:1}
+      40%{opacity:1;transform:translateX(var(--travel,200px))}
+      48%{opacity:0;transform:translateX(var(--travel,200px))}100%{opacity:0;transform:translateX(var(--travel,200px))}}
+    .grow{transform-box:fill-box;transform-origin:left center;
+          animation:grow var(--cycle) cubic-bezier(.22,.8,.3,1) infinite;animation-delay:var(--d,0s)}
+    @keyframes grow{0%{transform:scaleX(0)}10%{transform:scaleX(1)}80%{transform:scaleX(1)}92%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+    .scan{animation:scan var(--cycle) cubic-bezier(.5,0,.5,1) infinite}
+    @keyframes scan{0%{opacity:0;transform:translateY(0)}6%{opacity:1}
+      60%{opacity:1;transform:translateY(var(--sweep,240px))}
+      70%{opacity:0;transform:translateY(var(--sweep,240px))}100%{opacity:0;transform:translateY(0)}}
+    @media (prefers-reduced-motion: reduce){
+      .on,.on2,.on6,.halo,.ping,.run,.grow,.scan{animation:none}
+      .still{opacity:1}.halo.still{opacity:.18}.grow{transform:none}
+    }
+  </style>
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="56" y="96" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">ONE PAGE</text>
+      <g filter="url(#cast)"><rect x="56" y="116" width="172" height="272" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+<path d="M56 124a8 8 0 0 1 8-8h156a8 8 0 0 1 8 8v16H56z" fill="var(--sage-soft)"/>
+<g fill="var(--quiet)">
+<rect x="74" y="170" width="128" height="4.5" rx="2.25"/>
+<rect x="74" y="182" width="112" height="4.5" rx="2.25"/>
+<rect x="74" y="194" width="124" height="4.5" rx="2.25"/>
+<rect x="74" y="224" width="96" height="4.5" rx="2.25"/>
+<rect x="74" y="236" width="128" height="4.5" rx="2.25"/>
+<rect x="74" y="248" width="116" height="4.5" rx="2.25"/>
+<rect x="74" y="278" width="124" height="4.5" rx="2.25"/>
+<rect x="74" y="290" width="104" height="4.5" rx="2.25"/>
+<rect x="74" y="328" width="118" height="4.5" rx="2.25"/>
+<rect x="74" y="340" width="92" height="4.5" rx="2.25"/>
+</g></g>
+      <g class="scan" style="--sweep: 240px">
+        <rect x="56" y="128" width="172" height="26" fill="var(--sage)" opacity="0.2"/>
+        <line x1="56" y1="128" x2="228" y2="128" stroke="var(--sage)" stroke-width="1.6"/>
+      </g>
+      <g stroke="var(--sage)" fill="none" stroke-width="1.5"><path d="M248 250 L292 250"/><path d="M285 245 L292 250 L285 255"/></g>
+      <text x="392" y="96" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">RETRIEVAL PROBABILITY</text>
+      
+      <g>
+        <rect x="392" y="116" width="300" height="32" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="grow" style="--d: 0.0s" x="392" y="116" width="264" height="32" rx="6" fill="var(--sage)" opacity="0.91"/>
+        <text x="384" y="137" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Introduction</text>
+        <text x="704" y="137" font-size="21.1" font-weight="500" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">88%</text>
+      </g>
+      <g>
+        <rect x="392" y="162" width="300" height="32" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="grow" style="--d: 0.18s" x="392" y="162" width="219" height="32" rx="6" fill="var(--sage)" opacity="0.80"/>
+        <text x="384" y="183" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">First H2</text>
+        <text x="704" y="183" font-size="21.1" font-weight="500" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">73%</text>
+      </g>
+      <g>
+        <rect x="392" y="208" width="300" height="32" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="grow" style="--d: 0.36s" x="392" y="208" width="183" height="32" rx="6" fill="var(--sage)" opacity="0.71"/>
+        <text x="384" y="229" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif" letter-spacing="0.07em">FAQ</text>
+        <text x="704" y="229" font-size="21.1" font-weight="500" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">61%</text>
+      </g>
+      <g>
+        <rect x="392" y="254" width="300" height="32" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="grow" style="--d: 0.54s" x="392" y="254" width="93" height="32" rx="6" fill="var(--sage)" opacity="0.48"/>
+        <text x="384" y="275" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Table</text>
+        <text x="704" y="275" font-size="21.1" font-weight="500" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">31%</text>
+      </g>
+      <g>
+        <rect x="392" y="300" width="300" height="32" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="grow" style="--d: 0.72s" x="392" y="300" width="87" height="32" rx="6" fill="var(--sage)" opacity="0.47"/>
+        <text x="384" y="321" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Middle body</text>
+        <text x="704" y="321" font-size="21.1" font-weight="500" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">29%</text>
+      </g>
+      <g>
+        <rect x="392" y="346" width="300" height="32" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="grow" style="--d: 0.8999999999999999s" x="392" y="346" width="78" height="32" rx="6" fill="var(--sage)" opacity="0.45"/>
+        <text x="384" y="367" font-size="19.4" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Conclusion</text>
+        <text x="704" y="367" font-size="21.1" font-weight="500" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">26%</text>
+      </g>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">A fact at the top is 3.4x more likely to be retrieved</text>
+
+    </g>
+  
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNDYxY2ViMi00ZTA0LTRkNGQtODJlMy0xNTJmOWVlYjYzY2QAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHloijP1cTk678eLkdqHvRMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5ZTM0ODg2Yi1lMDI1LTRmNjAtYThkOC0yY2I0NjQ2YjQ0YmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNokSMiMTuC6DseFSsJKWgGuQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggq7mq0+Rr57UTqLdnqw78hPz6Mg6wazUa2J3Tl0mUWgakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDqwfXTM3D827nY5bJrVfvIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILYWI9XaEOd+LwJf4EnjqwYtnQyS6xZMZkJYmajgaeGHZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSHvZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE0NjFjZWIyLTRlMDQtNGQ0ZC04MmUzLTE1MmY5ZWViNjNjZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmVjODlhMjFhLTA3MDktNDY0ZS1iM2Q4LTYzYzFjMGY0NzIwMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCruarT5GvntROot2erDvyE/PoyDrBrNRrYndOXSZRaBqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJNU8dGaJv+4tzYgBDw8m1CEn/qcrfIRww8WiyDlzZs+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggKr8vsaInxIW5MD3duVWfRJgU3h3XNnOA37L34aSozOh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQP1XL8ys+8Nwt0UxNsG7QHyBk81+/Am7JVvJOSv8tOP8niV0wX61vWGtR7ZeKOUM9kAS0LY/2MZujjHL3fHbUvw=</c2pa:manifest></metadata></svg>

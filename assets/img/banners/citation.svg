@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ten searches reaching an AI answer, with only three continuing to the site, while every one of them passes through the citation" xmlns:c2pa="http://c2pa.org/manifest">
+  <style>
+    svg{--ground:#FAFAFA;--surface:#ECECEC;--line:#DBDBDB;--ink:#0E0E10;
+        --quiet:#BDBDBD;--label:#6E6E73;--sage:#697261;--sage-soft:#E7EAE4;--cycle:8s}
+    @media (prefers-color-scheme: dark){
+      svg{--ground:#141417;--surface:#1F1F24;--line:#2B2B32;--ink:#E8E8EA;
+          --quiet:#4A4A52;--label:#9A9AA2;--sage:#96A08D;--sage-soft:#262B24}
+    }
+    .on{opacity:0;animation:beat var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat{0%{opacity:0}3%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+    .on2{opacity:0;animation:beat2 var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat2{0%{opacity:0}4%{opacity:1}46%{opacity:1}50%{opacity:0}100%{opacity:0}}
+    .on6{opacity:0;animation:beat6 var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes beat6{0%{opacity:0}2%{opacity:1}15%{opacity:1}17%{opacity:0}100%{opacity:0}}
+    .halo{opacity:0;transform-box:fill-box;transform-origin:center;
+          animation:halo var(--cycle) linear infinite;animation-delay:var(--d,0s)}
+    @keyframes halo{0%{opacity:0;transform:scale(.72)}3%{opacity:.18;transform:scale(1)}
+      22%{opacity:.18;transform:scale(1)}25%{opacity:0;transform:scale(1.25)}100%{opacity:0;transform:scale(.72)}}
+    .ping{transform-box:fill-box;transform-origin:center;opacity:0;
+          animation:ping calc(var(--cycle)/4) ease-out infinite}
+    @keyframes ping{0%{opacity:.5;transform:scale(.5)}70%{opacity:0;transform:scale(1.9)}100%{opacity:0;transform:scale(1.9)}}
+    .run{opacity:0;animation:run var(--cycle) cubic-bezier(.4,0,.5,1) infinite;animation-delay:var(--d,0s)}
+    @keyframes run{0%{opacity:0;transform:translateX(0)}4%{opacity:1}
+      40%{opacity:1;transform:translateX(var(--travel,200px))}
+      48%{opacity:0;transform:translateX(var(--travel,200px))}100%{opacity:0;transform:translateX(var(--travel,200px))}}
+    .grow{transform-box:fill-box;transform-origin:left center;
+          animation:grow var(--cycle) cubic-bezier(.22,.8,.3,1) infinite;animation-delay:var(--d,0s)}
+    @keyframes grow{0%{transform:scaleX(0)}10%{transform:scaleX(1)}80%{transform:scaleX(1)}92%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+    .scan{animation:scan var(--cycle) cubic-bezier(.5,0,.5,1) infinite}
+    @keyframes scan{0%{opacity:0;transform:translateY(0)}6%{opacity:1}
+      60%{opacity:1;transform:translateY(var(--sweep,240px))}
+      70%{opacity:0;transform:translateY(var(--sweep,240px))}100%{opacity:0;transform:translateY(0)}}
+    @media (prefers-reduced-motion: reduce){
+      .on,.on2,.on6,.halo,.ping,.run,.grow,.scan{animation:none}
+      .still{opacity:1}.halo.still{opacity:.18}.grow{transform:none}
+    }
+  </style>
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="120" y="110" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="middle" font-family="Inter, sans-serif" letter-spacing="0.07em">SEARCHES</text>
+      <text x="330" y="110" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="middle" font-family="Inter, sans-serif" letter-spacing="0.07em">AI ANSWER</text>
+      <text x="600" y="110" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="middle" font-family="Inter, sans-serif" letter-spacing="0.07em">YOUR SITE</text>
+      <rect x="300" y="124" width="60" height="264" rx="8" fill="var(--sage-soft)" stroke="var(--sage)" stroke-width="1.3"/>
+      <rect x="560" y="124" width="80" height="264" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      
+      <circle cx="120" cy="140" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="140" x2="320" y2="140" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="140" x2="420" y2="140" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.35"/>
+      <g class="run" style="--d: 0.00s; --travel: 200px">
+        <circle cx="130" cy="140" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="164" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="164" x2="320" y2="164" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="164" x2="420" y2="164" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.35"/>
+      <g class="run" style="--d: 0.42s; --travel: 200px">
+        <circle cx="130" cy="164" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="188" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="188" x2="320" y2="188" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="188" x2="560" y2="188" stroke="var(--sage)" stroke-width="1.4"/>
+      <g class="run" style="--d: 0.84s; --travel: 430px">
+        <circle cx="130" cy="188" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="212" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="212" x2="320" y2="212" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="212" x2="420" y2="212" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.35"/>
+      <g class="run" style="--d: 1.26s; --travel: 200px">
+        <circle cx="130" cy="212" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="236" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="236" x2="320" y2="236" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="236" x2="420" y2="236" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.35"/>
+      <g class="run" style="--d: 1.68s; --travel: 200px">
+        <circle cx="130" cy="236" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="260" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="260" x2="320" y2="260" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="260" x2="560" y2="260" stroke="var(--sage)" stroke-width="1.4"/>
+      <g class="run" style="--d: 2.10s; --travel: 430px">
+        <circle cx="130" cy="260" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="284" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="284" x2="320" y2="284" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="284" x2="420" y2="284" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.35"/>
+      <g class="run" style="--d: 2.52s; --travel: 200px">
+        <circle cx="130" cy="284" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="308" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="308" x2="320" y2="308" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="308" x2="420" y2="308" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.35"/>
+      <g class="run" style="--d: 2.94s; --travel: 200px">
+        <circle cx="130" cy="308" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="332" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="332" x2="320" y2="332" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="332" x2="560" y2="332" stroke="var(--sage)" stroke-width="1.4"/>
+      <g class="run" style="--d: 3.36s; --travel: 430px">
+        <circle cx="130" cy="332" r="4.5" fill="var(--sage)"/>
+      </g>
+      <circle cx="120" cy="356" r="5" fill="var(--quiet)"/>
+      <line x1="130" y1="356" x2="320" y2="356" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+      <line x1="340" y1="356" x2="420" y2="356" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.35"/>
+      <g class="run" style="--d: 3.78s; --travel: 200px">
+        <circle cx="130" cy="356" r="4.5" fill="var(--sage)"/>
+      </g>
+      <g fill="var(--quiet)" opacity="0.6">
+        <rect x="578" y="152" width="44" height="5" rx="2.5"/>
+        <rect x="578" y="166" width="36" height="5" rx="2.5"/>
+      </g>
+      <text x="300" y="416" font-size="18.6" font-weight="400" fill="var(--sage)" text-anchor="start" font-family="Inter, sans-serif">every search is cited here</text>
+      <text x="560" y="416" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">3 of 10 arrive</text>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Two thirds of searches end without a click</text>
+
+    </g>
+  
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowYzg3NjlkMy0xNTkxLTQxNmQtYWM2ZS02NTcwZWI4MzJiZTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBlVtBcJ/2haCGgMvzYNFFUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4NTM2MTdmZS0yNDQ2LTRkNmMtYmE3MS02OTA5OGZiZTljMzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNobP+DhOp4qm/9Hu8RtBXOkQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggRVwzID4WhejFNOuN7cieVWESgO6GrsW7V0F2AEWdQzykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGep3Y7hVJpJFMPlw/tOcI8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKl+R7AAQvYRWt+LtOwVE1erWCraCXHizvphO6Av2D5AZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSOuZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjBjODc2OWQzLTE1OTEtNDE2ZC1hYzZlLTY1NzBlYjgzMmJlMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFjNGNmMjU4LTI1YjgtNGIyZi04N2Y4LWEwMzRiOGI1MWE4MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBFXDMgPhaF6MU0643tyJ5VYRKA7oauxbtXQXYARZ1DPKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggew0/m+YQHj7YSe55+36garkLHWHMBOhRb98cxqpGsPWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGaFhlA+4/LeRCf085SbA6q/SFwlb4ABgg58dNQDdpY90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMY0ZJ9Zbzrb+UmR8H46PXzibq3wdbr59Q37KxHzKyWOVFzRutn6elUKpdDcoJlKy+QOk75F/ZGdjESOH80+5Ec=</c2pa:manifest></metadata></svg>
