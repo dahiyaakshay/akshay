@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entity Clarity Beats Keyword Density · Akshay Dahiya</title>
+<meta name="description" content="Why modern retrieval treats language as references to things rather than strings of words, and what that changes about how content should be written.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Akshay Dahiya">
+<meta name="theme-color" content="#E8E8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Akshay Dahiya">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html">
+<meta property="og:title" content="Entity Clarity Beats Keyword Density · Akshay Dahiya">
+<meta property="og:description" content="Why modern retrieval treats language as references to things rather than strings of words, and what that changes about how content should be written.">
+<meta property="og:image" content="https://akshaydahiya.site/assets/img/og/blog-entity-clarity-beats-keyword-density.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Entity Clarity Beats Keyword Density in Retrieval Scoring — akshaydahiya.site">
+<meta property="article:published_time" content="2026-04-28">
+<meta property="article:modified_time" content="2026-04-28">
+<meta property="article:author" content="Akshay Dahiya">
+<meta property="article:section" content="Writing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Entity Clarity Beats Keyword Density · Akshay Dahiya">
+<meta name="twitter:description" content="Why modern retrieval treats language as references to things rather than strings of words, and what that changes about how content should be written.">
+<meta name="twitter:image" content="https://akshaydahiya.site/assets/img/og/blog-entity-clarity-beats-keyword-density.png">
+<meta name="twitter:image:alt" content="Entity Clarity Beats Keyword Density in Retrieval Scoring — akshaydahiya.site">
+<link rel="alternate" type="application/xml" href="https://akshaydahiya.site/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/plain" href="https://akshaydahiya.site/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akshaydahiya.site/#website","url":"https://akshaydahiya.site/","name":"Akshay Dahiya","inLanguage":"en","description":"SEO, GEO, website development and the products behind them.","publisher":{"@id":"https://akshaydahiya.site/#akshay"}},{"@type":"Person","@id":"https://akshaydahiya.site/#akshay","name":"Akshay Dahiya","url":"https://akshaydahiya.site/","image":"https://akshaydahiya.site/assets/img/avatar.jpg","jobTitle":"SEO, GEO and web developer","sameAs":["https://www.linkedin.com/in/akshay-dahiya/","https://github.com/dahiyaakshay"]},{"@type":"WebPage","@id":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html#webpage","url":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html","name":"Entity Clarity Beats Keyword Density · Akshay Dahiya","description":"Why modern retrieval treats language as references to things rather than strings of words, and what that changes about how content should be written.","inLanguage":"en","isPartOf":{"@id":"https://akshaydahiya.site/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-entity-clarity-beats-keyword-density.png","width":1200,"height":630},"breadcrumb":{"@id":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html#breadcrumb"}},{"@type":"BlogPosting","@id":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html#article","isPartOf":{"@id":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html#webpage"},"mainEntityOfPage":{"@id":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html#webpage"},"headline":"Entity Clarity Beats Keyword Density in Retrieval Scoring","name":"Entity Clarity Beats Keyword Density in Retrieval Scoring","description":"Why modern retrieval treats language as references to things rather than strings of words, and what that changes about how content should be written.","url":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-entity-clarity-beats-keyword-density.png","width":1200,"height":630},"author":{"@id":"https://akshaydahiya.site/#akshay"},"publisher":{"@id":"https://akshaydahiya.site/#akshay"},"datePublished":"2026-04-28","dateModified":"2026-04-28","articleSection":"Retrieval","wordCount":4344,"timeRequired":"PT21M"},{"@type":"BreadcrumbList","@id":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akshaydahiya.site/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://akshaydahiya.site/blog.html"},{"@type":"ListItem","position":3,"name":"Entity Clarity Beats Keyword Density in Retrieval Scoring","item":"https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="topbar__brand" href="index.html">
+    <img src="assets/img/avatar.jpg" alt="" width="28" height="28">
+    <span>Akshay Dahiya</span>
+  </a>
+  <div class="topbar__actions">
+    <button class="icon-btn" id="themeToggleMobile" type="button" aria-label="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <button class="icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar__top">
+
+    <div class="panel card">
+      <div class="profile">
+        <img class="profile__avatar" src="assets/img/avatar.jpg" alt="Akshay Dahiya" width="34" height="34">
+        <span class="profile__text">
+          <span class="profile__name">Akshay Dahiya</span>
+          <span class="profile__role">SEO, GEO, web &amp; product</span>
+        </span>
+      </div>
+      <p class="band status"><span class="status__dot" aria-hidden="true"></span>Available for work</p>
+    </div>
+
+    <nav class="panel card" aria-label="Main">
+      <p class="band">Main</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/></svg>Home</a></li>
+        <li><a class="nav__link" href="about.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>About</a></li>
+        <li><a class="nav__link" href="work.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.4"/><rect x="13" y="4" width="7" height="7" rx="1.4"/><rect x="4" y="13" width="7" height="7" rx="1.4"/><rect x="13" y="13" width="7" height="7" rx="1.4"/></svg>Work</a></li>
+        <li><a class="nav__link" href="research.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.5 3.5v6L5.6 18.3A2 2 0 0 0 7.4 21.3h9.2a2 2 0 0 0 1.8-3L13.5 9.5v-6"/><path d="M8 15h8"/></svg>Research</a></li>
+        <li><a class="nav__link" href="approach.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2.2 4.8L8 16l2.2-4.8z"/></svg>Approach</a></li>
+        <li><a class="nav__link is-active" href="blog.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 4.5 20 7l-9.5 9.5L7 17.5l1-3.5z"/><path d="M4 20h7"/></svg>Blog</a></li>
+        <li><a class="nav__link" href="interactive.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.1"/><circle cx="6" cy="17" r="2.1"/><circle cx="18" cy="12" r="2.5"/><path d="M8.1 8.1 15.6 11M8.1 15.9 15.6 13"/></svg>Interactive</a></li>
+      </ul>
+    </nav>
+
+    <nav class="panel card" aria-label="Connect">
+      <p class="band">Connect</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>Contact</a></li>
+        <li><a class="nav__link" href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg>LinkedIn
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        <li><a class="nav__link" href="https://github.com/dahiyaakshay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg>GitHub
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="sidebar__bottom">
+    <div class="panel card">
+      <div class="band theme-row">
+        <span>Appearance</span>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+          <button type="button" class="theme-switch__btn is-on" data-theme-set="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="tools">
+        <button class="search-trigger" id="searchTrigger" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+          <span>Search</span>
+          <kbd>S</kbd>
+        </button>
+        <a class="btn btn--dark btn--block" href="mailto:akshaydahiya92.ad@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+          Start a project
+        </a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="main" id="main">
+<div class="shell">
+  <section class="hero bento" id="post-top">
+    <div class="hero__grid hero__grid--even">
+      <div class="panel post-head">
+        <a class="backlink" href="blog.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11.5 6.5 5 12l6.5 5.5"/></svg>Blog</a>
+        <p class="post-head__meta"><span class="tag tag--quiet">Retrieval</span>Apr 28, 2026<span>21 min read</span></p>
+        <h1 class="post-head__title">Entity Clarity Beats Keyword Density in Retrieval Scoring</h1>
+        <p class="post-head__lede">Why modern retrieval treats language as references to things rather than strings of words, and what that changes about how content should be written.</p>
+      </div>
+      <figure class="hero__portrait post-cover banner-wrap"><svg class="banner" viewBox="0 0 800 500" role="img" aria-label="The same keyword repeated eighteen times beside a single resolved entity with four typed relations lighting in turn" preserveAspectRatio="xMidYMid meet">
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="84" y="118" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">KEYWORD DENSITY</text>
+      <text x="84" y="136" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">the same string, 18 times</text>
+      <rect x="84" y="150" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="92" y="157" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="152" y="150" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="160" y="157" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="220" y="150" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="228" y="157" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="84" y="186" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="92" y="193" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="152" y="186" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="160" y="193" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="220" y="186" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="228" y="193" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="84" y="222" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="92" y="229" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="152" y="222" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="160" y="229" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="220" y="222" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="228" y="229" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="84" y="258" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="92" y="265" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="152" y="258" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="160" y="265" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="220" y="258" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="228" y="265" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="84" y="294" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="92" y="301" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="152" y="294" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="160" y="301" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="220" y="294" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="228" y="301" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="84" y="330" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="92" y="337" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="152" y="330" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="160" y="337" width="40" height="6" rx="3" fill="var(--quiet)"/><rect x="220" y="330" width="56" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/><rect x="228" y="337" width="40" height="6" rx="3" fill="var(--quiet)"/><rect class="on6 still" style="--d: 0.000s" x="84" y="150" width="56" height="20" rx="4" fill="var(--sage)" opacity="0.22"/><rect class="on6 still" style="--d: 1.333s" x="152" y="150" width="56" height="20" rx="4" fill="var(--sage)" opacity="0.22"/><rect class="on6 still" style="--d: 2.666s" x="220" y="150" width="56" height="20" rx="4" fill="var(--sage)" opacity="0.22"/><rect class="on6 still" style="--d: 3.999s" x="84" y="186" width="56" height="20" rx="4" fill="var(--sage)" opacity="0.22"/><rect class="on6 still" style="--d: 5.332s" x="152" y="186" width="56" height="20" rx="4" fill="var(--sage)" opacity="0.22"/><rect class="on6 still" style="--d: 6.665s" x="220" y="186" width="56" height="20" rx="4" fill="var(--sage)" opacity="0.22"/>
+
+      <line x1="430" y1="112" x2="430" y2="408" stroke="var(--line)" stroke-width="1.2" stroke-dasharray="4 6"/>
+
+      <text x="500" y="118" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">ENTITY CLARITY</text>
+      <text x="500" y="136" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">one thing, with relations</text>
+      <line x1="616" y1="250" x2="556" y2="168" stroke="var(--label)" stroke-width="1.4" stroke-dasharray="4 5" opacity="0.55"/><circle cx="556" cy="168" r="6.5" fill="var(--label)" opacity="0.65"/><text x="542" y="172" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Est. 2019</text><line x1="616" y1="250" x2="668" y2="208" stroke="var(--label)" stroke-width="1.4" stroke-dasharray="4 5" opacity="0.55"/><circle cx="668" cy="208" r="6.5" fill="var(--label)" opacity="0.65"/><text x="682" y="212" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Company</text><line x1="616" y1="250" x2="660" y2="322" stroke="var(--label)" stroke-width="1.4" stroke-dasharray="4 5" opacity="0.55"/><circle cx="660" cy="322" r="6.5" fill="var(--label)" opacity="0.65"/><text x="674" y="326" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Fintech</text><line x1="616" y1="250" x2="548" y2="306" stroke="var(--label)" stroke-width="1.4" stroke-dasharray="4 5" opacity="0.55"/><circle cx="548" cy="306" r="6.5" fill="var(--label)" opacity="0.65"/><text x="534" y="310" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">Berlin</text>
+      <circle cx="616" cy="250" r="34" fill="var(--sage-soft)" stroke="var(--sage)" stroke-width="1.8"/>
+      <circle cx="616" cy="250" r="9" fill="var(--sage)"/>
+      
+      <g class="on still" style="--d: 0.0s">
+        <line x1="616" y1="250" x2="556" y2="168" stroke="var(--sage)" stroke-width="1.9"/>
+        <circle cx="556" cy="168" r="8" fill="var(--sage)"/>
+        <text x="542" y="172" font-size="18.6" font-weight="400" fill="var(--sage)" text-anchor="end" font-family="Inter, sans-serif">Est. 2019</text>
+      </g>
+      <g class="on still" style="--d: 2.0s">
+        <line x1="616" y1="250" x2="668" y2="208" stroke="var(--sage)" stroke-width="1.9"/>
+        <circle cx="668" cy="208" r="8" fill="var(--sage)"/>
+        <text x="682" y="212" font-size="18.6" font-weight="400" fill="var(--sage)" text-anchor="start" font-family="Inter, sans-serif">Company</text>
+      </g>
+      <g class="on still" style="--d: 4.0s">
+        <line x1="616" y1="250" x2="660" y2="322" stroke="var(--sage)" stroke-width="1.9"/>
+        <circle cx="660" cy="322" r="8" fill="var(--sage)"/>
+        <text x="674" y="326" font-size="18.6" font-weight="400" fill="var(--sage)" text-anchor="start" font-family="Inter, sans-serif">Fintech</text>
+      </g>
+      <g class="on still" style="--d: 6.0s">
+        <line x1="616" y1="250" x2="548" y2="306" stroke="var(--sage)" stroke-width="1.9"/>
+        <circle cx="548" cy="306" r="8" fill="var(--sage)"/>
+        <text x="534" y="310" font-size="18.6" font-weight="400" fill="var(--sage)" text-anchor="end" font-family="Inter, sans-serif">Berlin</text>
+      </g>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Retrieval matches things, not repeated strings</text>
+
+    </g>
+  
+</svg></figure>
+    </div>
+
+    <article class="panel article">
+      <div class="article__aside" aria-hidden="true"></div>
+      <div class="article__body">
+<p>Why language models reward well-defined entities over repeated phrases, and what that means for how content actually needs to be written.</p>
+<h2>Executive Summary</h2>
+<p>Traditional search ranking scored documents by counting words: how often a term appeared, how rare it was across a corpus, how close it sat to other query terms. That family of methods, TF-IDF, then BM25, treats language as strings. Modern retrieval, the kind that feeds both Google's Knowledge Graph-informed search and the RAG pipelines behind AI chat products, increasingly treats language as references to things: people, organizations, products, places. This shift did not happen because keyword matching was replaced overnight. It happened because entity resolution and semantic embeddings solve a problem keyword matching cannot: they collapse ambiguity. "Apple" the fruit and "Apple" the company are the same string and different entities. A retrieval system that can't tell them apart wastes its ranking budget on false matches. This article traces the mechanics of that shift, from probabilistic term weighting to entity linking, embeddings, and grounded generation, and states plainly where the evidence is solid and where it isn't.</p>
+<h2>Introduction</h2>
+<p>Keyword density dominated SEO for a structural reason: the ranking systems of the 1990s and 2000s were, mechanically, term-counting systems. TF-IDF scored a term by how often it appeared in a document relative to how rare it was across the collection. BM25, which followed and still underpins search engines like Elasticsearch and OpenSearch today, refined that with saturation (diminishing returns per repeated term) and length normalization. Neither method has any concept of what a word refers to. To a bag-of-words model, "jaguar" is a token with a document frequency, not a car manufacturer, an animal, or a musical instrument. Optimizing for these systems meant optimizing token frequency, because token frequency was, quite literally, the entire signal.</p>
+<p>AI retrieval changed the input, not just the algorithm. Dense retrieval and generation systems consume meaning as vectors, and increasingly cross-reference text against structured entity data, Google's Knowledge Graph, Wikidata, DBpedia, that exists independently of any particular document's wording. This piece breaks that pipeline apart stage by stage: what an entity actually is, why keyword systems worked well enough for as long as they did, how embeddings and entity linking changed the retrieval calculus, and what a content strategist can concretely do differently, without resorting to the tactical hand-waving that "entity SEO" content often trades in.</p>
+<h2>What Is an Entity?</h2>
+<p><strong>Entity.</strong> In information retrieval and knowledge representation, an entity is a distinct, identifiable thing, a person, organization, place, product, event, or concept, that can be referenced independently of the specific words used to describe it. An entity has an existence outside of text; a keyword does not.</p>
+<p><strong>Named entity.</strong> A span of text that refers to an entity with a proper name: "Marie Curie," "Tesla, Inc.," "Mount Kilimanjaro." Named Entity Recognition (NER) is the NLP task of finding these spans and classifying them by type (PERSON, ORGANIZATION, LOCATION, and so on).</p>
+<p><strong>Knowledge graph.</strong> A structured network of entities and the relationships between them, typically stored as subject-predicate-object triples, such as (Marie Curie, discovered, Radium). Google's Knowledge Graph, launched in 2012 under the framing "things, not strings," was described at launch as containing over 500 million objects and 3.5 billion facts and relationships between them. Wikidata and DBpedia are open, community- and Wikipedia-derived equivalents that are widely used as training and grounding sources.</p>
+<p><strong>Entity resolution.</strong> The process of determining that two different mentions, possibly with different surface text, refer to the same real-world entity. Google's Cloud Natural Language API documentation demonstrates this directly: analyzing a passage about author J.K. Rowling returns a single entity with <code>salience: 0.798</code>, while its <code>mentions</code> array shows the API recognized "Joanne Rowling," "Rowling," "novelist," and pen name "Robert Galbraith" as four separate surface mentions of the same underlying entity.</p>
+<p><strong>Entity linking.</strong> Connecting a recognized entity mention to a specific node in a knowledge base, for example, resolving the text "Paris" to the Wikidata ID for the French capital rather than Paris, Texas, or Paris Hilton. This is the mechanism that actually resolves ambiguity; NER alone only finds that a proper noun exists, not which real-world thing it names.</p>
+<p><strong>Disambiguation.</strong> The general term for choosing the correct referent among multiple candidates when a surface string is ambiguous. It is the problem entity linking exists to solve.</p>
+<p><strong>Worked example, ambiguity in practice.</strong> Consider five single-word entities with genuinely different resolutions depending on context:</p>
+<ul><li><strong>Apple</strong> → could resolve to the fruit (Wikidata Q89), the company (Wikidata Q312), or the record label (Apple Records)</li><li><strong>Jaguar</strong> → the animal (Panthera onca), the car manufacturer (Jaguar Cars), or the Mac OS X 10.2 codename</li><li><strong>Python</strong> → the snake genus, the programming language, or Monty Python</li><li><strong>Mercury</strong> → the planet, the element, the Roman god, or the automotive brand (discontinued 2011)</li><li><strong>Amazon</strong> → the river, the rainforest, or the company</li></ul>
+<p>A keyword-matching system treats all of these as one token each. An entity-resolving system treats each as multiple distinct nodes, and uses surrounding context, co-occurring entities, syntactic role, document-level topic signals, to pick the right one. This is not a subtle distinction; it is the entire mechanical difference between the two paradigms.</p>
+<h2>Why Keywords Mattered in Traditional SEO</h2>
+<p><strong>TF-IDF</strong> (term frequency, inverse document frequency) scores a term's importance to a document as a function of how often it appears in that document, discounted by how commonly it appears across the whole collection. A term that's frequent in one document but rare elsewhere scores high; a term that's frequent everywhere (like "the") scores near zero regardless of raw count.</p>
+<p><strong>BM25</strong> (Best Matching 25), developed from the probabilistic retrieval framework built by Stephen Robertson and Karen Spärck Jones through the 1970s to 1990s and implemented in the Okapi system at City University London, extended TF-IDF with two refinements: term-frequency saturation, so the tenth occurrence of a word contributes far less than the second, and document-length normalization, so a long document doesn't win purely by containing more words. BM25 remains, decades later, the default lexical scoring function in Elasticsearch, OpenSearch, and Lucene, and is still used as the sparse-retrieval half of many hybrid search systems.</p>
+<p><strong>Why density became a popular tactic:</strong> because it was legible and directly manipulable. If a term's frequency (relative to corpus frequency) drove the score, then repeating a target term more often, within limits, moved the score. This produced two decades of content advice keyed to keyword counts, LSI-keyword lists, and density percentages.</p>
+<p><strong>The limitation, stated precisely:</strong> these functions have no representation of meaning. BM25 cannot tell that "car," "automobile," and "vehicle" are related concepts, that "Apple" in one document means the fruit and in another means the corporation, or that a page repeating "best running shoes" fifteen times is not more relevant to a runner's actual question than a page that says it twice but correctly identifies the shoe brand, use case, and terrain. Term-frequency methods score surface form. They do not, and structurally cannot, score reference.</p>
+<h2>How Modern Retrieval Works</h2>
+<p>A production AI-answer pipeline, the kind behind RAG-based chat products and modern hybrid search engines, typically runs through the stages below. Retrieval itself forks into three methods that run in parallel and get merged back together before a chunk is ever selected.</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="blog-entity-clarity-pipeline.svg" role="img" aria-label="Pipeline from user query through entity extraction, retrieval (which forks into sparse BM25 matching, dense embedding search, and knowledge graph lookup, then fuses back together), chunk selection, grounding, generation, and citation attribution."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">USER QUERY</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">ENTITY EXTRACTION</span><span class="viz__detail">Plus query understanding</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">RETRIEVAL</span><span class="viz__detail">Three methods run in parallel:</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">04</span><span class="viz__body"><span class="viz__step-label">FUSION / RE-RANKING</span><span class="viz__detail">Combines all three signals into one ranked list</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">05</span><span class="viz__body"><span class="viz__step-label">CHUNK SELECTION</span><span class="viz__detail">Paragraph or section-sized spans, not whole pages</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">06</span><span class="viz__body"><span class="viz__step-label">GROUNDING</span><span class="viz__detail">Retrieved chunks supplied to the model as context</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">07</span><span class="viz__body"><span class="viz__step-label">GENERATION</span><span class="viz__detail">Response conditioned on query and grounded context</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">08</span><span class="viz__body"><span class="viz__step-label">CITATION ATTRIBUTION</span><span class="viz__detail">Some systems trace claims back to the source chunk</span></span></li></ol><p class="viz__note">Entity resolution touches nearly every stage except the raw embedding math itself.</p></figure></div><figcaption>Entity resolution touches nearly every stage except the raw embedding math itself.</figcaption></figure>
+<p><strong>Embeddings.</strong> A model (commonly a Sentence-BERT-style bi-encoder, following the siamese-network architecture published by Nils Reimers and Iryna Gurevych in 2019) converts a chunk of text into a fixed-length vector such that semantically similar text produces vectors that are close together under cosine similarity. Critically, this similarity is learned from meaning, not shared vocabulary, "a physician performed surgery" and "a doctor operated on the patient" can embed close together despite sharing almost no words.</p>
+<p><strong>Semantic similarity / vector search.</strong> Given a query embedding, an approximate-nearest-neighbor index (HNSW, IVF, and similar structures, implemented in tools like FAISS, pgvector, and dedicated vector databases) retrieves the chunks whose embeddings are closest to it. This is the dense retrieval half of a modern hybrid system, run alongside, not instead of, a BM25-style sparse pass; production systems typically fuse both because sparse retrieval is still stronger for exact-match cases like product codes, error strings, or names it hasn't seen paired with synonyms.</p>
+<p><strong>Entity extraction.</strong> Named entity recognition and linking run over both the query and the candidate documents, identifying which real-world things are being discussed, independent of the specific words used.</p>
+<p><strong>Knowledge graphs.</strong> Where available, entity nodes carry structured facts and relationships that can be checked directly, rather than inferred from text, Google's Knowledge Graph and structured sources like Wikidata serve this role for general-knowledge entities.</p>
+<p><strong>Chunk retrieval.</strong> Because documents exceed what a model can process at once, retrieval operates over chunks (paragraph- or section-sized spans) rather than whole documents. A document can contain one highly relevant chunk and nine irrelevant ones; document-level scoring, the unit BM25 and PageRank were built around, doesn't capture this.</p>
+<p><strong>Grounding.</strong> The retrieved chunks are supplied to the generation model as context, with the expectation that the model's output will be derived from, "grounded in," that context rather than parametric memory alone.</p>
+<p><strong>Citation.</strong> Some systems track which retrieved chunk supported which claim in the generated output, enabling source attribution back to the original document.</p>
+<p><strong>Generation.</strong> The language model produces a response conditioned on the query and the grounded context.</p>
+<p>Entity resolution touches nearly every stage of this pipeline except the embedding math itself: it disambiguates the query, it can filter or boost candidate chunks before dense retrieval even runs, and it supplies the structured facts that ground a generated answer independent of any single document's specific wording.</p>
+<h2>Why Entity Clarity Matters More Than Keyword Density</h2>
+<p><strong>Reduced ambiguity.</strong> A document that states "Apple Inc., the Cupertino-based technology company" removes the fruit/company ambiguity at the point of parsing, rather than leaving it to be inferred from surrounding context, which a retrieval system may or may not do correctly. Compare:</p>
+<ul><li><strong>"Apple"</strong>, ambiguous between the fruit, the company, the record label, and dozens of smaller referents; a system must infer intent from context, and inference can fail.</li><li><strong>"Apple Inc."</strong>, resolves unambiguously to a single Knowledge Graph / Wikidata node in one token span, no inference required.</li><li><strong>"Python"</strong>, ambiguous between the language, the snake genus, and Monty Python.</li><li><strong>"Python programming language"</strong>, resolves unambiguously; a coding-documentation context becomes explicit rather than inferred.</li><li><strong>"Jaguar"</strong>, ambiguous between the animal and the manufacturer.</li><li><strong>"Jaguar Cars"</strong>, resolves unambiguously to the automotive entity.</li></ul>
+<p><strong>Why this changes retrieval outcomes, mechanically:</strong></p>
+<ul><li><strong>Better retrieval confidence.</strong> Entity linkers and downstream ranking models can assign a disambiguated mention a specific knowledge-base ID with a confidence score, rather than treating the mention as an ambiguous token requiring probabilistic guessing at query time.</li><li><strong>Knowledge graph alignment.</strong> An unambiguous entity mention can be matched directly against a knowledge graph node, pulling in verified structured facts (founding date, industry, relationships) that a purely text-based system would have to infer or hallucinate.</li><li><strong>Higher semantic precision.</strong> Embedding models still encode context, but removing lexical ambiguity removes one source of noise from that encoding, the vector for "Apple Inc. reported quarterly earnings" carries less competing signal than the vector for a passage that says only "Apple" throughout.</li><li><strong>Improved grounding.</strong> When a generation model is given disambiguated, entity-explicit context, it has less reconstructive work to do to determine what's actually being discussed, a plausible mechanism for fewer entity-conflation errors, though it should be stated clearly that no published, controlled study isolates entity explicitness as an independent variable and measures its effect on hallucination rates. This is a reasonable inference from how the pipeline works, not an established empirical finding.</li><li><strong>Potentially more accurate citations.</strong> Similarly, systems that track provenance back to source chunks would plausibly attribute claims more reliably when the source chunk itself is unambiguous about which entity it describes, again, a mechanistic argument rather than a measured result. There is currently no public benchmark that isolates entity clarity as a citation-accuracy variable.</li></ul>
+<h2>Keyword Density vs. Entity Clarity</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Traditional SEO (TF-IDF / BM25 era)</th><th>Modern Retrieval (Embeddings + Entity Resolution)</th></tr><tr><td>Core signal</td><td>Term frequency, inverse document frequency</td><td>Semantic similarity + entity identity</td></tr><tr><td>Matching method</td><td>Exact / lexical string matching</td><td>Vector similarity + knowledge graph linking</td></tr><tr><td>Handles synonyms</td><td>No, "car" ≠ "automobile"</td><td>Yes, synonymous phrasing embeds nearby</td></tr><tr><td>Handles ambiguity</td><td>No, "Apple" is one token regardless of meaning</td><td>Yes, entity linking resolves to a specific referent</td></tr><tr><td>Authority signal</td><td>Anchor text, backlink counts</td><td>Knowledge graph relationships, entity co-occurrence, corroboration across sources</td></tr><tr><td>Unit of ranking</td><td>Whole page</td><td>Chunk (paragraph/section span)</td></tr><tr><td>Optimization lever</td><td>Repeat target term at a target density</td><td>Disambiguate entities explicitly; provide structured context</td></tr><tr><td>Gaming risk</td><td>High, keyword stuffing directly moved scores</td><td>Lower, but not zero, entity-stuffing and fabricated schema are analogous failure modes</td></tr></table></div>
+<p>Neither system fully replaces the other in production. Modern hybrid retrieval architectures explicitly combine sparse (BM25-style) and dense (embedding) retrieval because they fail on different query types, sparse retrieval remains stronger for exact identifiers, codes, and rare proper nouns a dense model hasn't learned good representations for. Entity clarity is not a replacement for lexical matching; it is a layer that resolves what lexical matching cannot.</p>
+<h2>The Role of Structured Data</h2>
+<p>Schema.org markup does not directly cause better rankings or retrieval placement, no primary source from Google, Bing, OpenAI, or Anthropic makes that claim, and it should not be implied. What structured data does, verifiably, is reduce the inference burden on any system trying to identify what a page is about and what entity it represents. The evidence for exactly which platforms treat structured data as a confirmed input is covered in more depth in the site's research comparing structured data against backlinks as an AI retrieval signal.</p>
+<p>Relevant types and what they declare explicitly rather than leaving to inference:</p>
+<ul><li><strong>Organization</strong>, legal name, alternate names, industry, <code>sameAs</code> links to Wikidata/Wikipedia/official profiles, resolving company-name ambiguity at the markup level.</li><li><strong>Person</strong>, name, affiliations, roles, <code>sameAs</code> identity links, disambiguating people who share names.</li><li><strong>Article</strong>, author entity, publication date, <code>about</code> and <code>mentions</code> properties that can explicitly declare which entities the content concerns.</li><li><strong>SoftwareApplication</strong>, explicit name, version, operating system, category, resolving naming collisions between software and other entities.</li><li><strong>Product</strong>, brand, SKU/GTIN identifiers, explicit disambiguation from same-named products or companies.</li><li><strong>FAQPage</strong>, question/answer pairs marked as discrete units, aligning naturally with chunk-based retrieval.</li><li><strong>LocalBusiness</strong>, geographic and category identity, disambiguating businesses with common names.</li><li><strong>Dataset</strong>, explicit provenance and subject-matter declarations, relevant for content cited as a data source.</li></ul>
+<p><strong>Why this helps machines identify entities:</strong> Schema.org's <code>sameAs</code> property, in particular, is a direct entity-resolution mechanism, it lets a page assert that its subject is equivalent to a specific external knowledge-base node (a Wikidata item, a Wikipedia article), collapsing ambiguity the same way writing "Apple Inc." instead of "Apple" does, but machine-parseable rather than inferred from prose.</p>
+<p><strong>The necessary caveat:</strong> structured data is one signal among several a system may use, not a guaranteed ranking or retrieval factor, and it can be, and has historically been, abused (inaccurate or manipulative markup), which is precisely why no crawler treats it as authoritative on its own. Google's public documentation has consistently framed structured data as helping eligibility for specific display features and aiding content understanding, not as a direct ranking multiplier.</p>
+<h2>Practical Examples</h2>
+<p><strong>Before (ambiguous, keyword-repetitive):</strong></p>
+<blockquote>Our platform uses Python to build fast apps. Python makes it easy to build apps quickly, and developers love Python for building apps. If you want to build apps, Python is a great choice for building apps.</blockquote>
+<p>Problems: "Python" appears five times with no disambiguation from the snake or the comedy troupe; "apps" and "building" repeat without adding information; no entity is explicitly linked to anything a knowledge graph could resolve.</p>
+<p><strong>After (entity-explicit, semantically dense):</strong></p>
+<blockquote>Our platform is built on the Python programming language, using the Django web framework for backend logic and FastAPI for asynchronous services. This combination lets small teams ship production APIs without the boilerplate typically associated with statically typed languages like Java or C#.</blockquote>
+<p>Why this is easier for retrieval systems to interpret: every technical term is a resolvable named entity (Python programming language, Django, FastAPI, Java, C#) rather than a repeated ambiguous token; the comparison to Java and C# gives an embedding model richer contrastive context; and a knowledge-graph-aware system can verify each named framework independently rather than inferring meaning from repetition.</p>
+<p><strong>Before:</strong></p>
+<blockquote>Our company was founded by John. John has years of experience. John leads the team and John's vision drives everything we do.</blockquote>
+<p><strong>After:</strong></p>
+<blockquote>Our company was founded in 2019 by John Okafor, a former backend engineer at Stripe. Okafor now leads a twelve-person engineering team focused on payments infrastructure.</blockquote>
+<p>The second version supplies exactly the kind of disambiguating detail (founding year, prior affiliation, specific role) that both entity-linking systems and human readers need to resolve "John" into a specific, verifiable person rather than a repeated pronoun-adjacent token.</p>
+<h2>Common Mistakes</h2>
+<ul><li><strong>Keyword stuffing</strong>, repeating a term past the point of adding information; measurably ineffective under BM25's saturation function and actively unhelpful for embedding quality, since repetition doesn't add semantic content.</li><li><strong>Ambiguous language</strong>, using bare entity names ("Apple," "Mercury," "Amazon") without qualifying context, forcing a downstream system to guess.</li><li><strong>Missing context</strong>, introducing an entity without establishing what kind of thing it is on first mention.</li><li><strong>Poor headings</strong>, headings that don't name the entity or concept they introduce, weakening the chunk-level signal retrieval systems rely on.</li><li><strong>No schema</strong>, leaving entity identity entirely to inference when a <code>sameAs</code> link could resolve it explicitly.</li><li><strong>No author information</strong>, omitting the Person entity, which removes a corroborating identity signal available to knowledge-graph-aware systems.</li><li><strong>Undefined acronyms</strong>, an acronym is a keyword; its expansion is what actually links to an entity.</li></ul>
+<h2>Practical GEO Checklist</h2>
+<ol><li>Name every core entity explicitly on first mention (full company name, not a nickname or pronoun).</li><li>Disambiguate polysemous terms immediately ("Python programming language," not "Python").</li><li>Add <code>Organization</code> schema with a <code>sameAs</code> link to your Wikidata and/or Wikipedia entry, if one exists.</li><li>Add <code>Person</code> schema for named authors, with <code>sameAs</code> links to verifiable profiles.</li><li>Use <code>Article</code> schema's <code>about</code> and <code>mentions</code> properties to declare the entities your content covers.</li><li>Write headings that name the concept or entity, not generic labels like "Overview" or "More Info."</li><li>Keep one core idea per chunk-sized section (roughly one paragraph to a few hundred words) rather than blending topics.</li><li>Replace pronoun chains ("it," "they," "this") with the named entity when a paragraph spans more than two sentences.</li><li>Introduce acronyms with their full expansion on first use.</li><li>Cross-reference related entities explicitly (state relationships, not just proximity), "X, a subsidiary of Y," rather than mentioning X and Y separately.</li><li>Avoid keyword-density targets as a content brief metric entirely; they optimize for a signal modern retrieval barely weights.</li><li>Use <code>FAQPage</code> schema for genuine Q&amp;A content, aligned to natural chunk boundaries.</li><li>Ensure <code>Product</code> or <code>SoftwareApplication</code> entities carry explicit identifiers (SKU, version, category).</li><li>Add publication and modification dates, a factual, non-entity signal that still matters for freshness-sensitive retrieval.</li><li>Link to canonical external sources (Wikipedia, official documentation, standards bodies) for entities you reference but don't define yourself.</li><li>Maintain internal consistency in entity naming, don't alternate between "Acme," "Acme Corp," and "Acme Corporation" without an explicit statement they're equivalent.</li><li>Avoid unverified structured-data claims, mismatched schema (declaring facts not supported by visible content) is a known source of trust penalties, not a shortcut.</li><li>Write comparisons explicitly where relevant ("unlike Java, Python doesn't require explicit type declarations"), contrastive context measurably enriches embedding quality.</li><li>Test how your content's key entities resolve using a public entity-analysis tool (for example, Google Cloud Natural Language API) to see what a machine actually extracts.</li><li>Prioritize disambiguation on your most commercially important, most polysemous terms first, not every "the" needs entity treatment, but every ambiguous brand or product name does.</li></ol>
+<h2>Future Outlook</h2>
+<p>Three developments are underway and worth tracking, stated with appropriate uncertainty:</p>
+<p><strong>Multimodal retrieval.</strong> Entity resolution is expanding beyond text, image and video embeddings increasingly get linked to the same knowledge-graph nodes as textual mentions, meaning entity clarity in captions, alt text, and structured metadata plausibly matters for cross-modal retrieval, though this is an extrapolation from current architecture trends rather than a documented, measured claim about any specific production system.</p>
+<p><strong>Agentic search.</strong> As AI agents perform multi-step tasks (comparing products, filling forms, executing transactions) rather than answering single queries, entity resolution becomes a prerequisite for correct action, not just correct retrieval, an agent that can't disambiguate "the Jaguar" from context risks acting on the wrong entity entirely. This is a reasonable industry trajectory rather than an established research finding, since agentic web standards (like WebMCP) are still in early origin-trial stages as of mid-2026.</p>
+<p><strong>Knowledge graph growth and convergence.</strong> Open knowledge bases (Wikidata, DBpedia) and proprietary ones (Google's Knowledge Graph) continue to expand in scope, and increasing interoperability between them (shared identifier schemes, <code>sameAs</code> linking conventions) plausibly lowers the cost of entity resolution for smaller players who can't build their own knowledge graph from scratch. This is an observed trend in tooling and standards adoption, not a specific vendor commitment. Entity authority also turns out to be the strongest single predictor of AI citation for a very different kind of entity, local businesses, a pattern covered directly in the site's research on how LLMs recommend local businesses.</p>
+<h2>Key Takeaways</h2>
+<ol><li>TF-IDF and BM25 score term frequency and document statistics; they have no representation of what a term refers to.</li><li>An entity is a real-world thing; a keyword is a string. The distinction is the entire basis for the shift this article describes.</li><li>Ambiguous terms like "Apple," "Jaguar," "Python," "Mercury," and "Amazon" can each resolve to multiple distinct entities, disambiguating context is not optional for accurate retrieval.</li><li>Modern retrieval pipelines combine sparse (BM25-style) and dense (embedding) retrieval, plus entity linking and knowledge-graph lookups, not one method replacing another, but a layered system.</li><li>Sentence-embedding models (following the Sentence-BERT architecture) encode meaning, not just vocabulary, enabling synonym and paraphrase matching keyword systems cannot do.</li><li>Google's Cloud Natural Language API demonstrates entity resolution directly: it correctly links "Joanne Rowling," "Rowling," and "Robert Galbraith" as mentions of one entity.</li><li>Schema.org's <code>sameAs</code> property is a direct, machine-readable entity-resolution mechanism, most useful for <code>Organization</code>, <code>Person</code>, and <code>Product</code> types.</li><li>Structured data is one signal among several, not a guaranteed ranking or retrieval factor, and no primary source claims otherwise.</li><li>Claims about entity clarity improving grounding accuracy or citation reliability are mechanistically reasonable but not backed by a published, controlled study isolating that variable, this article states that gap explicitly rather than papering over it.</li><li>The practical lever for content strategists is disambiguation and explicit entity naming, not keyword density targets, which optimize for a signal modern retrieval increasingly treats as secondary.</li></ol>
+<h2>Glossary</h2>
+<dl><dt>Entity</dt><dd>A distinct, identifiable real-world thing (person, place, organization, concept) referenced by text.</dd><dt>Named Entity Recognition (NER)</dt><dd>The NLP task of locating and classifying entity mentions in text.</dd><dt>Entity Linking</dt><dd>Connecting a recognized mention to a specific node in a knowledge base.</dd><dt>Disambiguation</dt><dd>Choosing the correct referent for an ambiguous term.</dd><dt>Knowledge Graph</dt><dd>A structured network of entities and their relationships, typically stored as triples.</dd><dt>TF-IDF</dt><dd>Term Frequency, Inverse Document Frequency; a statistical measure of term importance to a document relative to a corpus.</dd><dt>BM25</dt><dd>A probabilistic ranking function extending TF-IDF with term-frequency saturation and length normalization.</dd><dt>Embedding</dt><dd>A fixed-length numerical vector representation of text (or other data) positioned such that semantic similarity corresponds to geometric closeness.</dd><dt>Dense retrieval</dt><dd>Retrieval based on embedding similarity rather than lexical term matching.</dd><dt>Sparse retrieval</dt><dd>Retrieval based on lexical term matching, typically via BM25 or similar.</dd><dt>Grounding</dt><dd>Supplying a generation model with retrieved context so its output is derived from that context.</dd><dt>Salience</dt><dd>A score (used by Google's Natural Language API, among others) indicating how central an entity is to a given document, on a 0 to 1 scale.</dd></dl>
+<h2>FAQ</h2>
+<p><strong>Does this mean keyword research is obsolete?</strong></p>
+<p>No. Keywords still matter for understanding what people search for and how they phrase questions. What's changed is that repeating a keyword no longer substitutes for correctly identifying and disambiguating the entities that keyword refers to.</p>
+<p><strong>Is entity SEO a Google ranking factor?</strong></p>
+<p>No primary Google source states entity markup or entity clarity is a direct ranking factor. The evidence supports entity clarity as a mechanism that helps machine systems (including but not limited to Google Search) correctly interpret and match content, a different claim from "ranking factor," and this article does not conflate the two.</p>
+<p><strong>Do I need a knowledge graph of my own?</strong></p>
+<p>No. Linking to established external knowledge bases (Wikidata, Wikipedia) via <code>sameAs</code> is sufficient for most organizations; building a proprietary knowledge graph is a large undertaking justified only at significant scale.</p>
+<p><strong>Does BM25 still matter if embeddings are better?</strong></p>
+<p>Yes. Production hybrid systems retain BM25-style sparse retrieval because it outperforms dense retrieval on exact-match cases, product codes, rare proper nouns, and error strings a dense model may not represent well.</p>
+<h2>References</h2>
+<ul><li>Google, "Introducing the Knowledge Graph: things, not strings," Official Google Blog, May 16, 2012</li><li>Google Cloud, "Method: documents.analyzeEntities," Cloud Natural Language API documentation, cloud.google.com/natural-language</li><li>Google Cloud, "Entity and Sentiment Analysis with the Natural Language API" tutorial (J.K. Rowling / Robert Galbraith entity-resolution example)</li><li>Robertson, S. E., and Spärck Jones, K., "Relevance Weighting of Search Terms," Journal of the American Society for Information Science, 1976</li><li>Robertson, S., and Zaragoza, H., "The Probabilistic Relevance Framework: BM25 and Beyond," Foundations and Trends in Information Retrieval, 2009</li><li>Reimers, N., and Gurevych, I., "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," Proceedings of EMNLP-IJCNLP, 2019 (ACL Anthology)</li><li>Schema.org, type documentation for Organization, Person, Article, Product, SoftwareApplication, FAQPage, LocalBusiness, Dataset</li><li>Wikidata and DBpedia, project documentation on entity identifiers and <code>sameAs</code> linking conventions</li></ul>
+      </div>
+    </article>
+
+    <div class="post-foot">
+      <div class="panel author">
+        <div class="author__head">
+          <img src="assets/img/avatar.jpg" alt="" width="48" height="48">
+          <span><strong>Akshay Dahiya</strong><small>SEO, GEO, web &amp; product</small></span>
+        </div>
+        <p class="author__bio">I write about search, retrieval and the systems that get brands cited by AI.</p>
+        <div class="author__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <a class="btn btn--ghost" href="about.html">About me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="keep-reading">
+    <div class="section__head">
+      <div><h2 class="section__title">Keep reading</h2></div>
+      <a class="section__link" href="blog.html">All articles <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+    <div class="articles bento">
+      <a class="panel article-card" href="blog-ai-retrieval-rewards-specificity.html">
+        <span class="article-card__media"><img src="assets/img/banners/specificity.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Jan 1, 2026<span>20 min read</span></span>
+          <span class="article-card__title">AI Retrieval Rewards Specificity, Not Word Count</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-citation-is-the-new-click.html">
+        <span class="article-card__media"><img src="assets/img/banners/citation.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Measurement</span>Jan 18, 2026<span>23 min read</span></span>
+          <span class="article-card__title">Citation Is the New Click: Measuring Success in AI Search</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-ai-retrieves-chunks-not-web-pages.html">
+        <span class="article-card__media"><img src="assets/img/banners/chunks.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Feb 3, 2026<span>23 min read</span></span>
+          <span class="article-card__title">AI Doesn't Read Web Pages, It Retrieves Chunks</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+
+<section class="section section--tight" id="contact">
+    <div class="closing bento">
+      <div class="panel cta">
+        <h2 class="cta__title">Let’s work together</h2>
+        <p class="cta__text">Tell me about your project and I’ll reply within one business day with next steps and a rough estimate.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="akshaydahiya92.ad@gmail.com">Copy address</button>
+        </div>
+        <div class="cta__foot">
+          <span class="status status--inline"><span class="status__dot" aria-hidden="true"></span>Available for work</span>
+          <span>Replies within one business day</span>
+        </div>
+      </div>
+
+      <div class="panel cta">
+        <h2 class="cta__title cta__title--sm">Tools I have built</h2>
+        <p class="cta__text">Products live, client work ongoing</p>
+        <ul class="elsewhere">
+          <li><a href="https://searchbench.akshaydahiya.site/" target="_blank" rel="noopener">Searchbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://aispider.akshaydahiya.site/" target="_blank" rel="noopener">AI Spider <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://workbench.akshaydahiya.site/" target="_blank" rel="noopener">Workbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://marai.akshaydahiya.site/" target="_blank" rel="noopener">MarAI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        </ul>
+        <div class="cta__foot">
+          <span>India, GMT+5:30</span>
+          <span>Open to remote work</span>
+        </div>
+      </div>
+    <footer class="footer">
+      <p class="footer__legal">
+        <span>© 2026 Akshay Dahiya</span>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap</a>
+        <a href="robots.txt">robots</a>
+        <a href="#contact">akshaydahiya.site</a>
+      </p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg></a>
+        <a href="https://github.com/dahiyaakshay" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg></a>
+        <button type="button" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button>
+      </div>
+    </footer>
+    </div>
+
+  </section>
+</div>
+</main>
+
+<div class="search" id="searchModal" hidden>
+  <div class="search__backdrop" data-close-search></div>
+  <div class="search__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <div class="search__field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+      <input type="text" id="searchInput" placeholder="Search pages, work, articles…" autocomplete="off">
+      <kbd data-close-search>Esc</kbd>
+    </div>
+    <ul class="search__results" id="searchResults"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

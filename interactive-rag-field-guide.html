@@ -1,0 +1,1955 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The RAG Field Guide · Akshay Dahiya</title>
+<meta name="description" content="An interactive guide to Retrieval-Augmented Generation and what it means for SEO, GEO and content creation. 26 terms, eight simulators, every source checked.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://akshaydahiya.site/interactive-rag-field-guide.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Akshay Dahiya">
+<meta name="theme-color" content="#E8E8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Akshay Dahiya">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://akshaydahiya.site/interactive-rag-field-guide.html">
+<meta property="og:title" content="The RAG Field Guide · Akshay Dahiya">
+<meta property="og:description" content="An interactive guide to Retrieval-Augmented Generation and what it means for SEO, GEO and content creation. 26 terms, eight simulators, every source checked.">
+<meta property="og:image" content="https://akshaydahiya.site/assets/img/og/interactive-rag-field-guide.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The RAG Field Guide — akshaydahiya.site">
+<meta property="article:published_time" content="2026-07-20">
+<meta property="article:modified_time" content="2026-07-20">
+<meta property="article:author" content="Akshay Dahiya">
+<meta property="article:section" content="Interactive">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The RAG Field Guide · Akshay Dahiya">
+<meta name="twitter:description" content="An interactive guide to Retrieval-Augmented Generation and what it means for SEO, GEO and content creation. 26 terms, eight simulators, every source checked.">
+<meta name="twitter:image" content="https://akshaydahiya.site/assets/img/og/interactive-rag-field-guide.png">
+<meta name="twitter:image:alt" content="The RAG Field Guide — akshaydahiya.site">
+<link rel="alternate" type="application/xml" href="https://akshaydahiya.site/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/plain" href="https://akshaydahiya.site/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akshaydahiya.site/#website","url":"https://akshaydahiya.site/","name":"Akshay Dahiya","inLanguage":"en","description":"SEO, GEO, website development and the products behind them.","publisher":{"@id":"https://akshaydahiya.site/#akshay"}},{"@type":"Person","@id":"https://akshaydahiya.site/#akshay","name":"Akshay Dahiya","url":"https://akshaydahiya.site/","image":"https://akshaydahiya.site/assets/img/avatar.jpg","jobTitle":"SEO, GEO and web developer","sameAs":["https://www.linkedin.com/in/akshay-dahiya/","https://github.com/dahiyaakshay"]},{"@type":"WebPage","@id":"https://akshaydahiya.site/interactive-rag-field-guide.html#webpage","url":"https://akshaydahiya.site/interactive-rag-field-guide.html","name":"The RAG Field Guide · Akshay Dahiya","description":"An interactive guide to Retrieval-Augmented Generation and what it means for SEO, GEO and content creation. 26 terms, eight simulators, every source checked.","inLanguage":"en","isPartOf":{"@id":"https://akshaydahiya.site/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/interactive-rag-field-guide.png","width":1200,"height":630},"breadcrumb":{"@id":"https://akshaydahiya.site/interactive-rag-field-guide.html#breadcrumb"}},{"@type":["WebApplication","LearningResource"],"@id":"https://akshaydahiya.site/interactive-rag-field-guide.html#app","isPartOf":{"@id":"https://akshaydahiya.site/interactive-rag-field-guide.html#webpage"},"mainEntityOfPage":{"@id":"https://akshaydahiya.site/interactive-rag-field-guide.html#webpage"},"name":"The RAG Field Guide","headline":"The RAG Field Guide","description":"An interactive guide to Retrieval-Augmented Generation and what it means for SEO, GEO and content creation. 26 terms, eight simulators, every source checked.","url":"https://akshaydahiya.site/interactive-rag-field-guide.html","image":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/interactive-rag-field-guide.png","width":1200,"height":630},"applicationCategory":"EducationalApplication","learningResourceType":"Interactive explainer","educationalLevel":"Professional","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en","author":{"@id":"https://akshaydahiya.site/#akshay"},"creator":{"@id":"https://akshaydahiya.site/#akshay"},"publisher":{"@id":"https://akshaydahiya.site/#akshay"},"datePublished":"2026-07-20","dateModified":"2026-07-20","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","@id":"https://akshaydahiya.site/interactive-rag-field-guide.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akshaydahiya.site/"},{"@type":"ListItem","position":2,"name":"Interactive","item":"https://akshaydahiya.site/interactive.html"},{"@type":"ListItem","position":3,"name":"The RAG Field Guide","item":"https://akshaydahiya.site/interactive-rag-field-guide.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/interactive.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="topbar__brand" href="index.html">
+    <img src="assets/img/avatar.jpg" alt="" width="28" height="28">
+    <span>Akshay Dahiya</span>
+  </a>
+  <div class="topbar__actions">
+    <button class="icon-btn" id="themeToggleMobile" type="button" aria-label="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <button class="icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar__top">
+
+    <div class="panel card">
+      <div class="profile">
+        <img class="profile__avatar" src="assets/img/avatar.jpg" alt="Akshay Dahiya" width="34" height="34">
+        <span class="profile__text">
+          <span class="profile__name">Akshay Dahiya</span>
+          <span class="profile__role">SEO, GEO, web &amp; product</span>
+        </span>
+      </div>
+      <p class="band status"><span class="status__dot" aria-hidden="true"></span>Available for work</p>
+    </div>
+
+    <nav class="panel card" aria-label="Main">
+      <p class="band">Main</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/></svg>Home</a></li>
+        <li><a class="nav__link" href="about.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>About</a></li>
+        <li><a class="nav__link" href="work.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.4"/><rect x="13" y="4" width="7" height="7" rx="1.4"/><rect x="4" y="13" width="7" height="7" rx="1.4"/><rect x="13" y="13" width="7" height="7" rx="1.4"/></svg>Work</a></li>
+        <li><a class="nav__link" href="research.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.5 3.5v6L5.6 18.3A2 2 0 0 0 7.4 21.3h9.2a2 2 0 0 0 1.8-3L13.5 9.5v-6"/><path d="M8 15h8"/></svg>Research</a></li>
+        <li><a class="nav__link" href="approach.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2.2 4.8L8 16l2.2-4.8z"/></svg>Approach</a></li>
+        <li><a class="nav__link" href="blog.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 4.5 20 7l-9.5 9.5L7 17.5l1-3.5z"/><path d="M4 20h7"/></svg>Blog</a></li>
+        <li><a class="nav__link is-active" href="interactive.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.1"/><circle cx="6" cy="17" r="2.1"/><circle cx="18" cy="12" r="2.5"/><path d="M8.1 8.1 15.6 11M8.1 15.9 15.6 13"/></svg>Interactive</a></li>
+      </ul>
+    </nav>
+
+    <nav class="panel card" aria-label="Connect">
+      <p class="band">Connect</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>Contact</a></li>
+        <li><a class="nav__link" href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg>LinkedIn
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        <li><a class="nav__link" href="https://github.com/dahiyaakshay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg>GitHub
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="sidebar__bottom">
+    <div class="panel card">
+      <div class="band theme-row">
+        <span>Appearance</span>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+          <button type="button" class="theme-switch__btn is-on" data-theme-set="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="tools">
+        <button class="search-trigger" id="searchTrigger" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+          <span>Search</span>
+          <kbd>S</kbd>
+        </button>
+        <a class="btn btn--dark btn--block" href="mailto:akshaydahiya92.ad@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+          Start a project
+        </a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="main" id="main">
+<div class="shell ig-page">
+  <section class="page-head bento" id="guide-top">
+    <div class="panel page-head__card">
+        <a class="pill" href="interactive.html">
+          <span class="pill__tag">Field guide</span>
+          <span>Eight sections · 26 terms · eight simulators</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg>
+        </a>
+      <h1 class="hero__title">The RAG Field Guide<br><span>retrieval, explained by using it.</span></h1>
+      <p class="hero__lede">How Retrieval-Augmented Generation works, and what it means for SEO, GEO and content creation. Open any term for its definition, run the simulators, and change an input to watch the output change with it.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="panel ig-banner" id="igBanner">
+      <div class="ig-banner__grid">
+        <div class="ig-banner__left">
+          <span class="ig-banner__kick"><i></i><span id="igBannerKick">Running</span></span>
+          <span class="ig-banner__stageno" id="igBannerNo">Stage 1 of 7</span>
+          <span class="ig-banner__title" id="igBannerTitle">Knowledge Sources</span>
+          <div class="ig-banner__body" id="igBannerBody"></div>
+          <div class="ig-banner__ctl">
+            <button class="ig-banner__btn" type="button" id="igPlay" aria-label="Pause the pipeline">
+              <svg viewBox="0 0 24 24" aria-hidden="true" id="igPlayIcon"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+              <span id="igPlayText">Pause</span>
+            </button>
+            <button class="ig-banner__btn" type="button" id="igOpenStage">Open this stage
+              <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round"><path d="M5 12h13M13 6.5 18.5 12 13 17.5"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="ig-banner__right">
+          <div class="ig-rail" id="igRail" role="group" aria-label="Pipeline stages"></div>
+          <div class="ig-banner__foot">
+            <span><b id="igProgressTopics">0 of 6</b> topics explored</span>
+            <span><b id="igProgressTerms">0</b> terms opened</span>
+            <span><b id="igProgressExp">0</b> simulators run</span>
+            <span style="color:var(--ink-4)">Progress is kept for this browser session only.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ig" id="guide">
+    <nav class="panel ig-nav" aria-label="Guide topics"><div class="ig-nav__row" id="igNav"></div></nav>
+    <div id="igMain" tabindex="-1" style="margin-top:var(--gap)"></div>
+  </section>
+
+
+
+  <section class="section" id="keep-exploring">
+    <div class="section__head">
+      <div><h2 class="section__title">Keep exploring</h2></div>
+      <a class="section__link" href="interactive.html">All interactive <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+    <div class="articles bento">
+      <a class="panel article-card" href="interactive-index-comparison.html">
+        <span class="article-card__media"><img src="assets/img/banners/index-comparison.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Explainer</span>Aug 6, 2026<span>Live bench · 12 documents</span></span>
+          <span class="article-card__title">Keyword index vs vector index</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="interactive-signal-conflicts.html">
+        <span class="article-card__media"><img src="assets/img/banners/signal-conflicts.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Tool</span>Aug 23, 2026<span>8 inputs · rules engine</span></span>
+          <span class="article-card__title">Which signal wins?</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="interactive-internal-links.html">
+        <span class="article-card__media"><img src="assets/img/banners/internal-links.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Explainer</span>Sep 8, 2026<span>Live PageRank · editable graph</span></span>
+          <span class="article-card__title">Internal links and where authority pools</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+<section class="section section--tight" id="contact">
+    <div class="closing bento">
+      <div class="panel cta">
+        <h2 class="cta__title">Let’s work together</h2>
+        <p class="cta__text">Tell me about your project and I’ll reply within one business day with next steps and a rough estimate.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="akshaydahiya92.ad@gmail.com">Copy address</button>
+        </div>
+        <div class="cta__foot">
+          <span class="status status--inline"><span class="status__dot" aria-hidden="true"></span>Available for work</span>
+          <span>Replies within one business day</span>
+        </div>
+      </div>
+
+      <div class="panel cta">
+        <h2 class="cta__title cta__title--sm">Tools I have built</h2>
+        <p class="cta__text">Products live, client work ongoing</p>
+        <ul class="elsewhere">
+          <li><a href="https://searchbench.akshaydahiya.site/" target="_blank" rel="noopener">Searchbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://aispider.akshaydahiya.site/" target="_blank" rel="noopener">AI Spider <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://workbench.akshaydahiya.site/" target="_blank" rel="noopener">Workbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://marai.akshaydahiya.site/" target="_blank" rel="noopener">MarAI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        </ul>
+        <div class="cta__foot">
+          <span>India, GMT+5:30</span>
+          <span>Open to remote work</span>
+        </div>
+      </div>
+    <footer class="footer">
+      <p class="footer__legal">
+        <span>© 2026 Akshay Dahiya</span>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap</a>
+        <a href="robots.txt">robots</a>
+        <a href="#contact">akshaydahiya.site</a>
+      </p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg></a>
+        <a href="https://github.com/dahiyaakshay" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg></a>
+        <button type="button" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button>
+      </div>
+    </footer>
+    </div>
+
+  </section>
+</div>
+</main>
+
+<div class="search" id="searchModal" hidden>
+  <div class="search__backdrop" data-close-search></div>
+  <div class="search__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <div class="search__field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+      <input type="text" id="searchInput" placeholder="Search pages, work, articles…" autocomplete="off">
+      <kbd data-close-search>Esc</kbd>
+    </div>
+    <ul class="search__results" id="searchResults"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+
+<div class="ig-scrim" id="igScrim"></div>
+<aside class="ig-drawer" id="igDrawer" role="dialog" aria-modal="false" aria-labelledby="igDrawerTitle" aria-hidden="true">
+  <div class="ig-drawer__hd">
+    <div>
+      <div class="ig-drawer__kick" id="igDrawerKick">Terminology</div>
+      <h2 class="ig-drawer__title" id="igDrawerTitle">&nbsp;</h2>
+    </div>
+    <button class="ig-drawer__x" id="igDrawerClose" type="button" aria-label="Close definition">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="ig-drawer__bd ig" id="igDrawerBody"></div>
+  <div class="ig-drawer__ft">
+    <span id="igDrawerCount"></span>
+    <button class="ig-banner__btn" id="igDrawerAll" type="button">All terminology</button>
+  </div>
+</aside>
+
+<script>
+"use strict";
+
+
+/* ------------------------------------------------------------------ *
+ * TERMINOLOGY
+ * Every entry carries the seven fields the drawer renders: a plain
+ * definition, a technical one, a worked example, the correct and
+ * incorrect implementation, and what tends to follow from the latter.
+ * ------------------------------------------------------------------ */
+const TERMS = {
+"rag":{n:"Retrieval-Augmented Generation",
+ s:"An architecture that looks information up in an external source and hands it to a language model as context before the model writes its answer.",
+ t:"Introduced by Lewis et al. (2020) as a way to combine a parametric model (what the network learned in training) with a non-parametric memory (a searchable index). At inference the system retrieves passages for the query and conditions generation on them. No weights change.",
+ e:"Query: \"What is our refund window?\" → retrieve the three paragraphs of the current refund policy → generate an answer that quotes them.",
+ c:"Treat retrieval as the evidence layer and generation as the drafting layer, and keep a path from every claim back to a retrieved passage.",
+ i:"Describe RAG as training, fine-tuning or \"teaching\" the model your data.",
+ q:"The distinction matters operationally: RAG changes what is in the prompt, so fixing a wrong answer usually means fixing the index or the retrieval step, not the model."},
+
+"llm":{n:"Large Language Model",
+ s:"The model that writes the final answer, using both what it learned in training and whatever context it was given.",
+ t:"A transformer trained on large text corpora to predict tokens. It has no lookup mechanism of its own at inference: anything outside its weights has to arrive through the prompt.",
+ e:"The same model answers very differently depending on whether the retrieved product sheet is in the prompt or not.",
+ c:"Give the model the evidence it needs and ask it to stay inside that evidence.",
+ i:"Assume the model will say \"I don't know\" whenever the context is missing something.",
+ q:"Models are trained to be fluent and will often fill a gap with something plausible instead of refusing."},
+
+"knowledge-base":{n:"Knowledge Base",
+ s:"The collection of information the retrieval system is allowed to search when it answers a query.",
+ t:"A curated corpus plus the structures that make it searchable — an index, source identifiers, and per-document metadata such as owner, date, version and access level.",
+ e:"Product documentation, support macros, two years of release notes and the pricing page, each tagged with its source and last-reviewed date.",
+ c:"Organise information into identifiable sources with useful metadata, and record where each document came from.",
+ i:"Combine unrelated documents into one pile without source tracking or organisation.",
+ q:"A poorly organised knowledge base makes retrieval less relevant and makes answers much harder to audit when they go wrong."},
+
+"document-ingestion":{n:"Document Ingestion",
+ s:"The step that brings source files into the system and prepares them for processing.",
+ t:"Collection, parsing and normalisation of source material, usually with deduplication, format detection, and a record of origin, version and timestamp for each item.",
+ e:"A nightly job pulls the help centre, strips the navigation chrome, drops pages that have not changed, and stamps each one with its URL and crawl date.",
+ c:"Keep a stable identifier and a change record for every document so updates replace rather than duplicate.",
+ i:"Re-ingest the whole corpus on every run without deduplication.",
+ q:"Near-identical copies crowd the retrieved set and push genuinely different material out of it."},
+
+"text-extraction":{n:"Text Extraction",
+ s:"Pulling readable text out of the original file format.",
+ t:"Format-specific parsing — PDF layout reconstruction, HTML main-content extraction, OCR for scans, table and list recovery. Reading order and structural markers are the parts most often lost.",
+ e:"A two-column PDF extracted naively interleaves the columns, so sentences from different paragraphs end up joined together.",
+ c:"Check extraction output on the hardest formats in your corpus before indexing anything.",
+ i:"Assume every PDF and page extracts cleanly because most of them do.",
+ q:"Scrambled text is still indexed, still retrievable, and arrives at the model looking like legitimate evidence."},
+
+"chunking":{n:"Chunking",
+ s:"Splitting documents into smaller pieces so that retrieval can return the relevant part instead of a whole file.",
+ t:"Segmentation into retrievable units, typically by structure (headings, sections) or by size with overlap. Chunk size trades recall against precision: large chunks carry context but dilute the match, small chunks match sharply but lose the surrounding meaning.",
+ e:"A 40-page handbook split at its headings gives chunks like \"Section 4.2 — Parental leave, eligibility\" rather than page-sized fragments.",
+ c:"Preserve headings, context and document relationships when splitting, and carry the section title into each chunk.",
+ i:"Split at a fixed character count with no regard for where sentences, tables or sections end.",
+ q:"A chunk that begins mid-sentence or ends mid-table can be retrieved and read as if it were complete."},
+
+"metadata":{n:"Metadata",
+ s:"The facts about a document that sit alongside its text — source, date, author, product, version, access level.",
+ t:"Structured fields stored with each chunk. Used for filtering before or after the similarity search, for ranking signals, and for showing provenance in the answer.",
+ e:"{source: \"pricing-page\", updated: \"2026-02-11\", region: \"EU\", status: \"current\"}",
+ c:"Store metadata at chunk level, not just document level, and use it to filter out superseded or out-of-scope material.",
+ i:"Index text alone and sort it out later.",
+ q:"Without dates and status you cannot distinguish current documentation from the version it replaced."},
+
+"embeddings":{n:"Embeddings",
+ s:"Numerical representations of text that place passages with similar meanings near each other.",
+ t:"Dense vectors produced by an encoder model. Distance between vectors approximates semantic relatedness as that model learned it — which is a property of the model and its training data, not an objective measure of meaning.",
+ e:"\"How can AI improve aerospace simulation?\" and \"Machine learning applications in aircraft engineering\" share almost no words but sit close together in embedding space.",
+ c:"Use an embedding model suited to the language, domain and length of the content you are retrieving.",
+ i:"Assume that semantically similar text is automatically factually relevant.",
+ q:"The system can retrieve conceptually related but unsuitable passages — the right topic, the wrong product, the wrong year, or the opposite conclusion."},
+
+"vector-representation":{n:"Vector Representation",
+ s:"The list of numbers that stands in for a piece of text inside the retrieval system.",
+ t:"A fixed-length array of floats — commonly a few hundred to a few thousand dimensions. Individual dimensions carry no human-readable meaning; only relative positions do.",
+ e:"A 1,536-dimension vector beginning [0.0121, -0.0387, 0.0044, …] represents one chunk of a support article.",
+ c:"Re-embed content whenever you change embedding model, and keep the model version with the vectors.",
+ i:"Mix vectors from two different embedding models in one index.",
+ q:"Distances between vectors from different models are meaningless, so ranking silently becomes arbitrary."},
+
+"semantic-similarity":{n:"Semantic Similarity",
+ s:"How closely two pieces of text are related in meaning, measured by the distance between their vectors.",
+ t:"Usually cosine similarity or dot product over normalised embeddings. It measures relatedness as encoded by the embedding model; it does not measure correctness, recency or authority.",
+ e:"\"Cancel my plan\" scores highly against \"How to end a subscription\" and also, unhelpfully, against \"Why customers cancel\".",
+ c:"Treat the similarity score as one ranking signal among several.",
+ i:"Read a high similarity score as a guarantee that the passage answers the question.",
+ q:"Passages about a topic get retrieved as readily as passages that answer it."},
+
+"vector-database":{n:"Vector Database",
+ s:"A store that holds embeddings and finds the nearest ones to a query vector quickly.",
+ t:"A system combining vector storage, an approximate-nearest-neighbour index, metadata storage and filtering. Approximate search trades a small amount of recall for large gains in speed.",
+ e:"Ten million chunks indexed so that the top 50 nearest vectors come back in tens of milliseconds.",
+ c:"Store embeddings alongside source identifiers and useful metadata in the same record.",
+ i:"Store vectors without preserving references to the documents they came from.",
+ q:"Retrieved information becomes impossible to trace back to its original document, so nothing can be cited or verified."},
+
+"vector-index":{n:"Vector Index",
+ s:"The data structure that makes nearest-neighbour search fast enough to use.",
+ t:"Structures such as HNSW graphs or IVF partitions. Each exposes parameters that trade recall against latency and memory; defaults are rarely optimal for a specific corpus.",
+ e:"Raising the search breadth parameter returns more of the true nearest neighbours and costs more time per query.",
+ c:"Measure recall against an exact search on a sample before settling on index parameters.",
+ i:"Assume approximate search returns the same results as exact search.",
+ q:"Relevant passages can be missed entirely, and the failure is invisible — nothing errors, the answer is simply thinner."},
+
+"similarity-search":{n:"Similarity Search",
+ s:"Finding the stored passages whose vectors are closest to the query's vector.",
+ t:"k-nearest-neighbour retrieval over the index, returning the top k candidates with their scores. k is a design decision: too small misses evidence, too large floods the next stage.",
+ e:"Retrieve the 20 nearest chunks, then rerank them down to the 5 that actually go into the prompt.",
+ c:"Retrieve generously, then narrow deliberately with reranking or filtering.",
+ i:"Send everything the search returns straight to the model.",
+ q:"Loosely related passages crowd the context and compete with the ones that matter."},
+
+"metadata-filtering":{n:"Metadata Filtering",
+ s:"Restricting the search to documents whose attributes match the query's requirements.",
+ t:"Pre-filtering narrows the candidate set before the vector search; post-filtering removes results after it. Pre-filtering is more precise but can interact badly with approximate indexes when the filter is very selective.",
+ e:"Search only chunks where region = \"EU\" and status = \"current\" before ranking by similarity.",
+ c:"Filter on the attributes that make a document inapplicable — region, product, version, access level, date.",
+ i:"Rely on the embedding to work out that a 2019 document is out of date.",
+ q:"Embeddings carry no reliable sense of time or entitlement, so superseded and out-of-scope documents rank as well as current ones."},
+
+"semantic-search":{n:"Semantic Search",
+ s:"Retrieval by meaning rather than by matching words.",
+ t:"Query and documents are embedded into the same space and compared by vector distance, so related wording matches without lexical overlap.",
+ e:"\"laptop won't power on\" retrieves \"MacBook does not boot\".",
+ c:"Use it where users phrase things in their own words and vocabulary varies.",
+ i:"Use it alone for exact identifiers — part numbers, error codes, product SKUs.",
+ q:"Embeddings blur rare exact strings, so \"ERR_4412\" can retrieve \"ERR_4421\" with a comfortable score."},
+
+"keyword-search":{n:"Keyword Search",
+ s:"Retrieval by matching the actual words in the query against the words in the documents.",
+ t:"Sparse lexical retrieval, typically BM25, scoring on term frequency and inverse document frequency. Exact, interpretable, and blind to synonyms.",
+ e:"\"ERR_4412\" matches only documents containing that exact token.",
+ c:"Keep it for identifiers, names, codes and quoted phrases.",
+ i:"Discard it because semantic search is newer.",
+ q:"Rare exact strings are precisely where dense retrieval is weakest and lexical matching is strongest."},
+
+"hybrid-search":{n:"Hybrid Search",
+ s:"Running semantic and keyword search together and combining their results.",
+ t:"Scores from dense and sparse retrievers are merged, commonly with reciprocal rank fusion or a weighted blend. The two methods fail on different queries, so the union is more robust than either.",
+ e:"\"ERR_4412 on startup\" — the lexical side pins the code, the semantic side finds the pages about boot failures.",
+ c:"Use hybrid retrieval where queries mix natural language with exact identifiers.",
+ i:"Blend the scores arbitrarily and never measure whether the blend helped.",
+ q:"A badly weighted fusion can rank worse than either retriever alone while looking more sophisticated."},
+
+"reranking":{n:"Reranking",
+ s:"A second pass that reorders retrieved results by how well they actually answer the query.",
+ t:"Typically a cross-encoder that reads the query and the passage together, rather than comparing two independently computed vectors. More accurate and far more expensive, so it runs over a small candidate set.",
+ e:"Retrieve 50 candidates by vector search, rerank them, keep the top 5 for the prompt.",
+ c:"Retrieve relevant passages, then judge their usefulness before passing anything to the model.",
+ i:"Retrieve a large number of loosely related passages and send them all on without evaluation.",
+ q:"Irrelevant context distracts the model and measurably reduces answer quality."},
+
+"context-window":{n:"Context Window",
+ s:"How much input a model can take in one interaction.",
+ t:"The maximum number of tokens in a single request, covering system instructions, retrieved context, conversation history and the answer being generated. A large window is a capacity limit, not an instruction to fill it.",
+ e:"A 200,000-token window still produces better answers from 4 well-chosen passages than from 60 mediocre ones.",
+ c:"Prioritise the most relevant information and stay well inside the limit.",
+ i:"Send excessive, repetitive or contradictory material because it fits.",
+ q:"The model may overlook important details buried in the middle of a long context, or try to reconcile sources that contradict each other."},
+
+"grounding":{n:"Grounding",
+ s:"Tying what the model says to specific retrieved evidence.",
+ t:"A combination of prompt constraints (answer only from the provided context), output structure (claim plus citation), and verification (check each claim against the passage it cites).",
+ e:"\"Support responds within one business day [policy.md §3]\" — the bracket points to the passage that says so.",
+ c:"Require evidence for factual claims and provide source references where possible.",
+ i:"Assume that retrieving documents guarantees factual accuracy.",
+ q:"The model can still misread a source, merge two passages into a claim neither makes, or carry a correct citation on an incorrect sentence."},
+
+"citations":{n:"Citations",
+ s:"References in the answer pointing to the passages the claims came from.",
+ t:"Span-level or sentence-level attribution linking generated text to retrieved chunks and, through them, to original documents. Quality depends on whether the citation is verified or merely generated.",
+ e:"Each paragraph of the answer carries a footnote that opens the exact chunk it was drawn from.",
+ c:"Make citations resolvable, so a reader can open the source and check it.",
+ i:"Let the model write plausible-looking references without checking them against what was retrieved.",
+ q:"A fabricated or mismatched citation is worse than none: it transfers unearned confidence to the claim."},
+
+"hallucination":{n:"Hallucination",
+ s:"Content the model states as fact that its sources do not support.",
+ t:"Output that is fluent and well-formed but unsupported — invented figures, merged entities, plausible but non-existent features. Retrieval reduces the rate; it does not remove the failure mode.",
+ e:"A specific percentage appears in the answer that occurs nowhere in the retrieved passages.",
+ c:"Validate specific claims — numbers, names, dates, capabilities — against the passage that supposedly supports them.",
+ i:"Treat retrieval as a guarantee against invention.",
+ q:"The most dangerous hallucinations sit inside otherwise well-sourced answers, which is exactly where readers stop checking."},
+
+"geo":{n:"Generative Engine Optimization (GEO)",
+ s:"The practice of making content easier for generative search experiences to understand, consider and reference.",
+ t:"An optimization discipline, studied in Aggarwal et al. (2024), concerned with clarity, evidence, entity consistency and source usefulness. Distinct from RAG, which is the technical architecture some of those systems use.",
+ e:"Rewriting a product page so each specification is stated plainly and attributed, instead of implied across three marketing paragraphs.",
+ c:"Work on clarity, evidence and accuracy, which help readers and machine interpretation alike.",
+ i:"Treat it as a lever that makes a given assistant recommend your brand.",
+ q:"No optimization guarantees inclusion in a generated answer, and different products retrieve, rank and generate differently."},
+
+"entity":{n:"Entity",
+ s:"A distinct thing a system can recognise and track — a company, product, person or place.",
+ t:"A referent that can be identified consistently across documents. Consistent naming, clear relationships and stable descriptions make an entity easier to resolve; conflicting names split it into several.",
+ e:"\"Searchbench\", \"Search Bench\" and \"the Searchbench platform\" used interchangeably across a site.",
+ c:"Name products, brands and organisations consistently and describe them the same way everywhere.",
+ i:"Let naming drift between pages, campaigns and documentation.",
+ q:"Inconsistent naming makes an entity harder to resolve, and conflicting descriptions give a system no way to tell which is current."},
+
+"source-attribution":{n:"Source Attribution",
+ s:"Making it clear where a piece of information came from.",
+ t:"Provenance carried from original document through chunk and retrieval into the generated answer, so each claim can be traced back and checked.",
+ e:"An answer that names the report, the year and the page behind each figure it quotes.",
+ c:"Keep provenance intact at every stage of the pipeline.",
+ i:"Strip source information during processing and reconstruct it afterwards.",
+ q:"Attribution reconstructed after the fact is guesswork, and guessed attribution looks identical to real attribution."},
+
+"claim-validation":{n:"Claim Validation",
+ s:"Checking each factual statement in a draft against the source that is supposed to support it.",
+ t:"Claim extraction followed by verification against retrieved evidence, resolving to supported, unsupported, or needing review. Automatable in part; the judgement calls are not.",
+ e:"\"Reduces maintenance costs by 40%\" — the cited report discusses cost reduction but states no such figure.",
+ c:"Verify every important number, name and date against its original source.",
+ i:"Publish statistics because they appeared in a generated paragraph.",
+ q:"Specific-sounding figures are repeated and cited by others, and the error outlives the draft it started in."}
+};
+
+/* ------------------------------------------------------------------ *
+ * TOPIC 1 — the seven-stage RAG pipeline
+ * ------------------------------------------------------------------ */
+const STAGES = [
+{k:"Knowledge Sources", sub:"What goes in",
+ body:"Content enters the system from wherever it already lives. Nothing here is specific to AI — these are the documents an organisation already has, assembled into one searchable collection.",
+ items:["PDFs and reports","Websites and help centres","Internal documents","Databases and records","Product documentation","Research papers","Company knowledge"],
+ terms:["knowledge-base"],
+ c:"Organise information into identifiable sources with useful metadata.",
+ i:"Combine unrelated documents without source tracking or organisation.",
+ r:"A poorly organised knowledge base makes retrieval less relevant and much harder to audit."},
+
+{k:"Document Processing", sub:"Raw files become retrievable units",
+ body:"Source documents are parsed into text, cleaned of navigation and boilerplate, and split into pieces small enough to retrieve individually. This stage decides what a \"result\" can be.",
+ xform:["Raw documents","Text extraction","Cleaning","Chunking"],
+ terms:["document-ingestion","text-extraction","chunking","metadata"],
+ c:"Preserve headings, context and document relationships when processing content.",
+ i:"Remove important context or split documents at arbitrary boundaries.",
+ r:"Important information becomes difficult to retrieve, or arrives at the model without the context that made it meaningful."},
+
+{k:"Embeddings", sub:"Text becomes geometry",
+ body:"Each chunk is passed through an encoder that turns it into a vector. Passages with related meanings end up near each other, which is what lets retrieval work on wording the author never used.",
+ pair:{q:"How can AI improve aerospace simulation?", d:"Machine learning applications in aircraft engineering", note:"Almost no shared vocabulary. Close in embedding space."},
+ terms:["embeddings","vector-representation","semantic-similarity"],
+ c:"Use an embedding model suitable for the language and content being retrieved.",
+ i:"Assume that semantically similar text is automatically factually relevant.",
+ r:"The system retrieves conceptually related but unsuitable information — right topic, wrong product, wrong year."},
+
+{k:"Vector Database", sub:"Where the vectors live",
+ body:"Embeddings are stored and indexed so that the nearest ones to a query can be found in milliseconds across millions of chunks, with metadata kept alongside for filtering and provenance.",
+ terms:["vector-database","vector-index","similarity-search","metadata-filtering"],
+ c:"Store embeddings alongside source identifiers and useful metadata.",
+ i:"Store vectors without preserving their original source references.",
+ r:"Retrieved information becomes impossible to trace back to its original document, so nothing can be cited or verified."},
+
+{k:"Retrieval", sub:"The query arrives",
+ body:"A user asks something. The system searches the knowledge base and returns the passages it judges relevant. Several methods are available, and they fail on different kinds of query.",
+ query:"Which simulation tools are useful for aerospace engineering?",
+ methods:[["Semantic search","Matches meaning, not words","semantic-search"],["Keyword search","Matches exact terms and codes","keyword-search"],["Hybrid search","Runs both and merges the results","hybrid-search"],["Metadata filtering","Restricts by date, region, version","metadata-filtering"],["Reranking","Reorders by real relevance","reranking"]],
+ terms:["reranking","hybrid-search"],
+ c:"Retrieve relevant passages and evaluate their usefulness before passing them to the model.",
+ i:"Retrieve a large number of loosely related passages without evaluating relevance.",
+ r:"Irrelevant context distracts the model and reduces answer quality."},
+
+{k:"Augmentation", sub:"Building the prompt",
+ body:"The retrieved passages are assembled with the original question and the system's instructions into a single input. This is the whole of what the model will know about your situation.",
+ equation:[["User query","var(--info)"],["Retrieved context","var(--accent)"],["System instructions","var(--ink-2)"]],
+ terms:["context-window"],
+ c:"Prioritise the most relevant information and stay within the model's context limits.",
+ i:"Send excessive, repetitive or contradictory information because the window allows it.",
+ r:"The model may overlook details buried in a long context, or produce an inconsistent answer from sources that disagree."},
+
+{k:"Generation", sub:"The answer, and its limits",
+ body:"The model reads the assembled prompt and writes a response using the retrieved information together with its own capabilities. Retrieval improves the odds; it does not settle the question of accuracy.",
+ terms:["llm","grounding","citations","hallucination"],
+ c:"Require evidence for factual claims and provide source references where possible.",
+ i:"Assume that retrieving documents guarantees factual accuracy.",
+ r:"The model can still misinterpret sources, make unsupported claims, or generate incorrect information."}
+];
+
+/* Simulator 1 — retrieval quality. The company is invented. */
+const SIM1 = {
+query:'What are the advantages of Veridian Compute for aerospace engineering?',
+opts:[
+{id:"a", k:"Relevant retrieval", d:"Current, on-topic, from the right sources",
+ docs:[["ok","Aerospace case study","Named customer, dated this year, describes the simulation workload directly."],
+       ["ok","Product documentation","Current feature set with version numbers and stated limits."],
+       ["ok","Engineering capabilities page","Describes the compute and solver capabilities the question asks about."]],
+ why:"Hybrid search matched both the domain language (\"aerospace\", \"simulation\") and the product name as an exact token. A metadata filter restricted results to documents marked current, and reranking put the case study above the general marketing pages.",
+ quality:88, qlabel:"Specific, current, attributable",
+ answer:"For aerospace workloads, Veridian Compute is documented as supporting distributed solver runs and GPU-backed simulation, with a published case study describing a structural analysis pipeline. The documentation states the current limits on job size and cluster configuration.",
+ problems:["Even a good retrieval set reflects only what the company has published about itself.","The case study is one customer, not a benchmark.","Nothing here has been independently verified."],
+ improve:["Keep independent and third-party sources in the index alongside vendor material.","Carry the document date into the answer so the reader can judge freshness.","Require a citation per claim rather than per answer."]},
+
+{id:"b", k:"Poor retrieval", d:"Topically adjacent, substantively empty",
+ docs:[["bad","Unrelated blog articles","\"Five trends in cloud computing\" — matches on vocabulary, answers nothing."],
+       ["bad","Generic marketing content","Positioning copy with no specifications or figures."],
+       ["bad","Irrelevant documents","A hiring page and an event recap that mention aerospace in passing."]],
+ why:"Dense retrieval alone, with k set high and no reranking. Everything returned is about the general subject area, so similarity scores look healthy while the passages contain nothing that answers the question.",
+ quality:22, qlabel:"On-topic, uninformative",
+ answer:"Veridian Compute is a modern cloud platform that helps engineering teams work more efficiently and accelerate innovation across demanding technical workloads.",
+ problems:["The answer is fluent and says nothing checkable.","No specification, limit or figure appears anywhere.","High similarity scores gave no warning that the context was empty."],
+ improve:["Add a reranking stage and cut the passages that survive it to a handful.","Set a relevance floor and return \"not enough information\" below it.","Index the specification pages separately from the marketing pages."]},
+
+{id:"c", k:"Outdated retrieval", d:"Specific, confident, and wrong",
+ docs:[["warn","Old product documentation","Superseded two releases ago. Still indexed, still scores well."],
+       ["warn","Previous feature descriptions","Describes a capability that has since been renamed."],
+       ["warn","Outdated technical information","Cluster limits that no longer apply."]],
+ why:"Retrieval worked exactly as designed. Nothing in the pipeline filtered on date or document status, and embeddings carry no sense of time, so the archived documentation ranked as well as the current pages.",
+ quality:41, qlabel:"Precise and out of date",
+ answer:"Veridian Compute supports aerospace simulation through its cluster runtime, with a maximum job size of 256 nodes and the Trajectory Solver module for flight-dynamics work.",
+ problems:["This is the most dangerous of the three: it is specific, so it reads as well-grounded.","The node limit and the module name are both stale.","Citations point to real documents, which makes the answer look verified."],
+ improve:["Filter on status and date before the similarity search, not after.","Remove superseded documents from the index rather than leaving them to rank.","Surface the document date in the answer so staleness is visible."]}
+]};
+
+/* ------------------------------------------------------------------ *
+ * TOPIC 2 — SEO
+ * ------------------------------------------------------------------ */
+const SEO = {
+search:[{k:"Crawling",s:"Pages are fetched"},{k:"Indexing",s:"Content is stored and understood"},{k:"Ranking",s:"Results ordered for a query"},{k:"Search results",s:"What the user is shown"}],
+retrieval:[{k:"Query",s:"The question as asked"},{k:"Candidate retrieval",s:"Passages gathered"},{k:"Relevance evaluation",s:"Candidates judged"},{k:"Context assembly",s:"Evidence selected"},{k:"Generation",s:"The answer is written"}],
+meet:[["Information structure","Headings, sections and self-contained passages help a search engine understand a page and help a retrieval system return a fragment that still makes sense on its own."],
+["Accuracy and evidence","Verifiable claims with named sources are what a ranking system treats as quality and what a generation system can actually ground an answer in."],
+["Technical accessibility","Content a crawler cannot reach is content neither process can use. This is a precondition, not an optimization."],
+["Clear scope","A page that states who it is for and what it covers is easier to rank for the right query and easier to retrieve for the right question."]],
+topic:"Best project management software for small businesses",
+docs:[
+{t:"Project management software comparison", v:"ok", p:"Strong candidate",
+ w:"Addresses the query directly: it compares named products against criteria a small business would use. Section headings map onto the sub-questions a reader actually has, so individual passages stand on their own when retrieved."},
+{t:"Small business productivity guide", v:"warn", p:"Partially relevant",
+ w:"Shares the audience but not the subject. A section on choosing tools could be retrieved usefully; the rest is about something else. This is the case chunking affects most — retrieved whole it dilutes, retrieved by section it contributes."},
+{t:"Project management pricing guide", v:"ok", p:"Relevant to one facet",
+ w:"Answers the cost dimension of the query well. Useful alongside the comparison rather than instead of it, and only while the figures are current — pricing content goes stale faster than almost anything else on a site."},
+{t:"Enterprise software implementation guide", v:"bad", p:"Wrong audience",
+ w:"Topically close and practically wrong. It matches on vocabulary — software, implementation, teams — while describing procurement at a scale the reader does not operate at. A clear statement of audience is what separates this from the comparison page."},
+{t:"Unrelated technology news", v:"bad", p:"Not relevant",
+ w:"Shares general vocabulary and nothing else. It only becomes a problem when retrieval returns a large candidate set with no reranking, at which point it competes for space in the context window."}],
+dd:[
+{k:"Content Structure",
+ do:["Use descriptive headings.","Organise content into logical sections.","Answer specific questions.","Make relationships between topics clear."],
+ dont:["Use vague headings.","Combine unrelated subjects in one section.","Repeat keywords unnaturally.","Create content solely to increase word count."],
+ out:"Clearer information architecture, and content that stays interpretable when read in pieces."},
+{k:"Topical Relevance",
+ do:["Cover the subject comprehensively.","Address related user questions.","Explain important concepts.","Link related resources meaningfully."],
+ dont:["Publish unrelated content simply to target more keywords.","Create multiple near-identical pages.","Force irrelevant internal links."],
+ out:"More useful and contextually connected content, with fewer pages competing against each other."},
+{k:"Content Accuracy",
+ do:["Use reliable sources.","Verify facts and statistics.","Update outdated information.","Clearly distinguish facts from opinions."],
+ dont:["Invent statistics.","Use outdated references.","Publish unsupported claims.","Treat AI-generated information as automatically verified."],
+ out:"More trustworthy source material — which matters whether a human or a system is reading it."},
+{k:"Technical Accessibility",
+ do:["Ensure important content is accessible to crawlers.","Use appropriate HTML structure.","Maintain descriptive URLs.","Provide clear canonical signals.","Use structured data when applicable and accurate."],
+ dont:["Hide essential information behind inaccessible interfaces.","Create confusing URL variations.","Use structured data that misrepresents page content."],
+ out:"Content that can actually be reached and parsed, which is a precondition for everything else."}],
+exp:{
+ before:"Software for businesses is important. Businesses need tools. There are many software products. Some are useful for projects. Project teams need collaboration and software can help with collaboration. Pricing varies between products and businesses should consider pricing when choosing software for their projects and teams.",
+ fixes:[
+ {id:"h", k:"Add descriptive headings", s:"Give each idea a heading that states what it answers."},
+ {id:"s", k:"Separate unrelated topics", s:"Split selection, collaboration and pricing apart."},
+ {id:"d", k:"Add meaningful definitions", s:"Say what the terms mean instead of assuming."},
+ {id:"e", k:"Add supporting evidence", s:"Attach a concrete figure or source to each claim."},
+ {id:"l", k:"Include relevant internal links", s:"Point to the pages that go deeper."}],
+ dims:[["Information organization","org"],["Topic clarity","clar"],["Context preservation","ctx"],["Potential retrievability","ret"]]},
+myths:[
+["RAG is a Google ranking factor.","RAG is an AI architecture. It is not a documented direct Google ranking factor, and no search engine has published a ranking signal by that name. Google's own guidance for AI features in Search points back to ordinary content quality and technical accessibility rather than to anything RAG-specific."],
+["Adding more keywords makes content more retrievable.","Keyword matching is one possible retrieval signal among several. Semantic retrieval identifies related concepts even when the exact wording differs, so repetition adds little and can make a passage read worse to the humans it was written for."],
+["Longer content always performs better.","Relevance, usefulness, clarity and information quality matter more than length. Length only helps when it carries information; padding dilutes the passages a retrieval system would otherwise rank well."],
+["Structured data automatically makes content appear in AI answers.","Structured data helps describe content to machines and can enable specific search features. It does not guarantee retrieval or citation, and markup that misrepresents the page is a policy problem rather than an optimisation."]]
+};
+
+/* ------------------------------------------------------------------ *
+ * TOPIC 3 — GEO
+ * ------------------------------------------------------------------ */
+const GEO = {
+flow:[{k:"User question",s:"Asked in natural language"},{k:"Search / retrieval",s:"Candidate sources gathered"},{k:"Source selection",s:"Relevance and usefulness"},{k:"Context assembly",s:"Evidence for the answer"},{k:"AI generation",s:"The response is written"},{k:"Answer & references",s:"What the user sees"}],
+stages:[
+["User question","\"Which accounting software is best for freelancers in India?\" The user wants a usable recommendation, not a definition of accounting software. The specificity — freelancers, India — is what most content fails to address."],
+["Search and retrieval","The system identifies candidate sources from websites, indexed information, connected data or other sources available to it. Which sources are reachable at all differs from product to product."],
+["Source selection","Candidates are assessed for relevance, usefulness, credibility and other system-specific signals. This stage is where content quality does most of its work, and it is the least publicly documented part of any of these systems."],
+["Context assembly","Selected information is combined into the context that supports generation. Contradictions between sources are not resolved here; they are passed along."],
+["AI generation","The language model produces a response from the available information and its own capabilities. The same evidence yields different answers from different models."],
+["Answer and references","The response may include explanations, recommendations and citations, depending on the product. Some surface every source; some surface none."]],
+sim:{
+ query:"What are the best CRM platforms for small businesses?",
+ cos:[
+ {id:"A",k:"Company A",d:["Detailed product documentation","Clear feature descriptions","Verified customer case studies","Updated pricing information"]},
+ {id:"B",k:"Company B",d:["Thin product descriptions","Repetitive marketing language","No supporting evidence"]},
+ {id:"C",k:"Company C",d:["Detailed content","Outdated product features","Contradictory pricing information"]}],
+ strats:[
+ {id:"s1",k:"Relevant and current sources",d:"Filter on freshness and assess usefulness",
+  res:[["A","ok","Retrieved and usable","Feature descriptions and pricing are specific and dated, so claims about A can be stated with support."],
+       ["B","bad","Retrieved, little to use","Nothing in the content is concrete enough to turn into a supported statement."],
+       ["C","warn","Partly excluded","Current pages survive the freshness filter; the superseded feature list does not."]],
+  supported:"Feature-level statements about A. General category context from all three.",
+  missing:"Any independent comparison — all three sources are the companies' own.",
+  could:"Describe what each platform documents about itself, with dates, and say where the evidence is thin.",
+  risk:"Reading a vendor's own documentation as a verified claim about the market."},
+ {id:"s2",k:"Keyword overlap only",d:"Rank by term matching, no quality assessment",
+  res:[["A","warn","Ranked by vocabulary","A's documentation is precise, which means fewer repeated keywords — it can rank below thinner pages."],
+       ["B","bad","Ranked highly","Repetitive marketing copy is dense in the query's exact terms, which is what this strategy rewards."],
+       ["C","warn","Ranked highly","Volume of matching text, including the outdated sections."]],
+  supported:"Very little. The highest-ranked passages contain the fewest checkable facts.",
+  missing:"Specifications, pricing and evidence — present in the corpus, not in the retrieved set.",
+  could:"Produce a generic comparison that reads like a summary of marketing copy, because that is what it is.",
+  risk:"Repeating promotional superlatives as though they were findings."},
+ {id:"s3",k:"No freshness check",d:"Relevance assessed, recency ignored",
+  res:[["A","ok","Retrieved and usable","Current and clear, so it contributes well."],
+       ["B","bad","Retrieved, little to use","Still contains nothing substantive."],
+       ["C","bad","Retrieved and misleading","Outdated features and contradictory pricing arrive looking exactly as credible as current material."]],
+  supported:"Statements about A. Statements about C that happen to come from its current pages.",
+  missing:"Any signal distinguishing C's current pages from its superseded ones.",
+  could:"State C's pricing confidently and incorrectly, citing a real page that is simply out of date.",
+  risk:"The highest-confidence error in the set: specific, cited, and wrong."}]},
+dd:[
+{k:"Answer Clarity",
+ do:["Answer questions directly.","Explain technical concepts.","Use clear descriptive headings.","Provide useful context."],
+ dont:["Write vague introductions.","Hide the answer under unnecessary filler.","Repeat generic AI-generated paragraphs."],
+ out:"Passages that carry their meaning on their own, which is how they get read when retrieved."},
+{k:"Evidence and Authority",
+ do:["Support factual statements with reliable sources.","Publish original research where possible.","Include verifiable examples.","Identify authors and relevant expertise."],
+ dont:["Invent customer testimonials.","Publish fake statistics.","Make unsupported superlative claims.","Confuse promotional language with evidence."],
+ out:"Claims a system can attribute, and a reader can check."},
+{k:"Entity Clarity",
+ do:["Clearly identify products, brands, people and organizations.","Maintain consistent naming.","Describe features accurately.","Keep company and product information updated."],
+ dont:["Use inconsistent product names.","Publish conflicting company information.","Mix unrelated entities without clarification."],
+ out:"One resolvable entity rather than several partial ones."},
+{k:"Content Freshness",
+ do:["Review time-sensitive information.","Update product specifications.","Correct outdated statistics.","Remove or qualify obsolete claims."],
+ dont:["Leave old pricing presented as current.","Recycle expired statistics.","Publish contradictory information across pages."],
+ out:"Fewer confident, well-cited, out-of-date answers about you."},
+{k:"Source Visibility",
+ do:["Link to relevant original research.","Provide citations for factual claims.","Maintain accessible supporting resources."],
+ dont:["Invent references.","Use irrelevant citations.","Attribute claims to sources that do not support them."],
+ out:"A chain from claim to evidence that survives being quoted elsewhere."}],
+myths:[
+["GEO guarantees that an assistant will recommend your brand.","GEO practices can improve content clarity and usefulness. No optimization guarantees inclusion in a generated answer — the decision sits inside systems whose retrieval and ranking are not published."],
+["RAG and GEO are the same thing.","RAG is a technical retrieval-and-generation architecture. GEO is an optimization discipline concerned with visibility in generative experiences. One is a way of building a system; the other is a way of preparing content."],
+["More mentions of a brand automatically mean more AI visibility.","Relevance, evidence, source quality and system-specific retrieval processes all matter. Volume of mentions is not a documented signal in any of these products."],
+["One optimization technique works across every AI search platform.","AI products differ in their information sources, retrieval methods and answer-generation systems. A technique that helps in one may be irrelevant in another, and none of them publish enough to make this knowable in advance."]],
+checklist:[
+["Is the brand clearly identified?","Consistent naming, a clear description, one canonical page."],
+["Are product descriptions accurate?","They match what the product currently does."],
+["Are claims supported by evidence?","Figures and superlatives trace to a source."],
+["Is original research available?","Something on the site exists nowhere else."],
+["Is information current?","Pricing, specs and statistics have been reviewed."],
+["Are related entities clearly connected?","Products, people and the company link to each other."],
+["Are important pages accessible?","Key content is not locked behind an interface a crawler cannot read."],
+["Are sources and references trustworthy?","Citations resolve, and support what they are cited for."]]
+};
+
+/* ------------------------------------------------------------------ *
+ * TOPIC 4 — Content creation
+ * ------------------------------------------------------------------ */
+const CC = {
+sources:["Brand guidelines","Product documentation","Customer research","Case studies","Previous articles","Industry reports","Internal knowledge bases"],
+flow:[{k:"Content brief",s:"Topic, audience, objective"},{k:"Retrieve research",s:"Pull the relevant sources"},{k:"Build context",s:"Assemble what the model sees"},{k:"Generate",s:"Draft with attribution"},{k:"Validate",s:"Check every claim"},{k:"Final content",s:"Reviewed and published"}],
+brief:[["Target topic","Benefits of predictive maintenance in manufacturing"],["Format","Educational blog article"],["Audience","Manufacturing operations managers"],["Objective","Explain benefits, applications and implementation considerations"]],
+picks:[
+{id:"r1",k:"Manufacturing industry report",rel:"Sector-level adoption context and the vocabulary operations managers use. Useful for framing; check the publication year before quoting anything from it.",
+ passage:"Condition-monitoring programmes are described across the sector as a shift from scheduled intervention to intervention triggered by observed equipment state."},
+{id:"r2",k:"Predictive maintenance documentation",rel:"The mechanism itself — what is measured, how thresholds are set, what the method cannot detect. This is where the technical accuracy of the article comes from.",
+ passage:"Vibration, temperature and current-draw signals are sampled continuously; deviation from an established baseline raises a maintenance indication before failure thresholds are reached."},
+{id:"r3",k:"Customer case study",rel:"A concrete implementation with named constraints. The one source that makes the article specific rather than generic — and the one most likely to be over-generalised.",
+ passage:"The site instrumented 40 motors across two lines. Over the following year, unplanned stoppages on those lines fell relative to the preceding year; the report attributes part of the change to scheduling, not to detection alone."},
+{id:"r4",k:"Technical research paper",rel:"Method and limitations stated precisely, including where the approach performs poorly. Good for the implementation-considerations section.",
+ passage:"Performance degrades where baseline data is sparse or where failure modes are not represented in the training window; the authors note that false indications carry their own operational cost."},
+{id:"r5",k:"Existing company blog post",rel:"Terminology and voice, and a check against repeating yourself. Weak as evidence — it is not a primary source for any factual claim.",
+ passage:"Earlier article covering the same subject at an introductory level, with no figures and no citations."}],
+/* The draft is assembled from whichever sources are selected. Nothing here is
+   a fixed paragraph: deselect a source and the sentences it supports leave the
+   draft, and the claims that rested on them stop resolving. */
+contrib:{
+ r1:[{t:"Across manufacturing, condition-monitoring programmes have shifted from intervening on a fixed schedule to intervening when equipment state indicates a need.",tag:"Sector framing"}],
+ r2:[{t:"Predictive maintenance uses equipment data and analytical methods to identify potential maintenance needs before failures occur.",tag:"Mechanism"},
+     {t:"Signals such as vibration, temperature and current draw are sampled continuously and compared against an established baseline.",tag:"Mechanism"}],
+ r3:[{t:"At one instrumented site, unplanned stoppages on the two affected lines fell over the following year \u2014 a change the report attributes partly to revised scheduling rather than to detection alone.",tag:"Evidence"}],
+ r4:[{t:"Where baseline data is sparse, or a failure mode is not represented in the data, indications become less reliable and false alarms carry their own operational cost.",tag:"Limitations"}],
+ r5:[]
+},
+order:["r1","r2","r3","r4","r5"],
+voiceOnly:{r5:"Selected for terminology and voice. It contributes no factual sentence, because it is not a primary source for any claim \u2014 which is exactly how a previous article should be used."},
+empty:"No sources selected. With nothing retrieved, the model has only the brief. It will still produce a fluent article about predictive maintenance \u2014 generic, unattributable, and close to what any competitor would get from the same prompt.",
+claims:[
+{id:"c1", k:"Mechanism claim", c:"\u201cVibration, temperature and current draw are sampled continuously and compared against a baseline.\u201d",
+ needs:"r2", needsName:"Predictive maintenance documentation",
+ ok:{v:"ok",k:"Supported",
+  w:"The documentation states this directly, in these terms, as the mechanism of the method. The claim does not go beyond what the source says.",
+  a:"Keep it, cite the documentation, and quote the source\u2019s own wording where the phrasing matters."},
+ no:{v:"bad",k:"Unsupported",
+  w:"The documentation is not in the retrieved context, so nothing supports this sentence. It happens to be correct \u2014 which is the problem. It would pass a read-through and fail an audit.",
+  a:"Retrieve the documentation, or cut the sentence. A claim that is true but unsourced is still an unsourced claim."}},
+{id:"c2", k:"The 40% figure", c:"\u201cPredictive maintenance reduces maintenance costs by 40%.\u201d",
+ needs:null,
+ no:{v:"bad",k:"Unsupported",
+  w:"No retrieved source contains this figure, and selecting every source available does not produce one. It is specific, memorable and entirely generated \u2014 the combination most likely to be quoted onward by someone else.",
+  a:"Remove it. If a cost figure is wanted, retrieve a source that states one and attribute the figure to that source along with its conditions."}},
+{id:"c3", k:"Downtime outcome", c:"\u201cUnplanned stoppages fell after instrumentation was installed.\u201d",
+ needs:"r3", needsName:"Customer case study",
+ ok:{v:"warn",k:"Needs review",
+  w:"The case study reports a fall on two instrumented lines over one year, and attributes part of it to scheduling changes. The claim as written drops the scope, the period and the attribution, turning a qualified observation into a general one.",
+  a:"Restate with the conditions the source gives, or drop the causal framing and present it as what one site reported."},
+ no:{v:"bad",k:"Unsupported",
+  w:"The case study is not in the retrieved context. Without it there is no outcome evidence at all, so this sentence has nothing behind it.",
+  a:"Retrieve the case study and restate the claim with its scope and period, or leave outcomes out of the article."}}],
+dd:[
+{k:"Research",do:["Retrieve relevant primary sources and reliable research.","Keep the retrieved passage next to the claim it supports."],dont:["Ask a model to invent research and statistics.","Accept a plausible citation without opening it."],out:"Claims you can defend when someone asks where the number came from."},
+{k:"Brand Voice",do:["Supply approved brand guidelines and writing examples.","Include samples of what the voice is not."],dont:["Expect the model to infer your brand identity.","Correct voice by rewriting output instead of fixing the context."],out:"Drafts that start closer to publishable, and stay consistent across writers."},
+{k:"Product Information",do:["Retrieve current product specifications and approved descriptions.","Filter out superseded documentation before retrieval."],dont:["Allow the model to invent product capabilities.","Leave old spec sheets in the index."],out:"Product claims that match the product as it currently exists."},
+{k:"Statistics",do:["Verify every important number against its original source.","Record the figure's scope, date and conditions alongside it."],dont:["Publish statistics because they appear in a generated paragraph.","Repeat a figure whose original source you have not seen."],out:"Figures that survive scrutiny, and an audit trail when they do not."},
+{k:"Content Differentiation",do:["Use original research, unique examples and real expertise.","Retrieve from material only you have."],dont:["Generate near-identical articles from the same generic context.","Publish what any competitor could generate from public sources."],out:"Content with a reason to exist beyond filling a slot in a calendar."},
+{k:"Editorial Review",do:["Validate claims, check attribution and review the finished article.","Treat unresolved claims as blockers, not as notes."],dont:["Assume retrieval eliminates hallucinations.","Review for tone and skip the facts."],out:"The step that catches what every earlier stage let through."}],
+ab:{
+ a:{k:"Without retrieved context",prompt:"Write an article about predictive maintenance in manufacturing.",
+  text:"Predictive maintenance is an increasingly important approach for modern manufacturing organisations. By leveraging data and advanced analytics, companies can move beyond reactive maintenance and unlock significant operational benefits. Industry research suggests substantial reductions in downtime and maintenance costs, making predictive maintenance a key priority for forward-thinking manufacturers looking to optimise their operations.",
+  marks:[["Generic explanation","bad"],["Broad claims","bad"],["No company-specific knowledge","bad"],["No verified supporting sources","bad"]],
+  note:"\"Industry research suggests substantial reductions\" names no research and no figure. There is nothing here to check, and nothing a competitor could not generate from the same prompt."},
+ b:{k:"With retrieved context",prompt:"Write an article about predictive maintenance in manufacturing using the supplied technical report, customer case study and company guidelines.",
+  marks:[["Specific technical context","ok"],["Information from supplied sources","ok"],["Consistent terminology","ok"],["Claims linked to evidence where supported","ok"]],
+  note:"Every sentence traces to a passage. Click any of them to see the source. Grounding is not the same as good writing or guaranteed accuracy — it makes the claims checkable, which is a precondition for both."}}
+};
+
+/* ------------------------------------------------------------------ *
+ * PART 6 — comparison, and the reference list
+ * ------------------------------------------------------------------ */
+const COMPARE = [
+["RAG","Ground AI generation with retrieved information","Retrieval and context","Technical architecture"],
+["SEO","Improve organic search discoverability and performance","Crawling, indexing, relevance and ranking","Optimization discipline"],
+["GEO","Improve content's potential visibility in generative AI experiences","Clarity, evidence and source usefulness","Optimization discipline"],
+["RAG-powered content creation","Generate content using relevant external knowledge","Research and contextual generation","Application"]];
+
+const BRANCHES = [
+["SEO","Content organization, semantic relevance and information quality.","var(--info)"],
+["GEO","Source usefulness, entity clarity and evidence-backed information.","var(--accent)"],
+["Content Creation","Research retrieval, brand context and claim validation.","var(--ok)"]];
+
+const REVIEWED = "5 December 2026";
+const SRCKIND = {
+ peer:["Peer-reviewed research","p-ok"],
+ doc:["Official product documentation","p-info"],
+ blog:["Vendor engineering write-up","p-warn"]};
+const REFS = [
+{k:"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",a:"Lewis, Perez, Piktus et al.",
+ s:"The paper that introduced the architecture and the term. Source for the point that RAG supplies context at inference rather than changing model weights.",
+ kind:"peer", d:"arXiv May 2020 \u00b7 NeurIPS 2020", u:"https://arxiv.org/abs/2005.11401"},
+{k:"GEO: Generative Engine Optimization",a:"Aggarwal, Murahari, Rajpurohit et al.",
+ s:"Frames generative engine optimization as a discipline and tests specific content changes against a simulated generative engine. Its results are experimental findings from that setup \u2014 not optimization rules that transfer to any named product.",
+ kind:"peer", d:"arXiv November 2023 \u00b7 ACM SIGKDD (KDD) 2024", u:"https://arxiv.org/abs/2311.09735"},
+{k:"AI features and your website",a:"Google Search Central",
+ s:"Google\u2019s own account of how AI features in Search interact with sites. Source for the position that there is no separate markup or ranking signal for AI features.",
+ kind:"doc", d:"Continuously updated \u00b7 no fixed publication date", u:"https://developers.google.com/search/docs/appearance/ai-features"},
+{k:"Optimizing your website for generative AI features on Google Search",a:"Google Search Central",
+ s:"Guidance on what does and does not help with AI features in Search.",
+ kind:"doc", d:"Continuously updated \u00b7 no fixed publication date", u:"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"},
+{k:"Top ways to ensure your content performs well in Google\u2019s AI experiences",a:"Google Search Central blog",
+ s:"Restates that the fundamentals of useful, reliable, people-first content apply to AI experiences in Search.",
+ kind:"doc", d:"May 2025", u:"https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search"},
+{k:"File search",a:"OpenAI platform documentation",
+ s:"How one vendor\u2019s hosted retrieval tool works, including its chunking and ranking behaviour.",
+ kind:"doc", d:"Continuously updated \u00b7 no fixed publication date", u:"https://developers.openai.com/api/docs/guides/tools-file-search"},
+{k:"Retrieval",a:"OpenAI platform documentation",
+ s:"Overview of the retrieval approaches available on that platform.",
+ kind:"doc", d:"Continuously updated \u00b7 no fixed publication date", u:"https://developers.openai.com/api/docs/guides/retrieval"},
+{k:"Introducing Contextual Retrieval",a:"Anthropic",
+ s:"Engineering write-up on attaching context to each chunk before embedding. Source for the point that a short context line per chunk improves retrieval. Vendor-published, evaluated on the authors\u2019 own setup.",
+ kind:"blog", d:"September 2024", u:"https://www.anthropic.com/engineering/contextual-retrieval"},
+{k:"Retrieval Augmented Generation (RAG) in Azure AI Search",a:"Microsoft Learn",
+ s:"Overview of RAG components and patterns, including retrieval methods other than vector search.",
+ kind:"doc", d:"Continuously updated \u00b7 no fixed publication date", u:"https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"}];
+
+/* Detail text behind each diagram node, keyed by the diagram's name. */
+const FLOWDETAIL = {
+ seosearch:[
+  "A crawler fetches pages it can reach and is permitted to fetch. Nothing downstream can happen to a page that is not reachable, so robots directives, link paths and render requirements decide what exists at all.",
+  "Fetched content is parsed, deduplicated and stored. The engine works out what the page is about, which canonical version to keep, and whether the page is worth keeping at all. Indexing is not guaranteed by crawling.",
+  "For a given query, indexed pages are ordered by many signals. This is the stage people mean by \"SEO rankings\", and the signals are proprietary, numerous, and not reducible to a checklist.",
+  "The user is shown an ordered list, increasingly alongside other features. Position is the outcome of the whole chain, which is why a change at one stage rarely moves it on its own."],
+ seoret:[
+  "A question in natural language, which may be phrased in ways no page uses. Nothing is matched against page titles here; the question is the starting point for a search, not a lookup key.",
+  "The system gathers passages that might be relevant, by semantic search, keyword search, or both. This is a recall step: the goal is not to miss anything useful.",
+  "Candidates are judged on whether they actually answer the question, often by reranking. This is a precision step, and it is where most of the quality difference between systems lives.",
+  "The passages that survive are assembled into the context the model will read, within a token budget. What is left out at this point cannot influence the answer.",
+  "The model writes an answer from that context. Different systems use different models, so identical evidence does not produce identical answers."],
+ geoflow:GEO.stages.map(x=>x[1]),
+ ccflow:[
+  "The brief fixes the topic, format, audience and objective. Everything downstream is judged against it, and a vague brief produces a draft that cannot be evaluated.",
+  "Relevant sources are pulled from the material the team already has. What you retrieve here is the ceiling on how specific the finished article can be.",
+  "The retrieved passages are combined with the brief, the audience, product information, brand voice and writing instructions. Only relevant material belongs in it.",
+  "The model drafts from that context. Attribution is attached as it writes, so each sentence can be traced back to the passage behind it.",
+  "Every factual claim is checked against the source that supposedly supports it. This is the stage that catches the specific-sounding figure nobody wrote down.",
+  "A reviewed article: structured, specific, attributed, and consistent with everything else you publish. Human editorial judgement is part of the stage, not a formality after it."]
+};
+
+/* ---- Types of RAG ---- */
+const RAGTYPES = [
+{k:"Naive RAG", s:"Retrieve once, then generate",
+ ch:"Fixed-size chunking, a single vector search, and whatever comes back goes straight into the prompt. No query rewriting, no reranking, no evaluation of what was retrieved.",
+ use:"A sensible baseline, and often enough for a small, clean, single-domain corpus where the questions resemble the documents.",
+ cost:"Fails quietly on questions phrased differently from the source material, and has no mechanism for noticing that it retrieved nothing useful."},
+{k:"Advanced RAG", s:"Work before and after the search",
+ ch:"Adds pre-retrieval steps (query rewriting, expansion, metadata filters) and post-retrieval steps (reranking, deduplication, compression). The retrieval itself may be unchanged.",
+ use:"When relevance is the bottleneck — the right passage is in the index but is not making it into the context.",
+ cost:"More moving parts, more latency, and each added stage is another thing to measure and tune."},
+{k:"Hybrid RAG", s:"Several retrieval methods, fused",
+ ch:"Combines dense and sparse retrieval, and sometimes structured sources — SQL, a knowledge graph, an API — with the results merged into one ranked set.",
+ use:"When queries mix natural language with exact identifiers, or when some of the answer lives in a database rather than in prose.",
+ cost:"Fusion weighting is a real design problem; a badly blended hybrid can rank worse than either method alone."},
+{k:"Agentic RAG", s:"The model decides what to look up",
+ ch:"The model chooses whether to retrieve, what to search for, and can run several rounds, call tools, and revise its plan before answering.",
+ use:"Multi-step questions, comparisons across sources, and anything where the right query is not known until something has been read.",
+ cost:"Much harder to make predictable or cheap, and far harder to debug: failures can come from the plan rather than the retrieval."}];
+
+/* ---- Where RAG fails ---- */
+const FAILURES = [
+{k:"Poor document extraction", st:"Upstream of everything",
+ look:"Answers quote text that reads as garbled, interleaved or truncated, or a document that clearly covers the question never appears in results.",
+ why:"Multi-column PDFs, scanned pages, tables and rendered-in-JavaScript content all extract badly by default. The broken text is still indexed and still retrievable.",
+ find:"Read a sample of chunks from your hardest formats as plain text. Not the source documents — the chunks.",
+ fix:"Test extraction per format before indexing. Use layout-aware parsing for PDFs and OCR for scans, and exclude what cannot be extracted cleanly rather than indexing it broken.",
+ term:"text-extraction"},
+{k:"Incorrect chunking", st:"Processing",
+ look:"Retrieved passages begin mid-sentence, end mid-table, or carry a conclusion without the condition attached to it.",
+ why:"Splitting at a fixed character count ignores where sections, sentences and tables end. A heading and the passage it governs land in different chunks.",
+ find:"Check whether a retrieved chunk still makes sense read entirely on its own, with no surrounding document.",
+ fix:"Split on structure where the document has it, carry the section heading into each chunk, and overlap boundaries. Attaching a short context line to each chunk before embedding measurably helps.",
+ term:"chunking"},
+{k:"Irrelevant retrieval", st:"Retrieval",
+ look:"The answer is fluent, on-topic and says nothing checkable. Similarity scores look healthy throughout.",
+ why:"Semantic similarity measures relatedness, not usefulness. With k set high and no reranking, passages about the subject crowd out passages that answer the question.",
+ find:"Log the retrieved set alongside the answer and read it. The failure is invisible in the output alone.",
+ fix:"Retrieve generously, then rerank and cut hard. Set a relevance floor and return an explicit \"not enough information\" below it.",
+ term:"reranking"},
+{k:"Outdated sources", st:"Index hygiene",
+ look:"A specific, confident, well-cited answer that is simply out of date. The most dangerous failure in the list.",
+ why:"Embeddings carry no sense of time. Superseded documentation ranks exactly as well as the current version unless something filters it out.",
+ find:"Ask questions whose answers you know changed recently, and check which document version was cited.",
+ fix:"Filter on status and date before the similarity search. Remove superseded documents from the index rather than leaving them to compete, and surface the document date in the answer.",
+ term:"metadata-filtering"},
+{k:"Missing context", st:"Augmentation",
+ look:"The answer is correct as far as it goes and omits the qualification that changes the decision — the exception, the region, the eligibility condition.",
+ why:"The qualifying passage was never retrieved, was cut to fit the context budget, or sat in a different chunk from the claim it qualifies.",
+ find:"Compare answers against the full source document for questions where you know a condition applies.",
+ fix:"Keep related passages together, retrieve neighbouring chunks alongside matches, and prioritise by relevance rather than truncating the tail of the context.",
+ term:"context-window"},
+{k:"Contradictory sources", st:"Augmentation",
+ look:"The answer hedges oddly, states two incompatible things, or picks one version with no indication that another exists.",
+ why:"Two retrieved passages disagree and nothing in the pipeline resolves them. The model is not told which source wins, so it guesses or averages.",
+ find:"Query topics where you know the documentation disagrees with itself. Most corpora have several.",
+ fix:"Resolve contradictions in the corpus, not in the prompt. Where both must stay, mark authority in metadata and instruct the model to surface the disagreement rather than silently resolve it.",
+ term:"metadata"},
+{k:"Hallucination despite retrieval", st:"Generation",
+ look:"A specific figure, feature or name appears in an otherwise well-sourced answer and exists in none of the retrieved passages.",
+ why:"Retrieval changes what is in the prompt; it does not change the model's disposition to produce fluent, complete-sounding text. Good surrounding citations are exactly where readers stop checking.",
+ find:"Extract the claims and check each against the passage cited for it. Verifying the citation resolves is not the same as verifying it supports the claim.",
+ fix:"Require claim-level attribution, verify citations programmatically where possible, and treat unresolved claims as blockers rather than notes.",
+ term:"hallucination"}];
+
+/* ---- The four acronyms ---- */
+const ACROS = [
+["RAG","Ground AI generation with retrieved information","Retrieval and context","Technical architecture","Well defined. Named in the 2020 paper that introduced it."],
+["SEO","Improve organic search discoverability and performance","Crawling, indexing, relevance and ranking","Optimization discipline","Well established, with decades of practice and official documentation."],
+["AEO","Be the direct answer rather than a link","Question-shaped content, concise answers, structured data","Optimization discipline","Loosely defined. Predates generative search; grew up around featured snippets and voice answers."],
+["GEO","Improve content's potential visibility in generative AI experiences","Clarity, evidence, entity consistency and source usefulness","Optimization discipline","Named in research in 2023. Often used interchangeably with AEO, which is a source of confusion rather than a real distinction."]];
+
+const TOPICS = [
+{id:"overview", k:"Overview", short:"Overview", n:"00"},
+{id:"rag", k:"What is RAG?", short:"What is RAG?", n:"01"},
+{id:"seo", k:"RAG for SEO", short:"RAG for SEO", n:"02"},
+{id:"geo", k:"RAG for GEO", short:"RAG for GEO", n:"03"},
+{id:"content", k:"RAG for Content Creation", short:"Content Creation", n:"04"},
+{id:"failures", k:"Where RAG Fails", short:"Where RAG Fails", n:"05"},
+{id:"compare", k:"SEO vs GEO vs AEO vs RAG", short:"The Comparison", n:"06"},
+{id:"refs", k:"References", short:"References", n:"07"}];
+const TRACKED = ["rag","seo","geo","content","failures","compare"];
+const EXPERIMENTS = {
+ "sim-retrieval":"Retrieval quality simulator",
+ "sim-seo-docs":"SEO relevance review",
+ "sim-seo-rewrite":"Content structure rebuild",
+ "sim-geo-strategy":"Brand visibility scenario",
+ "sim-geo-checklist":"Content readiness checklist",
+ "sim-cc-sources":"Research retrieval",
+ "sim-cc-claims":"Claim validation",
+ "sim-cc-ab":"With and without retrieval",
+ "sim-failures":"Failure modes",
+ "sim-ragtypes":"Types of RAG"};
+
+/* ================================================================== *
+ * STATE
+ * ================================================================== */
+const KEY = "ragfg.v1";
+const state = {
+  view:"rag", stage:0,
+  visited:new Set(), terms:new Set(), done:new Set(),
+  sim1:null, seoDoc:null, seoFix:new Set(), geoStrat:null, geoCheck:new Set(),
+  ccSrc:new Set(), ccClaim:null, ccAb:"a",
+  flow:{}, ragType:0, fail:0
+};
+function save(){
+  try{ sessionStorage.setItem(KEY, JSON.stringify({
+    v:[...state.visited], t:[...state.terms], d:[...state.done]
+  })); }catch(e){}
+}
+function load(){
+  try{
+    const r = JSON.parse(sessionStorage.getItem(KEY) || "null");
+    if(r){ (r.v||[]).forEach(x=>state.visited.add(x));
+           (r.t||[]).forEach(x=>state.terms.add(x));
+           (r.d||[]).forEach(x=>state.done.add(x)); }
+  }catch(e){}
+}
+function didExperiment(id){ if(!state.done.has(id)){ state.done.add(id); save(); paintProgress(); } }
+
+/* ================================================================== *
+ * HELPERS
+ * ================================================================== */
+const $ = s => document.querySelector(s);
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function term(id, label){
+  const t = TERMS[id]; if(!t) return esc(label||id);
+  return `<button class="term${state.terms.has(id)?" seen":""}" type="button" data-act="term" data-t="${id}">${esc(label||t.n)}</button>`;
+}
+function chips(ids, label){
+  return `<div class="termrow"><span class="lbl">${esc(label||"Terminology")}</span>` +
+    ids.map(id=>`<button class="tchip${state.terms.has(id)?" seen":""}" type="button" data-act="term" data-t="${id}"><i></i>${esc(TERMS[id].n)}</button>`).join("") + `</div>`;
+}
+const ICON = {
+  key:'<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>',
+  arr:'<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  back:'<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>',
+  q:'<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+  info:'<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg>',
+  tick:'<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg>',
+  dot:'<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/></svg>'
+};
+function meter(pct, color, left, right){
+  return `<div class="meter"><div class="meter__bar"><div class="meter__fill" style="width:${pct}%;background:${color}"></div></div>
+    <div class="meter__cap"><span>${esc(left)}</span><b>${right}</b></div></div>`;
+}
+function wrapText(s, max){
+  const w = String(s).split(" "); const out = []; let cur = "";
+  for(const x of w){ if((cur+" "+x).trim().length > max && cur){ out.push(cur); cur = x; } else cur = (cur?cur+" ":"")+x; }
+  if(cur) out.push(cur); return out.slice(0,2);
+}
+
+/* Flow diagram: SVG rail on wide screens, stacked list below 760px. */
+function flow(steps, name, active){
+  const n = steps.length, W = 1080, gap = 24, pad = 6;
+  const bw = (W - pad*2 - gap*(n-1))/n, y = 16;
+  // Wrap first, then size every box to the tallest one. A fixed height meant a
+  // two-line title pushed its sub-label out through the bottom of the node.
+  const kw = Math.floor((bw - 30) / 7.1), sw = Math.floor((bw - 30) / 5.7);
+  const wrapped = steps.map(st => ({ k: wrapText(st.k, kw), s: wrapText(st.s || "", sw) }));
+  const bh = Math.max(...wrapped.map(w => 42 + w.k.length * 15 + 5 + w.s.length * 12 + 9));
+  let s = `<div class="flow"><svg viewBox="0 0 ${W} ${y+bh+18}" role="img" style="min-width:${Math.max(700,n*132)}px" aria-label="${esc(name)} flow diagram, ${n} stages">`;
+  steps.forEach((st,i)=>{
+    const x = pad + i*(bw+gap), on = active === i;
+    s += `<g class="nd" data-act="flow" data-f="${esc(name)}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(st.k)}">
+      <rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="11" fill="${on?"var(--accent-soft)":"var(--surface-2)"}" stroke="${on?"var(--accent)":"var(--line)"}" stroke-width="${on?1.8:1}"/>
+      <circle cx="${x+17}" cy="${y+17}" r="9.5" fill="${on?"var(--accent)":"var(--line)"}"/>
+      <text class="fl-n" x="${x+17}" y="${y+21}" text-anchor="middle" font-size="10" fill="${on?"#fff":"var(--ink-2)"}">${i+1}</text>`;
+    // The sub-label starts below however many lines the title took.
+    wrapped[i].k.forEach((ln,j)=>{
+      s += `<text class="fl-k" x="${x+14}" y="${y+42+j*15}" font-size="12.5" font-weight="700" fill="${on?"var(--accent-ink)":"var(--ink)"}">${esc(ln)}</text>`;
+    });
+    const sy = y + 42 + wrapped[i].k.length * 15 + 5;
+    wrapped[i].s.forEach((ln,j)=>{
+      s += `<text class="fl-s" x="${x+14}" y="${sy+j*12}" font-size="10.5" fill="var(--ink-2)">${esc(ln)}</text>`;
+    });
+    s += `</g>`;
+    if(i < n-1){
+      const ax = x+bw+3, ay = y+bh/2;
+      s += `<path d="M${ax} ${ay}h${gap-10}" stroke="var(--line-2)" stroke-width="1.5"/>
+            <path d="m${ax+gap-14} ${ay-3.5} 4 3.5-4 3.5" fill="none" stroke="var(--line-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+    }
+  });
+  s += `</svg></div><div class="flowlist">`;
+  steps.forEach((st,i)=>{
+    s += `<div class="fl${active===i?" on":""}"><div class="fl__rail"><div class="fl__dot">${i+1}</div><div class="fl__line"></div></div>
+      <button class="fl__btn" type="button" data-act="flow" data-f="${esc(name)}" data-i="${i}"><b>${esc(st.k)}</b><span>${esc(st.s||"")}</span></button></div>`;
+  });
+  return s + `</div>`;
+}
+
+function correctIncorrect(c, i, r){
+  return `<div class="ci">
+    <div class="ci__c ok"><span class="lbl">${ICON.tick} Correct approach</span><p>${esc(c)}</p></div>
+    <div class="ci__c bad"><span class="lbl">${ICON.dot} Incorrect approach</span><p>${esc(i)}</p></div>
+    <div class="ci__r"><b>Result</b><span>${esc(r)}</span></div></div>`;
+}
+function ddCards(list, open){
+  return list.map((d,i)=>`<div class="dd">
+    <button class="dd__head" type="button" data-act="dd" data-i="${i}" aria-expanded="${open.has(i)}">
+      <span class="h3">${esc(d.k)}</span>
+      <span class="dd__k">${open.has(i)?"Hide":"Compare"} ${ICON.arr}</span></button>
+    ${open.has(i)?`<div class="dd__body">
+      <div class="dd__col do"><span class="dd__tag do">${ICON.tick} Do this</span><ul class="dd__list">${d.do.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div class="dd__col dont"><span class="dd__tag dont">${ICON.dot} Don't do this</span><ul class="dd__list">${d.dont.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div class="dd__out"><b>Expected result</b><span>${esc(d.out)}</span></div></div>`:""}
+  </div>`).join("");
+}
+function mythCards(list, open, key){
+  return list.map(([m,f],i)=>`<button class="myth${open.has(key+i)?" open":""}" type="button" data-act="myth" data-k="${key}${i}" aria-expanded="${open.has(key+i)}">
+    <span class="myth__t">${ICON.dot} Myth</span>
+    <span class="myth__q">${esc(m)}</span>
+    <span class="myth__hint">Tap to see what is actually the case</span>
+    <span class="myth__f"><span class="myth__ft">${ICON.tick} Fact</span><span class="myth__a">${esc(f)}</span></span></button>`).join("");
+}
+/* Every diagram node opens its own panel. Earlier only the RAG pipeline
+   handled clicks, so the other three diagrams looked interactive and were not. */
+function flowBlock(steps, name, label){
+  const i = Math.min(state.flow[name] ?? 0, steps.length-1);
+  const detail = (FLOWDETAIL[name] || [])[i] || "";
+  return `<div class="flowwrap">${flow(steps, name, i)}
+    <div class="stage" style="margin-top:14px">
+      <div class="stage__hd" style="padding-bottom:12px">
+        <div class="stage__kick">${esc(label||"Step")} ${i+1} of ${steps.length}</div>
+        <h4 class="h3">${esc(steps[i].k)}</h4>
+      </div>
+      <div class="stage__bd"><p style="font-size:14.5px;color:var(--ink-2);max-width:66ch">${esc(detail)}</p></div>
+    </div></div>`;
+}
+const openDD = new Set(), openMyth = new Set();
+
+/* ================================================================== *
+ * VIEW — OVERVIEW
+ * ================================================================== */
+const BLURB = {
+ rag:"The seven stages a question passes through, from source documents to a generated answer — and where each one can go wrong.",
+ seo:"Where retrieval and search optimization genuinely overlap, where they do not, and what that means for how content is written.",
+ geo:"How generative search experiences assemble answers, and what content can and cannot influence about that.",
+ content:"Using your own research, documentation and guidelines as the context a model writes from — and validating what comes back.",
+ failures:"Seven ways a retrieval system produces a confident wrong answer, what each looks like from the outside, and what actually fixes it.",
+ compare:"Four acronyms that are routinely used as though they were interchangeable, and the differences that matter."
+};
+function viewOverview(){
+  const tCount = state.terms.size, tTotal = Object.keys(TERMS).length;
+  const eCount = state.done.size, eTotal = Object.keys(EXPERIMENTS).length;
+  const vCount = TRACKED.filter(t=>state.visited.has(t)).length;
+  const overall = Math.round(((vCount/TRACKED.length)*0.4 + (tCount/tTotal)*0.3 + (eCount/eTotal)*0.3)*100);
+  return `
+  <div class="hero">
+    <span class="eyebrow">Interactive field guide</span>
+    <h2 class="h1">The RAG Field Guide</h2>
+    <p class="lede">How Retrieval-Augmented Generation works, and what it means for SEO, GEO and content creation. Four topics, built to be explored rather than read: open any term for its definition, run the simulators, and compare the approaches that work against the ones that quietly do not.</p>
+  </div>
+
+  <div class="sec">
+    <div class="topicgrid">
+      ${TRACKED.map(id=>{ const t = TOPICS.find(x=>x.id===id); const seen = state.visited.has(id);
+        return `<button class="tcard" type="button" data-act="go" data-v="${id}">
+          <span class="tcard__n">${t.n}</span><b>${esc(t.k)}</b><p>${esc(BLURB[id])}</p>
+          <span class="tcard__s${seen?"":" todo"}">${seen?ICON.tick+" Explored":ICON.dot+" Not yet opened"}</span></button>`; }).join("")}
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">—</span><h3 class="h2">Your progress</h3></div>
+    <div class="stats">
+      <div class="stat"><small>Topics explored</small><b>${vCount}<span style="font-size:15px;color:var(--ink-3)">/${TRACKED.length}</span></b>
+        <div class="meter__bar"><div class="meter__fill" style="width:${vCount/TRACKED.length*100}%;background:var(--accent)"></div></div></div>
+      <div class="stat"><small>Terms opened</small><b>${tCount}<span style="font-size:15px;color:var(--ink-3)">/${tTotal}</span></b>
+        <div class="meter__bar"><div class="meter__fill" style="width:${tCount/tTotal*100}%;background:var(--info)"></div></div></div>
+      <div class="stat"><small>Experiments run</small><b>${eCount}<span style="font-size:15px;color:var(--ink-3)">/${eTotal}</span></b>
+        <div class="meter__bar"><div class="meter__fill" style="width:${eCount/eTotal*100}%;background:var(--ok)"></div></div></div>
+      <div class="stat"><small>Overall</small><b>${overall}%</b>
+        <div class="meter__bar"><div class="meter__fill" style="width:${overall}%;background:var(--warn)"></div></div></div>
+    </div>
+    <div class="row" style="margin-top:14px">
+      <button class="tchip" type="button" data-act="allterms"><i></i>Browse all ${tTotal} terms</button>
+      ${eCount? Object.keys(EXPERIMENTS).filter(k=>state.done.has(k)).map(k=>`<span class="tchip" style="cursor:default;color:var(--ok);border-color:color-mix(in srgb,var(--ok) 35%,transparent)">${ICON.tick}${esc(EXPERIMENTS[k])}</span>`).join("") : ""}
+    </div>
+    <p style="font-size:12.5px;color:var(--ink-3);margin-top:12px">Progress is kept for this browser session only. Nothing is sent anywhere.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">—</span><h3 class="h2">Reference sections</h3></div>
+    <div class="grid g2">
+      <button class="tcard" type="button" data-act="go" data-v="compare"><span class="tcard__n">06</span>
+        <b>SEO vs GEO vs AEO vs RAG</b><p>A comparison table and a connected diagram, with the terminology disputes stated rather than smoothed over.</p></button>
+      <button class="tcard" type="button" data-act="go" data-v="refs"><span class="tcard__n">07</span>
+        <b>References</b><p>Nine sources, each labelled by type and date, with every link verified. Last reviewed ${esc(REVIEWED)}.</p></button>
+    </div>
+  </div>`;
+}
+
+function viewCompare(){
+  return `
+  <span class="eyebrow">Topic 06</span>
+  <h2 class="h1">SEO vs GEO vs AEO vs RAG</h2>
+  <p class="lede" style="margin-top:12px">Four acronyms, used interchangeably in a great deal of writing, describing three different kinds of thing.</p>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">6.1</span><h3 class="h2">Side by side</h3></div>
+    <div class="tbl"><table>
+      <thead><tr><th>Term</th><th>Primary purpose</th><th>Main focus</th><th>What it is</th><th>How settled the term is</th></tr></thead>
+      <tbody>${ACROS.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join("")}</tbody>
+    </table></div>
+    <div class="note warn" style="margin-top:14px">${ICON.info}<span><b>AEO and GEO are not cleanly separable.</b> AEO grew up around featured snippets, voice answers and other direct-answer formats; GEO was named in research about generative engines. In practice many people use them for the same work, and some use AEO as the umbrella and GEO as the subset, or the reverse. Neither is defined by a platform, so treat a confident taxonomy of the two as a marketing position rather than a technical one.</span></div>
+    <div class="note" style="margin-top:12px">${ICON.info}<span><b>The one real structural difference.</b> RAG is something you build. SEO, AEO and GEO are things you do to content you publish, in the hope of influencing systems you do not control and cannot inspect. That asymmetry is why the first can be tested and the other three largely cannot.</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">6.2</span><h3 class="h2">How they connect</h3></div>
+    <div class="card pad-lg" style="margin-top:14px">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:0">
+        <div style="background:var(--accent);color:#fff;font-family:var(--display);font-weight:800;padding:9px 20px;border-radius:99px;font-size:14px">RAG</div>
+        <div style="width:1.5px;height:20px;background:var(--line-2)"></div>
+        <div style="border:1px solid var(--line);background:var(--surface-2);padding:9px 18px;border-radius:10px;font-size:13.5px;text-align:center">Information retrieval and context</div>
+        <div style="width:1.5px;height:20px;background:var(--line-2)"></div>
+        <div style="font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3);font-weight:700;margin-bottom:14px">Three application areas</div>
+      </div>
+      <div class="grid g3">${BRANCHES.map(([k,d,c])=>`<div style="border:1px solid var(--line);border-top:3px solid ${c};border-radius:0 0 var(--r-sm) var(--r-sm);padding:14px 15px;background:var(--surface-2)">
+        <b style="font-family:var(--display);font-size:14.5px;color:${c};display:block;margin-bottom:5px">${esc(k)}</b>
+        <span style="font-size:13.5px;color:var(--ink-2)">${esc(d)}</span></div>`).join("")}</div>
+    </div>
+    <div class="note" style="margin-top:14px">${ICON.info}<span><b>These overlap, but they are not interchangeable.</b> RAG is a technical architecture. SEO, AEO and GEO are optimization disciplines. Content creation is an application where RAG can be useful.</span></div>
+  </div>
+  ${pager("compare")}`;
+}
+
+/* ================================================================== *
+ * VIEW — TOPIC 5: WHERE RAG FAILS
+ * ================================================================== */
+function viewFailures(){
+  const f = FAILURES[state.fail];
+  return `
+  <span class="eyebrow">Topic 05</span>
+  <h2 class="h1">Where RAG fails</h2>
+  <p class="lede" style="margin-top:12px">Retrieval does not remove failure, it relocates it. These are the seven places it ends up — each one producing an answer that looks like every other answer.</p>
+
+  <div class="sec">
+    <div class="prose">
+      <p>Every failure below shares a property that makes it dangerous: <strong>the output gives no sign of it.</strong> A system retrieving garbled text, superseded documentation or nothing useful at all still returns a fluent, well-formed, confident paragraph. There is no error state.</p>
+      <p>That is why the detection column matters more than the fix. Most of these are found by reading what was retrieved, not by reading what was generated.</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">5.1</span><h3 class="h2">The seven failure modes</h3>
+      <span style="font-size:12.5px;color:var(--ink-3);margin-left:auto">Select one</span></div>
+    <div class="row" style="margin-bottom:16px">${FAILURES.map((x,i)=>`<button class="tchip" type="button" data-act="fail" data-i="${i}"
+      style="${state.fail===i?"border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink);font-weight:600":""}">
+      <i style="background:${state.fail===i?"var(--accent)":"var(--bad)"}"></i>${esc(x.k)}</button>`).join("")}</div>
+    <div class="stage">
+      <div class="stage__hd">
+        <div class="stage__kick">Failure ${state.fail+1} of ${FAILURES.length} · ${esc(f.st)}</div>
+        <h4 class="h2" style="font-size:22px">${esc(f.k)}</h4>
+      </div>
+      <div class="stage__bd">
+        <div class="panelrow">
+          <div class="minicard"><span class="lbl" style="color:var(--bad)">What it looks like</span><p>${esc(f.look)}</p></div>
+          <div class="minicard"><span class="lbl" style="color:var(--warn)">Why it happens</span><p>${esc(f.why)}</p></div>
+          <div class="minicard"><span class="lbl" style="color:var(--info)">How to detect it</span><p>${esc(f.find)}</p></div>
+          <div class="minicard"><span class="lbl" style="color:var(--ok)">${ICON.tick} What fixes it</span><p>${esc(f.fix)}</p></div>
+        </div>
+        ${chips([f.term], "Related term")}
+      </div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button class="pg" type="button" data-act="fail" data-i="${(state.fail+FAILURES.length-1)%FAILURES.length}" style="flex:1;max-width:260px">${ICON.back}<span><small>Previous failure</small><b>${esc(FAILURES[(state.fail+FAILURES.length-1)%FAILURES.length].k)}</b></span></button>
+      <button class="pg next" type="button" data-act="fail" data-i="${(state.fail+1)%FAILURES.length}" style="flex:1;max-width:260px"><span><small>Next failure</small><b>${esc(FAILURES[(state.fail+1)%FAILURES.length].k)}</b></span>${ICON.arr}</button>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="keynote">${ICON.key}<div><b>The pattern underneath all seven</b>
+      <p>Six of these are failures of the material or the pipeline, and are fixed upstream of the model. Only the last one is the model itself. Teams usually reach for a better model first, which is the one change that addresses the smallest share of the problem.</p></div></div>
+  </div>
+  ${pager("failures")}`;
+}
+
+/* ================================================================== *
+ * VIEW — REFERENCES
+ * ================================================================== */
+function viewRefs(){
+  return `
+  <span class="eyebrow">Topic 07</span>
+  <h2 class="h1">References</h2>
+  <p class="lede" style="margin-top:12px">Every link below was checked before publication. Nothing in this guide cites a source that is not on this list.</p>
+
+  <div class="sec">
+    <div class="grid g3" style="margin-bottom:18px">
+      ${Object.entries(SRCKIND).map(([k,[label,cls]])=>`<div class="minicard" style="background:var(--surface)">
+        <span class="doc__pill ${cls}" style="align-self:flex-start;padding:4px 9px">${esc(label)}</span>
+        <p>${esc(k==="peer"?"Reviewed by other researchers before publication. The strongest evidence here, and still specific to the setup it was tested on."
+          :k==="doc"?"Written by the company that built the product. Authoritative about that product, and silent about everything it chooses not to document."
+          :"Published by a vendor about its own methods. Useful and specific, evaluated on the authors\u2019 own setup rather than independently.")}</p></div>`).join("")}
+    </div>
+    <div class="reflist">${REFS.map((r,i)=>{ const [label,cls] = SRCKIND[r.kind];
+      return `<div class="ref"><span class="ref__n">${String(i+1).padStart(2,"0")}</span>
+      <span class="min0">
+        <span style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:3px">
+          <span class="doc__pill ${cls}">${esc(label)}</span>
+          <span style="font-size:12px;color:var(--ink-3);font-family:var(--mono)">${esc(r.d)}</span></span>
+        <b>${esc(r.k)}</b>
+        <span style="color:var(--ink-3);font-size:12.5px">${esc(r.a)}</span>
+        <span>${esc(r.s)}</span>
+        <a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.u)}</a></span></div>`;}).join("")}</div>
+    <div class="note" style="margin-top:16px">${ICON.info}<span><b>Last reviewed ${esc(REVIEWED)}.</b> Four of these are living documentation pages with no fixed publication date; what they say can change without notice, and the summaries here describe them as of that review. Research findings describe the systems and setups they were tested on, and do not transfer automatically to a named commercial product.</span></div>
+  </div>
+  ${pager("refs")}`;
+}
+
+/* ================================================================== *
+ * VIEW — TOPIC 1: WHAT IS RAG?
+ * ================================================================== */
+function viewRag(){
+  const st = STAGES[state.stage];
+  let detail = `<div class="stage"><div class="stage__hd">
+      <div class="stage__kick">Stage ${state.stage+1} of 7 · ${esc(st.sub)}</div>
+      <h4 class="h2" style="font-size:22px">${esc(st.k)}</h4>
+      <p style="color:var(--ink-2);font-size:15px;max-width:66ch">${esc(st.body)}</p></div>
+    <div class="stage__bd">`;
+  if(st.items) detail += `<div class="row">${st.items.map(x=>`<span class="tchip" style="cursor:default">${esc(x)}</span>`).join("")}</div>`;
+  if(st.xform) detail += `<div class="xform">${st.xform.map((x,i)=>(i?ICON.arr:"")+`<code>${esc(x)}</code>`).join("")}</div>`;
+  if(st.pair) detail += `<div class="panelrow">
+      <div class="minicard"><span class="lbl">Query</span><p style="font-family:var(--mono);font-size:12.5px;color:var(--ink)">${esc(st.pair.q)}</p></div>
+      <div class="minicard"><span class="lbl">Potentially relevant document</span><p style="font-family:var(--mono);font-size:12.5px;color:var(--ink)">${esc(st.pair.d)}</p></div></div>
+      <div class="note">${ICON.info}<span>${esc(st.pair.note)} Related meaning is not the same as relevant evidence — see ${TERMS["semantic-similarity"].n.toLowerCase()}.</span></div>`;
+  if(st.query) detail += `<div class="query">${ICON.q}<p>${esc(st.query)}</p></div>`;
+  if(st.methods) detail += `<div class="grid g3">${st.methods.map(([k,d,t])=>`<button class="minicard" type="button" data-act="term" data-t="${t}" style="cursor:pointer;text-align:left">
+      <span class="lbl">${esc(k)}</span><p>${esc(d)}</p></button>`).join("")}</div>`;
+  if(st.equation) detail += `<div class="xform" style="justify-content:center">${st.equation.map((e,i)=>(i?`<span style="color:var(--ink-3);font-size:17px">+</span>`:"")+`<code style="border-color:${e[1]};color:${e[1]}">${esc(e[0])}</code>`).join("")}
+      <span style="color:var(--ink-3);font-size:17px">=</span><code style="background:var(--accent);color:#fff;border-color:var(--accent)">Augmented prompt</code></div>`;
+  if(st.terms) detail += chips(st.terms, "Open a term");
+  detail += correctIncorrect(st.c, st.i, st.r) + `</div></div>`;
+
+  return `
+  <span class="eyebrow">Topic 01</span>
+  <h2 class="h1">What is Retrieval-Augmented Generation?</h2>
+  <p class="lede" style="margin-top:12px">An AI architecture that retrieves relevant information from external knowledge sources and uses it to generate more informed, context-aware responses.</p>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">1.1</span><h3 class="h2">The fundamental concept</h3></div>
+    <div class="prose">
+      <p>A ${term("llm","language model")} answers from two things: what it learned during training, and whatever is in the conversation in front of it. Your documentation, this quarter's figures and anything published after training ended are absent unless something puts them there.</p>
+      <p>Something often does. Pasting a document into the prompt puts it there. So does a tool the model can call. ${term("rag","RAG")} is the case where a <em>retrieval system</em> does it automatically, selecting the relevant passages for each question from a collection too large to paste.</p>
+      <p>So the pipeline below is not the only way to get information to a model. It is the way that scales: the system searches an external ${term("knowledge-base")} and places the relevant passages in the prompt, for every question, without anyone choosing the documents by hand.</p>
+      <p>It is also worth separating two things people often merge. A bare language model has no lookup mechanism. A product built around one — an assistant with search, tools and retrieval attached — is a <em>system</em>, and most of what it can do comes from that surrounding machinery rather than from the model alone.</p>
+      <p>The distinction that matters: <strong>the model does not change.</strong> Nothing is learned, stored or retrained. The input changes.</p>
+    </div>
+    <div class="keynote" style="margin-top:16px">${ICON.key}
+      <div><b>Key takeaway</b><p>RAG does not retrain an LLM. It supplies additional context at inference time.</p></div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">1.2</span><h3 class="h2">The RAG pipeline</h3>
+      <span style="font-size:12.5px;color:var(--ink-3);margin-left:auto">Select a stage</span></div>
+    ${flow(STAGES.map(s=>({k:s.k,s:s.sub})), "stage", state.stage)}
+    <div class="note" style="margin-top:14px">${ICON.info}<span><b>This is a common vector-based RAG architecture, not the only one.</b> Not every RAG system uses embeddings or a vector database. Retrieval can equally be ${term("keyword-search","keyword search")} over a full-text index, a ${term("hybrid-search","hybrid")} of the two, a SQL query against structured records, a traversal of a knowledge graph, or a call to a search API. Stages 3 and 4 are the parts that change; the shape of the pipeline does not.</span></div>
+    <div class="row" style="margin-top:12px">${["Full-text / BM25 index","SQL or structured records","Knowledge graph traversal","Search API call","Hybrid of several"].map(x=>`<span class="tchip" style="cursor:default">${esc(x)}</span>`).join("")}</div>
+    <div style="margin-top:16px">${detail}</div>
+    <div class="row" style="margin-top:12px">
+      <button class="pg" type="button" data-act="stagestep" data-d="-1" ${state.stage===0?"disabled":""} style="flex:1;max-width:240px">${ICON.back}<span><small>Previous stage</small><b>${state.stage>0?esc(STAGES[state.stage-1].k):"—"}</b></span></button>
+      <button class="pg next" type="button" data-act="stagestep" data-d="1" ${state.stage===6?"disabled":""} style="flex:1;max-width:240px"><span><small>Next stage</small><b>${state.stage<6?esc(STAGES[state.stage+1].k):"—"}</b></span>${ICON.arr}</button>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">1.3</span><h3 class="h2">Retrieval simulator</h3></div>
+    ${sim1()}
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">1.4</span><h3 class="h2">Types of RAG</h3>
+      <span style="font-size:12.5px;color:var(--ink-3);margin-left:auto">Select an approach</span></div>
+    <p class="prose" style="margin-bottom:14px">The pipeline above describes the shape. What varies between implementations is how much work happens around the retrieval step — and the names below are descriptive conventions rather than formal categories, so you will see them used loosely.</p>
+    <div class="opts" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+      ${RAGTYPES.map((t,i)=>`<button class="opt" type="button" data-act="ragtype" data-i="${i}" aria-pressed="${state.ragType===i}">
+        <b><i>${i+1}</i>${esc(t.k)}</b><span>${esc(t.s)}</span></button>`).join("")}
+    </div>
+    <div class="panelrow" style="margin-top:14px">
+      <div class="minicard" style="background:var(--surface)"><span class="lbl">What changes</span><p>${esc(RAGTYPES[state.ragType].ch)}</p></div>
+      <div class="minicard" style="background:var(--surface)"><span class="lbl" style="color:var(--ok)">When it is useful</span><p>${esc(RAGTYPES[state.ragType].use)}</p></div>
+      <div class="minicard" style="background:var(--surface)"><span class="lbl" style="color:var(--warn)">What it costs you</span><p>${esc(RAGTYPES[state.ragType].cost)}</p></div>
+    </div>
+  </div>
+  ${pager("rag")}`;
+}
+
+function sim1(){
+  const sel = SIM1.opts.find(o=>o.id===state.sim1);
+  return `<div class="sim">
+    <div class="sim__hd">
+      <span class="sim__tag">${ICON.dot} Interactive · simulated example</span>
+      <h4 class="h3">The same question, three retrieval sets</h4>
+      <p style="font-size:14px;color:var(--ink-2)">The model is identical in all three. Only what retrieval handed it changes.</p>
+    </div>
+    <div class="sim__bd">
+      <div class="query">${ICON.q}<p>${esc(SIM1.query)}</p></div>
+      <div class="opts">${SIM1.opts.map((o,i)=>`<button class="opt" type="button" data-act="sim1" data-o="${o.id}" aria-pressed="${state.sim1===o.id}">
+        <b><i>${String.fromCharCode(65+i)}</i>${esc(o.k)}</b><span>${esc(o.d)}</span></button>`).join("")}</div>
+      <div class="out">${ sel ? `
+        <div>
+          <span class="lbl" style="font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)">Documents retrieved</span>
+          <div class="stack" style="gap:7px;margin-top:8px">${sel.docs.map(([v,k,d])=>`<div class="doc"><span class="doc__pill p-${v}">${v==="ok"?"Useful":v==="warn"?"Stale":"Weak"}</span><span class="min0"><b style="font-family:var(--display);display:block;font-size:14px">${esc(k)}</b>${esc(d)}</span></div>`).join("")}</div>
+        </div>
+        <div class="panelrow">
+          <div class="minicard"><span class="lbl">Why they were selected</span><p>${esc(sel.why)}</p></div>
+          <div class="minicard"><span class="lbl">Quality of retrieved context</span>
+            ${meter(sel.quality, sel.quality>70?"var(--ok)":sel.quality>35?"var(--warn)":"var(--bad)", sel.qlabel, sel.quality+"/100")}
+            <p style="font-size:12px;color:var(--ink-3)">Illustrative rating for this constructed example, not a measured score.</p></div>
+        </div>
+        <div><span class="lbl" style="font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)">Example generated response</span>
+          <div class="answer" style="margin-top:8px">${esc(sel.answer)}</div></div>
+        <div class="panelrow">
+          <div class="minicard"><span class="lbl" style="color:var(--bad)">Potential problems</span><ul>${sel.problems.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
+          <div class="minicard"><span class="lbl" style="color:var(--ok)">How to improve retrieval</span><ul>${sel.improve.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
+        </div>
+        <div class="disclaim">${ICON.info}<span><b>Simulated example.</b> &ldquo;Veridian Compute&rdquo; is a fictional company invented for this exercise. The documents, scores and responses are constructed to show how retrieval quality changes an answer. This is not an evaluation of any real product.</span></div>`
+      : `<p class="out__empty">Choose a retrieval scenario above to see what was retrieved, why, and what the model does with it.</p>` }</div>
+    </div></div>`;
+}
+
+/* ================================================================== *
+ * VIEW — TOPIC 2: RAG FOR SEO
+ * ================================================================== */
+function seoRewrite(){
+  const f = state.seoFix;
+  const parts = [];
+  if(f.has("h")) parts.push({h:"Choosing project management software"});
+  parts.push({p:"Small teams usually need three things from a project tool: a shared view of what is in progress, a way to hand work between people, and a cost that scales with headcount."});
+  if(f.has("d")) parts.push({p:"<strong>Project management software</strong> is a shared system of record for work: tasks, owners, dates and dependencies, visible to everyone on the team."});
+  if(f.has("s")) parts.push({h:"Collaboration"});
+  parts.push({p:"Collaboration features cover comments, mentions, file attachments and shared views. For a team under ten people this matters more than reporting, because coordination happens in the tool rather than in a weekly meeting."+(f.has("e")?" Where a team already coordinates in a chat tool, the deciding factor is usually whether the two integrate.":"")});
+  if(f.has("s")) parts.push({h:"Pricing"});
+  parts.push({p:"Most products price per user per month, with a free tier limited by project count or storage."+(f.has("e")?" Published list prices are a starting point: annual billing and nonprofit or startup discounts both change the figure, so compare the plan you would actually buy.":"")});
+  if(f.has("l")) parts.push({l:["Comparison of project management tools for small teams","Pricing guide: what each plan actually includes","How small teams run a weekly planning cycle"]});
+  return parts;
+}
+const SEODIMS = {
+ org:{base:"Single undifferentiated block", keys:["h","s"], good:"Sectioned, each with a stated subject"},
+ clar:{base:"Subject restated, never defined", keys:["d","h"], good:"Terms defined, scope stated up front"},
+ ctx:{base:"Sentences depend on the ones before", keys:["s","h"], good:"Passages stand on their own when read alone"},
+ ret:{base:"No passage answers a question", keys:["h","d","e","l"], good:"Several passages answer a specific question"}
+};
+function viewSeo(){
+  const doc = state.seoDoc!=null ? SEO.docs[state.seoDoc] : null;
+  const f = state.seoFix;
+  const score = Math.round((f.size/SEO.exp.fixes.length)*62) + 19;
+  return `
+  <span class="eyebrow">Topic 02</span>
+  <h2 class="h1">RAG meets SEO</h2>
+  <p class="lede" style="margin-top:12px">Explore how semantic retrieval, structured information and content quality intersect with modern search experiences.</p>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">2.1</span><h3 class="h2">Where the two actually overlap</h3></div>
+    <div class="prose">
+      <p>Traditional SEO is about helping search engines discover, crawl, understand and rank web content. RAG is about retrieving relevant passages from a collection to give an AI system context. They are different jobs.</p>
+      <p>What they share is the thing underneath both: <strong>relevance, information quality, structure and discoverability.</strong> Content organised so a ${term("chunking","passage")} stands on its own is easier for both a reader scanning a page and a retrieval system returning a fragment of it.</p>
+      <p>That overlap is real, and it is also the limit of the connection.</p>
+    </div>
+    <div class="note warn" style="margin-top:16px">${ICON.info}<span><b>Important distinction.</b> RAG is not a direct Google ranking factor. Publishing content optimized for a hypothetical RAG system does not guarantee higher Google rankings.</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">2.2</span><h3 class="h2">Two different processes</h3></div>
+    <p class="prose" style="margin-bottom:16px">These are frequently drawn as one diagram, which is where a lot of confusion starts. They are separate pipelines, built by different people for different purposes. Crawling, indexing and ranking are not stages of a RAG pipeline, and retrieval is not a step in Google's ranking process.</p>
+    <h4 class="h4" style="color:var(--info);letter-spacing:.11em;text-transform:uppercase;font-size:11px;margin-bottom:9px">A · How a search engine works</h4>
+    ${flowBlock(SEO.search, "seosearch", "Stage")}
+    <h4 class="h4" style="color:var(--accent);letter-spacing:.11em;text-transform:uppercase;font-size:11px;margin:26px 0 9px">B · How a retrieval-based system works</h4>
+    ${flowBlock(SEO.retrieval, "seoret", "Stage")}
+    <div class="sec__head" style="margin-top:28px"><h4 class="h3">Where they genuinely meet</h4></div>
+    <div class="grid g2">${SEO.meet.map(([k,d])=>`<div class="minicard" style="background:var(--surface)">
+      <span class="lbl" style="color:var(--ok)">${ICON.tick} ${esc(k)}</span><p>${esc(d)}</p></div>`).join("")}</div>
+    <div class="note warn" style="margin-top:14px">${ICON.info}<span>The overlap is in the <b>content</b>, not in the machinery. Work that makes a page clearer, better evidenced and easier to reach helps both processes. Nothing you do to a page inserts it into a RAG pipeline, and nothing about RAG changes how a page ranks.</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">2.3</span><h3 class="h2">Which of these is relevant?</h3></div>
+    <div class="sim"><div class="sim__hd">
+      <span class="sim__tag">${ICON.dot} Interactive</span>
+      <h4 class="h3">Target topic: &ldquo;${esc(SEO.topic)}&rdquo;</h4>
+      <p style="font-size:14px;color:var(--ink-2)">Five candidate documents. Select one to see why it would or would not earn a place in the retrieved context.</p></div>
+      <div class="sim__bd">
+        <div class="stack" style="gap:8px">${SEO.docs.map((d,i)=>`<button class="doc" type="button" data-act="seodoc" data-i="${i}" style="cursor:pointer;text-align:left;${state.seoDoc===i?"border-color:var(--accent);background:var(--accent-soft)":""}">
+          <span class="doc__pill p-${d.v}">${esc(d.p)}</span><span class="min0"><b style="font-family:var(--display);font-size:14px">${esc(d.t)}</b></span></button>`).join("")}</div>
+        <div class="out">${doc?`<div class="minicard"><span class="lbl">${esc(doc.t)}</span><p>${esc(doc.w)}</p></div>`:`<p class="out__empty">Select a document to see the reasoning.</p>`}</div>
+      </div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">2.4</span><h3 class="h2">SEO practices, side by side</h3></div>
+    <div class="stack">${ddCards(SEO.dd, openDD)}</div>
+    <div class="note" style="margin-top:14px">${ICON.info}<span>These are general SEO and content-quality practices. They are not guarantees of RAG retrieval or search rankings.</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">2.5</span><h3 class="h2">Can you build a better retrievable structure?</h3></div>
+    <div class="sim"><div class="sim__hd">
+      <span class="sim__tag">${ICON.dot} Interactive experiment</span>
+      <h4 class="h3">Rebuild a weak passage</h4>
+      <p style="font-size:14px;color:var(--ink-2)">Apply improvements and watch the passage change. Each one does something specific to the text.</p></div>
+      <div class="sim__bd">
+        <div class="panelrow">
+          <div class="minicard"><span class="lbl" style="color:var(--bad)">Before</span>
+            <p style="font-size:13.5px;line-height:1.6">${esc(SEO.exp.before)}</p></div>
+          <div class="minicard" style="background:var(--surface)"><span class="lbl" style="color:var(--ok)">After · ${f.size} of ${SEO.exp.fixes.length} applied</span>
+            <div style="display:flex;flex-direction:column;gap:9px">${seoRewrite().map(p=>
+              p.h?`<b style="font-family:var(--display);font-size:14px;color:var(--ink)">${esc(p.h)}</b>`
+              : p.l?`<ul style="margin:0;padding-left:17px;display:flex;flex-direction:column;gap:4px">${p.l.map(x=>`<li style="font-size:13px"><span style="color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px">${esc(x)}</span></li>`).join("")}</ul>`
+              : `<p style="font-size:13.5px;line-height:1.6">${p.p}</p>`).join("")}</div></div>
+        </div>
+        <div class="checks">${SEO.exp.fixes.map(x=>`<label class="chk"><input type="checkbox" data-act="seofix" data-i="${x.id}" ${f.has(x.id)?"checked":""}><span>${esc(x.k)}<small>${esc(x.s)}</small></span></label>`).join("")}</div>
+        <div class="panelrow">${SEO.exp.dims.map(([k,id])=>{
+          const d = SEODIMS[id], hit = d.keys.filter(x=>f.has(x)).length, pct = Math.round(hit/d.keys.length*100);
+          return `<div class="minicard"><span class="lbl">${esc(k)}</span>${meter(pct, pct>66?"var(--ok)":pct>0?"var(--warn)":"var(--bad)", pct>66?d.good:pct>0?"Partly addressed":d.base, pct+"%")}</div>`;}).join("")}</div>
+        <div class="minicard" style="background:var(--surface)"><span class="lbl">Illustrative heuristic</span>
+          ${meter(score, score>70?"var(--ok)":score>45?"var(--warn)":"var(--bad)", "Structure score", score+"/100")}
+          <p style="font-size:12.5px;color:var(--ink-3)">This number is computed from the boxes you ticked. It is a teaching device, not a measured search-engine metric, and no search engine publishes a score of this kind.</p></div>
+      </div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">2.6</span><h3 class="h2">Myths and facts</h3></div>
+    <div class="grid g2">${mythCards(SEO.myths, openMyth, "seo")}</div>
+  </div>
+  ${pager("seo")}`;
+}
+
+/* ================================================================== *
+ * VIEW — TOPIC 3: RAG FOR GEO
+ * ================================================================== */
+function viewGeo(){
+  const s = GEO.sim.strats.find(x=>x.id===state.geoStrat);
+  const done = state.geoCheck.size, tot = GEO.checklist.length;
+  const pct = Math.round(done/tot*100);
+  return `
+  <span class="eyebrow">Topic 03</span>
+  <h2 class="h1">RAG meets GEO</h2>
+  <p class="lede" style="margin-top:12px">How retrieval, source selection and AI-generated answers influence the way information and brands appear in generative search experiences.</p>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">3.1</span><h3 class="h2">What is GEO?</h3></div>
+    <div class="prose">
+      <p>${term("geo","Generative Engine Optimization")} is the practice of improving how content and information are understood, considered and potentially referenced by generative AI search experiences — Google AI Overviews, ChatGPT search, Perplexity, Microsoft Copilot and others.</p>
+      <p>It overlaps with RAG because several of those products retrieve before they generate. It is not the same thing.</p>
+    </div>
+    <div class="note warn" style="margin-top:16px">${ICON.info}<span><b>Different products, different architectures.</b> These systems use different retrieval, search, ranking and generation designs. They do not all run one identical RAG pipeline, and none of them publish enough detail to optimize against specifically. GEO is broader than RAG optimization.</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">3.2</span><h3 class="h2">How an AI answer gets assembled</h3></div>
+    <p class="prose" style="margin-bottom:16px">A general shape, not a specification. Each product implements these stages differently, and several of them are not documented publicly at all.</p>
+    ${flowBlock(GEO.flow, "geoflow", "Stage")}
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">3.3</span><h3 class="h2">Brand visibility scenario</h3></div>
+    <div class="sim"><div class="sim__hd">
+      <span class="sim__tag">${ICON.dot} Interactive · controlled illustration</span>
+      <h4 class="h3">Three companies, three retrieval strategies</h4>
+      <p style="font-size:14px;color:var(--ink-2)">The content is fixed. Only the strategy changes.</p></div>
+      <div class="sim__bd">
+        <div class="query">${ICON.q}<p>${esc(GEO.sim.query)}</p></div>
+        <div class="panelrow">${GEO.sim.cos.map(c=>`<div class="minicard"><span class="lbl">${esc(c.k)}</span>
+          <ul>${c.d.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>
+        <div class="opts">${GEO.sim.strats.map((x,i)=>`<button class="opt" type="button" data-act="geostrat" data-i="${x.id}" aria-pressed="${state.geoStrat===x.id}">
+          <b><i>${String.fromCharCode(65+i)}</i>${esc(x.k)}</b><span>${esc(x.d)}</span></button>`).join("")}</div>
+        <div class="out">${ s ? `
+          <div class="stack" style="gap:7px">${s.res.map(([id,v,k,d])=>`<div class="doc"><span class="doc__pill p-${v}">${esc(k)}</span>
+            <span class="min0"><b style="font-family:var(--display);display:block;font-size:14px">Company ${esc(id)}</b>${esc(d)}</span></div>`).join("")}</div>
+          <div class="panelrow">
+            <div class="minicard"><span class="lbl" style="color:var(--ok)">Which details were supported</span><p>${esc(s.supported)}</p></div>
+            <div class="minicard"><span class="lbl" style="color:var(--warn)">What was missing</span><p>${esc(s.missing)}</p></div>
+            <div class="minicard"><span class="lbl">What the AI could reasonably say</span><p>${esc(s.could)}</p></div>
+            <div class="minicard"><span class="lbl" style="color:var(--bad)">Where unsupported claims appear</span><p>${esc(s.risk)}</p></div>
+          </div>
+          <div class="disclaim">${ICON.info}<span><b>Controlled illustration.</b> Company A is not guaranteed to be cited or recommended by any real system. The companies are invented and the outcomes are constructed to show how a retrieval strategy, rather than content alone, shapes an answer.</span></div>`
+        : `<p class="out__empty">Select a retrieval strategy to see how each company's content fares.</p>`}</div>
+      </div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">3.4</span><h3 class="h2">GEO practices, side by side</h3></div>
+    <div class="stack">${ddCards(GEO.dd, openDD)}</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">3.5</span><h3 class="h2">Myths and facts</h3></div>
+    <div class="grid g2">${mythCards(GEO.myths, openMyth, "geo")}</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">3.6</span><h3 class="h2">Content readiness checklist</h3></div>
+    <div class="sim"><div class="sim__bd">
+      <div class="checks">${GEO.checklist.map(([k,d],i)=>`<label class="chk"><input type="checkbox" data-act="geocheck" data-i="${i}" ${state.geoCheck.has(i)?"checked":""}><span>${esc(k)}<small>${esc(d)}</small></span></label>`).join("")}</div>
+      <div class="minicard" style="background:var(--surface)"><span class="lbl">Content Readiness Checklist</span>
+        ${meter(pct, pct>74?"var(--ok)":pct>37?"var(--warn)":"var(--bad)", done+" of "+tot+" complete", pct+"%")}
+        <p style="font-size:12.5px;color:var(--ink-3)">A completion figure for this checklist. It is not an AI visibility score, and no such score exists.</p></div>
+    </div></div>
+  </div>
+  ${pager("geo")}`;
+}
+
+/* ================================================================== *
+ * VIEW — TOPIC 4: RAG FOR CONTENT CREATION
+ * ================================================================== */
+/* Draft sentences are contributed by sources. Select fewer and the draft
+   shortens; select none and there is nothing to generate from. */
+function ccDraft(){
+  const out = [];
+  CC.order.forEach(id=>{ if(state.ccSrc.has(id)) (CC.contrib[id]||[]).forEach(x=>out.push({t:x.t, tag:x.tag, src:id})); });
+  return out;
+}
+function ccDraftHtml(){
+  const d = ccDraft();
+  if(!d.length) return `<div class="note warn">${ICON.info}<span><b>Insufficient context.</b> ${esc(CC.empty)}</span></div>`;
+  return `<div class="answer">${d.map(x=>`<button class="src" type="button" data-act="ccpassage" data-s="${x.src}">${esc(x.t)}</button> `).join("")}</div>`;
+}
+function claimOutcome(c){ return (c.needs && state.ccSrc.has(c.needs)) ? c.ok : c.no; }
+
+function viewContent(){
+  const picked = CC.picks.filter(p=>state.ccSrc.has(p.id));
+  const draft = ccDraft();
+  const cl = state.ccClaim!=null ? CC.claims[state.ccClaim] : null;
+  const out = cl ? claimOutcome(cl) : null;
+  const ab = CC.ab[state.ccAb];
+  return `
+  <span class="eyebrow">Topic 04</span>
+  <h2 class="h1">RAG for content creation</h2>
+  <p class="lede" style="margin-top:12px">Use your existing knowledge, research and documentation to generate content that is relevant, consistent and grounded in source material.</p>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.1</span><h3 class="h2">Why content teams can use it</h3></div>
+    <div class="prose">
+      <p>The information a good article needs is rarely in one place. It is spread across brand guidelines, product documentation, customer research, case studies, previous articles and whatever is in the team's internal knowledge base.</p>
+      <p>Without retrieval or directly supplied context, the model may have access to none of it, and what comes back is the generic version of the subject — correct in outline, specific about nothing. You can of course paste a document in by hand, and for a single article that is often the right answer. RAG is what you reach for when the relevant passages have to be selected from a large collection, for every brief, without someone choosing them each time.</p>
+    </div>
+    <div class="row" style="margin-top:14px">${CC.sources.map(x=>`<span class="tchip" style="cursor:default">${esc(x)}</span>`).join("")}</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.2</span><h3 class="h2">The workflow</h3></div>
+    ${flowBlock(CC.flow, "ccflow", "Stage")}
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.3</span><h3 class="h2">Stage 1 — the brief</h3></div>
+    <div class="card pad-lg"><div class="grid g2">${CC.brief.map(([k,v])=>`<div>
+      <div style="font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)">${esc(k)}</div>
+      <div style="font-size:15px;margin-top:3px">${esc(v)}</div></div>`).join("")}</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.4</span><h3 class="h2">Stage 2 &amp; 3 — retrieve and build the context</h3></div>
+    <div class="sim"><div class="sim__hd">
+      <span class="sim__tag">${ICON.dot} Interactive</span>
+      <h4 class="h3">Choose what goes into the context</h4>
+      <p style="font-size:14px;color:var(--ink-2)">Only what you select reaches the model. Each source shows the passage it contributes.</p></div>
+      <div class="sim__bd">
+        <div class="checks">${CC.picks.map(p=>`<label class="chk"><input type="checkbox" data-act="ccsrc" data-i="${p.id}" ${state.ccSrc.has(p.id)?"checked":""}><span>${esc(p.k)}<small>${esc(p.rel)}</small></span></label>`).join("")}</div>
+        <div class="out">${picked.length?`
+          <div><span class="lbl" style="font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)">Retrieved passages · ${picked.length} selected</span>
+          <div class="stack" style="gap:8px;margin-top:8px">${picked.map(p=>`<div class="minicard"><span class="lbl">${esc(p.k)}</span>
+            <p style="font-family:var(--mono);font-size:12.5px;color:var(--ink);line-height:1.6">${esc(p.passage)}</p></div>`).join("")}</div></div>
+          <div class="note">${ICON.info}<span>The context is this, plus the brief, the audience, the product information and the brand voice guidelines. Only relevant material should go in — see ${term("context-window")}.</span></div>
+          ${state.ccSrc.has("r5")?`<div class="note warn">${ICON.info}<span>${esc(CC.voiceOnly.r5)}</span></div>`:""}`
+        :`<p class="out__empty">Select at least one source to assemble the context.</p>`}</div>
+      </div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.5</span><h3 class="h2">Stage 4 — generate, with attribution</h3></div>
+    ${ccDraftHtml()}
+    <p style="font-size:12.5px;color:var(--ink-3);margin-top:9px">${draft.length
+      ? `Built from the ${picked.length} source${picked.length===1?"":"s"} selected above — change the selection and this draft changes with it. Each sentence is a button; select one to open the passage behind it.`
+      : `Nothing has been retrieved, so there is nothing to attribute. Select sources above.`}</p>
+    ${draft.length?`<div class="row" style="margin-top:11px">${[...new Set(draft.map(d=>d.tag))].map(t=>`<span class="doc__pill p-info" style="padding:5px 10px">${esc(t)}</span>`).join("")}</div>`:""}
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.6</span><h3 class="h2">Stage 5 — validate every claim</h3></div>
+    <div class="sim"><div class="sim__hd">
+      <span class="sim__tag">${ICON.dot} Interactive</span>
+      <h4 class="h3">Three claims from the same draft</h4>
+      <p style="font-size:14px;color:var(--ink-2)">${term("claim-validation","Claim validation")} resolves each one against the source that supposedly supports it.</p></div>
+      <div class="sim__bd">
+        <div class="opts">${CC.claims.map((c,i)=>{ const o = claimOutcome(c);
+          return `<button class="opt" type="button" data-act="ccclaim" data-i="${i}" aria-pressed="${state.ccClaim===i}">
+          <b><i>${i+1}</i>${esc(c.k)}</b><span class="doc__pill p-${o.v}" style="align-self:flex-start;padding:3px 8px">${esc(o.k)}</span>
+          <span>${esc(c.c)}</span></button>`;}).join("")}</div>
+        <div class="out">${cl?`
+          <div class="panelrow">
+            <div class="minicard"><span class="lbl" style="color:var(--${out.v})">${esc(out.k)}</span><p>${esc(out.w)}</p></div>
+            <div class="minicard"><span class="lbl">What to do</span><p>${esc(out.a)}</p></div>
+          </div>
+          ${cl.needs && !state.ccSrc.has(cl.needs)?`<div class="note warn">${ICON.info}<span>This claim would resolve differently with <b>${esc(cl.needsName)}</b> in the context. Select it in section 4.4 and come back.</span></div>`:""}`
+        :`<p class="out__empty">Select a claim to see how it resolves against the ${picked.length} source${picked.length===1?"":"s"} currently selected.</p>`}</div>
+        <div class="note warn">${ICON.info}<span>RAG does not independently guarantee that every generated claim is accurate. Human review and evidence validation remain necessary — see ${term("hallucination")}.</span></div>
+      </div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.7</span><h3 class="h2">Generate an article with and without RAG</h3></div>
+    <div class="sim"><div class="sim__hd">
+      <span class="sim__tag">${ICON.dot} Interactive comparison</span>
+      <h4 class="h3">Same subject, same model, different context</h4></div>
+      <div class="sim__bd">
+        <div class="opts" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+          <button class="opt" type="button" data-act="ccab" data-v="a" aria-pressed="${state.ccAb==="a"}"><b><i>A</i>Without retrieved context</b><span>Prompt only</span></button>
+          <button class="opt" type="button" data-act="ccab" data-v="b" aria-pressed="${state.ccAb==="b"}"><b><i>B</i>With retrieved context</b><span>Prompt plus three sources</span></button>
+        </div>
+        <div class="query">${ICON.q}<p>${esc(ab.prompt)}</p></div>
+        ${ state.ccAb==="a" ? `<div class="answer">${esc(ab.text)}</div>` : ccDraftHtml() }
+        <div class="row">${(state.ccAb==="b" && !draft.length ? [["Nothing retrieved","bad"],["No claims to attribute","bad"]] : ab.marks).map(([k,v])=>`<span class="doc__pill p-${v}" style="padding:5px 10px">${esc(k)}</span>`).join("")}</div>
+        <div class="note${state.ccAb==="a"||!draft.length?" warn":""}">${ICON.info}<span>${state.ccAb==="b"&&!draft.length
+          ? `With no sources selected, B is A. The prompt asks for supplied sources and none were supplied, which is the most common way a retrieval setup fails silently: the instruction says \u201cuse the provided documents\u201d and no documents arrive.`
+          : esc(ab.note)}</span></div>
+      </div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.8</span><h3 class="h2">Content creation practices, side by side</h3></div>
+    <div class="stack">${ddCards(CC.dd, openDD)}</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head"><span class="sec__num">4.9</span><h3 class="h2">Stage 6 — what finished looks like</h3></div>
+    <div class="grid g3">${[["Clear structure","Headings that state what each section answers."],["Relevant information","Specific to this product and this audience."],["Evidence-backed claims","Every figure traced to a source that states it."],["Source attribution","Citations that resolve and support what they are cited for."],["Brand-consistent language","Terminology and voice that match everything else you publish."],["Human editorial review","A person who checked the facts, not only the tone."]].map(([k,d])=>`<div class="minicard" style="background:var(--surface)"><span class="lbl" style="color:var(--ok)">${ICON.tick} ${esc(k)}</span><p>${esc(d)}</p></div>`).join("")}</div>
+  </div>
+  ${pager("content")}`;
+}
+
+/* ================================================================== *
+ * NAV, PAGER, DRAWER
+ * ================================================================== */
+function pager(id){
+  const i = TOPICS.findIndex(t=>t.id===id);
+  const prev = TOPICS[i-1], next = TOPICS[i+1];
+  return `<div class="pager">
+    ${prev?`<button class="pg" type="button" data-act="go" data-v="${prev.id}">${ICON.back}<span><small>Previous</small><b>${esc(prev.short)}</b></span></button>`
+          :`<button class="pg" type="button" disabled><span><small>Previous</small><b>—</b></span></button>`}
+    ${next?`<button class="pg next" type="button" data-act="go" data-v="${next.id}"><span><small>Next</small><b>${esc(next.short)}</b></span>${ICON.arr}</button>`
+          :`<button class="pg next" type="button" data-act="go" data-v="overview"><span><small>Finish</small><b>Overview &amp; comparison</b></span>${ICON.arr}</button>`}
+  </div>`;
+}
+function paintNav(){
+  $("#igNav").innerHTML = TOPICS.map(t=>`<button class="crumb" type="button" data-act="go" data-v="${t.id}" ${state.view===t.id?'aria-current="page"':""}>
+    <span class="crumb__n">${t.n}</span>${esc(t.short)}${TRACKED.includes(t.id)&&state.visited.has(t.id)?`<span class="crumb__tick">${ICON.tick}</span>`:""}</button>`).join("");
+}
+function paintProgress(){
+  const t = document.getElementById("igProgressTopics");
+  if(!t) return;
+  t.textContent = TRACKED.filter(x=>state.visited.has(x)).length + " of " + TRACKED.length;
+  document.getElementById("igProgressTerms").textContent = state.terms.size;
+  document.getElementById("igProgressExp").textContent = state.done.size;
+}
+
+function openDrawer(html, title, kick){
+  $("#igDrawerTitle").textContent = title;
+  $("#igDrawerKick").textContent = kick || "Terminology";
+  $("#igDrawerBody").innerHTML = html;
+  $("#igDrawerBody").scrollTop = 0;
+  $("#igDrawer").classList.add("is-on"); $("#igDrawer").setAttribute("aria-hidden","false");
+  $("#igScrim").classList.add("is-on");
+  $("#igDrawerCount").textContent = state.terms.size + " of " + Object.keys(TERMS).length + " terms opened";
+  $("#igDrawerClose").focus();
+}
+function closeDrawer(){
+  $("#igDrawer").classList.remove("is-on"); $("#igDrawer").setAttribute("aria-hidden","true");
+  $("#igScrim").classList.remove("is-on");
+}
+function showTerm(id){
+  const t = TERMS[id]; if(!t) return;
+  const first = !state.terms.has(id);
+  state.terms.add(id); save();
+  openDrawer(`
+    <div class="def plain"><span class="lbl">${ICON.info} In plain terms</span><p>${esc(t.s)}</p></div>
+    <div class="def info"><span class="lbl">Technical explanation</span><p>${esc(t.t)}</p></div>
+    <div class="def ex"><span class="lbl">Practical example</span><p>${esc(t.e)}</p></div>
+    <div class="def ok"><span class="lbl">${ICON.tick} Correct implementation</span><p>${esc(t.c)}</p></div>
+    <div class="def bad"><span class="lbl">${ICON.dot} Incorrect implementation</span><p>${esc(t.i)}</p></div>
+    <div class="def warn"><span class="lbl">Expected consequences</span><p>${esc(t.q)}</p></div>`, t.n, "Terminology");
+  if(first){ paintProgress(); render(false); }
+}
+function showAllTerms(){
+  const ids = Object.keys(TERMS).sort((a,b)=>TERMS[a].n.localeCompare(TERMS[b].n));
+  openDrawer(`<p style="font-size:13.5px;color:var(--ink-2)">Every term in the guide. Opened terms are marked.</p>
+    <div class="stack" style="gap:7px">${ids.map(id=>`<button class="doc" type="button" data-act="term" data-t="${id}" style="cursor:pointer;text-align:left">
+      <span class="doc__pill ${state.terms.has(id)?"p-ok":"p-info"}">${state.terms.has(id)?"Opened":"New"}</span>
+      <span class="min0"><b style="font-family:var(--display);font-size:14px;display:block">${esc(TERMS[id].n)}</b>${esc(TERMS[id].s)}</span></button>`).join("")}</div>`,
+    "All terminology", "Glossary");
+}
+function showPassage(sid){
+  const p = CC.picks.find(x=>x.id===sid); if(!p) return;
+  didExperiment("sim-cc-ab");
+  openDrawer(`<div class="def plain"><span class="lbl">Source</span><p>${esc(p.k)}</p></div>
+    <div class="def ex"><span class="lbl">Retrieved passage</span><p>${esc(p.passage)}</p></div>
+    <div class="def info"><span class="lbl">Why it was retrieved</span><p>${esc(p.rel)}</p></div>
+    <div class="def warn"><span class="lbl">Still required</span><p>An attribution link is not a verification. Check that the passage supports the sentence as written, including its scope and conditions.</p></div>`,
+    "Source passage", "Attribution");
+}
+
+/* ================================================================== *
+ * ROUTER + EVENTS
+ * ================================================================== */
+const VIEWS = {overview:viewOverview, rag:viewRag, seo:viewSeo, geo:viewGeo, content:viewContent,
+  failures:viewFailures, compare:viewCompare, refs:viewRefs};
+function render(scroll){
+  const fn = VIEWS[state.view] || viewRag;
+  $("#igMain").innerHTML = fn();
+  paintNav(); paintProgress();
+  if(scroll){ const g = document.getElementById("guide");
+    if(g) window.scrollTo({top: Math.max(0, g.getBoundingClientRect().top + window.scrollY - 14), behavior:"instant"}); }
+}
+function go(v, push){
+  if(!VIEWS[v]) v = "rag";
+  state.view = v;
+  if(TRACKED.includes(v) && !state.visited.has(v)){ state.visited.add(v); save(); }
+  if(push !== false && location.hash.slice(1) !== v){ location.hash = v; }
+  render(true);
+  $("#igMain").focus({preventScroll:true});
+}
+
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-act]"); if(!b) return;
+  const a = b.dataset.act;
+  if(a === "go"){ go(b.dataset.v); }
+  else if(a === "term"){ showTerm(b.dataset.t); }
+  else if(a === "allterms"){ showAllTerms(); }
+  else if(a === "flow"){
+    const f = b.dataset.f, i = +b.dataset.i;
+    if(f === "stage"){ state.stage = i; } else { state.flow[f] = i; }
+    render(false);
+  }
+  else if(a === "ragtype"){ state.ragType = +b.dataset.i; didExperiment("sim-ragtypes"); render(false); }
+  else if(a === "fail"){ state.fail = +b.dataset.i; didExperiment("sim-failures"); render(false); }
+  else if(a === "stagestep"){ state.stage = Math.min(6, Math.max(0, state.stage + (+b.dataset.d))); render(false); }
+  else if(a === "sim1"){ state.sim1 = b.dataset.o; didExperiment("sim-retrieval"); render(false); }
+  else if(a === "seodoc"){ state.seoDoc = +b.dataset.i; didExperiment("sim-seo-docs"); render(false); }
+  else if(a === "geostrat"){ state.geoStrat = b.dataset.i; didExperiment("sim-geo-strategy"); render(false); }
+  else if(a === "ccclaim"){ state.ccClaim = +b.dataset.i; didExperiment("sim-cc-claims"); render(false); }
+  else if(a === "ccab"){ state.ccAb = b.dataset.v; didExperiment("sim-cc-ab"); render(false); }
+  else if(a === "ccpassage"){ showPassage(b.dataset.s); }
+  else if(a === "dd"){ const i = +b.dataset.i; openDD.has(i) ? openDD.delete(i) : openDD.add(i); render(false); }
+  else if(a === "myth"){ const k = b.dataset.k; openMyth.has(k) ? openMyth.delete(k) : openMyth.add(k); render(false); }
+});
+document.addEventListener("change", e=>{
+  const b = e.target.closest("[data-act]"); if(!b) return;
+  const a = b.dataset.act;
+  if(a === "seofix"){ const i = b.dataset.i; b.checked ? state.seoFix.add(i) : state.seoFix.delete(i); didExperiment("sim-seo-rewrite"); render(false); }
+  else if(a === "geocheck"){ const i = +b.dataset.i; b.checked ? state.geoCheck.add(i) : state.geoCheck.delete(i); didExperiment("sim-geo-checklist"); render(false); }
+  else if(a === "ccsrc"){ const i = b.dataset.i; b.checked ? state.ccSrc.add(i) : state.ccSrc.delete(i); didExperiment("sim-cc-sources"); render(false); }
+});
+document.addEventListener("keydown", e=>{
+  if(e.key === "Escape" && $("#igDrawer").classList.contains("is-on")){ closeDrawer(); return; }
+  const n = e.target.closest && e.target.closest("g.nd");
+  if(n && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); n.click(); return; }
+  if(e.target.closest("input,textarea,select")) return;
+  if(state.view === "rag" && (e.key === "ArrowLeft" || e.key === "ArrowRight") && !$("#igDrawer").classList.contains("is-on")){
+    state.stage = Math.min(6, Math.max(0, state.stage + (e.key === "ArrowRight" ? 1 : -1)));
+    render(false);
+  }
+});
+$("#igDrawerClose").addEventListener("click", closeDrawer);
+$("#igScrim").addEventListener("click", closeDrawer);
+$("#igDrawerAll").addEventListener("click", showAllTerms);
+window.addEventListener("hashchange", ()=>{
+  const v = location.hash.slice(1);
+  if(VIEWS[v] && v !== state.view) go(v, false);
+});
+
+/* ---------------- boot ---------------- */
+load();
+const start = VIEWS[location.hash.slice(1)] ? location.hash.slice(1) : "rag";
+state.view = start;
+if(TRACKED.includes(start)) state.visited.add(start);
+save();
+render(false);
+
+
+/* ================================================================== *
+ * INTERACTIVE BANNER
+ * The pipeline runs on a loop, showing what the data actually looks
+ * like at each stage. Selecting a stage stops it there; "Open this
+ * stage" carries that stage into the guide below.
+ * ================================================================== */
+(function(){
+  const rail = document.getElementById("igRail");
+  if(!rail) return;
+  const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const PANEL = [
+    'help-centre.html      \u00b7 crawled 2026-11-30\npricing.md            \u00b7 updated 2026-11-02\nrelease-notes-4.2.pdf \u00b7 superseded\nsupport-macros.csv    \u00b7 1,904 rows',
+    'chunk 014 / 2,318\nsource: help-centre.html#refunds\nheading: "Refunds \u203a Eligibility"\ntokens: 212   overlap: 48',
+    'embed("Refunds \u203a Eligibility \u2026")\n\u2192 [ 0.0121, -0.0387, 0.0044,\n     0.0912, -0.0150, \u2026 ]\n1,536 dimensions',
+    'index: hnsw   vectors: 2,318\nfilters: status=current, region=EU\nmean query latency: 11 ms\nrecall @ 50 vs exact: 0.97',
+    'query: "can I get a refund after 30 days?"\nhybrid search \u2192 50 candidates\nrerank          \u2192 5 kept\ntop score 0.81 \u00b7 floor 0.42',
+    'system instructions      412 tokens\nretrieved context      1,180 tokens\nuser query                14 tokens\n\u2500\u2500\u2500\u2500 augmented prompt  1,606 tokens',
+    '"Refunds are available within 30 days\n of purchase. [help-centre \u203a Refunds]\n Requests after that window are\n reviewed case by case. [pricing.md]"'
+  ];
+  let i = 0, playing = !REDUCED, timer = null;
+
+  rail.innerHTML = STAGES.map((s, n) => `<button class="ig-rail__node" type="button" data-i="${n}" aria-label="Stage ${n+1}, ${s.k}">
+      <span class="ig-rail__n">${String(n+1).padStart(2,"0")}</span>
+      <span class="ig-rail__k">${s.k}</span>
+      <span class="ig-rail__bar"><i></i></span></button>`).join("");
+  const nodes = [...rail.children];
+
+  function paint(){
+    nodes.forEach((n, k) => {
+      n.classList.toggle("is-on", k === i);
+      n.classList.toggle("is-lit", k < i);
+    });
+    document.getElementById("igBannerNo").textContent = `Stage ${i+1} of ${STAGES.length}`;
+    document.getElementById("igBannerTitle").textContent = STAGES[i].k;
+    document.getElementById("igBannerBody").textContent = PANEL[i];
+    document.getElementById("igBannerKick").textContent = playing ? "Running" : "Paused";
+    document.getElementById("igBanner").classList.toggle("is-paused", !playing);
+  }
+  function tick(){ i = (i + 1) % STAGES.length; paint(); }
+  function run(){ clearInterval(timer); if(playing) timer = setInterval(tick, 2600); }
+  function setPlaying(v){
+    playing = v;
+    document.getElementById("igPlayText").textContent = v ? "Pause" : "Play";
+    document.getElementById("igPlay").setAttribute("aria-label", v ? "Pause the pipeline" : "Play the pipeline");
+    document.getElementById("igPlayIcon").innerHTML = v
+      ? '<rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect>'
+      : '<path d="M7 4.5v15l13-7.5z"></path>';
+    run(); paint();
+  }
+  rail.addEventListener("click", e => {
+    const b = e.target.closest("[data-i]"); if(!b) return;
+    i = +b.dataset.i; setPlaying(false);
+  });
+  document.getElementById("igPlay").addEventListener("click", () => setPlaying(!playing));
+  document.getElementById("igOpenStage").addEventListener("click", () => {
+    setPlaying(false);
+    state.stage = i;
+    if(state.view !== "rag") go("rag"); else render(true);
+  });
+  // stop the loop while the banner is off screen
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(es => {
+      es.forEach(en => { if(en.isIntersecting) run(); else clearInterval(timer); });
+    }, {threshold: 0}).observe(rail);
+  }
+  setPlaying(playing);
+})();
+</script>
+</body>
+</html>

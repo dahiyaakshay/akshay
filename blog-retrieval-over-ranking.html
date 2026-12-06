@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Retrieval Is Overtaking Ranking in AI Search · Akshay Dahiya</title>
+<meta name="description" content="Ranking orders candidate pages. Retrieval selects the specific evidence a generated answer is built from, and the two are not the same contest.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://akshaydahiya.site/blog-retrieval-over-ranking.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Akshay Dahiya">
+<meta name="theme-color" content="#E8E8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Akshay Dahiya">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://akshaydahiya.site/blog-retrieval-over-ranking.html">
+<meta property="og:title" content="Retrieval Is Overtaking Ranking in AI Search · Akshay Dahiya">
+<meta property="og:description" content="Ranking orders candidate pages. Retrieval selects the specific evidence a generated answer is built from, and the two are not the same contest.">
+<meta property="og:image" content="https://akshaydahiya.site/assets/img/og/blog-retrieval-over-ranking.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Retrieval Is Becoming More Important Than Ranking in AI Search — akshaydahiya.site">
+<meta property="article:published_time" content="2026-02-20">
+<meta property="article:modified_time" content="2026-02-20">
+<meta property="article:author" content="Akshay Dahiya">
+<meta property="article:section" content="Writing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Retrieval Is Overtaking Ranking in AI Search · Akshay Dahiya">
+<meta name="twitter:description" content="Ranking orders candidate pages. Retrieval selects the specific evidence a generated answer is built from, and the two are not the same contest.">
+<meta name="twitter:image" content="https://akshaydahiya.site/assets/img/og/blog-retrieval-over-ranking.png">
+<meta name="twitter:image:alt" content="Retrieval Is Becoming More Important Than Ranking in AI Search — akshaydahiya.site">
+<link rel="alternate" type="application/xml" href="https://akshaydahiya.site/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/plain" href="https://akshaydahiya.site/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akshaydahiya.site/#website","url":"https://akshaydahiya.site/","name":"Akshay Dahiya","inLanguage":"en","description":"SEO, GEO, website development and the products behind them.","publisher":{"@id":"https://akshaydahiya.site/#akshay"}},{"@type":"Person","@id":"https://akshaydahiya.site/#akshay","name":"Akshay Dahiya","url":"https://akshaydahiya.site/","image":"https://akshaydahiya.site/assets/img/avatar.jpg","jobTitle":"SEO, GEO and web developer","sameAs":["https://www.linkedin.com/in/akshay-dahiya/","https://github.com/dahiyaakshay"]},{"@type":"WebPage","@id":"https://akshaydahiya.site/blog-retrieval-over-ranking.html#webpage","url":"https://akshaydahiya.site/blog-retrieval-over-ranking.html","name":"Retrieval Is Overtaking Ranking in AI Search · Akshay Dahiya","description":"Ranking orders candidate pages. Retrieval selects the specific evidence a generated answer is built from, and the two are not the same contest.","inLanguage":"en","isPartOf":{"@id":"https://akshaydahiya.site/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-retrieval-over-ranking.png","width":1200,"height":630},"breadcrumb":{"@id":"https://akshaydahiya.site/blog-retrieval-over-ranking.html#breadcrumb"}},{"@type":"BlogPosting","@id":"https://akshaydahiya.site/blog-retrieval-over-ranking.html#article","isPartOf":{"@id":"https://akshaydahiya.site/blog-retrieval-over-ranking.html#webpage"},"mainEntityOfPage":{"@id":"https://akshaydahiya.site/blog-retrieval-over-ranking.html#webpage"},"headline":"Retrieval Is Becoming More Important Than Ranking in AI Search","name":"Retrieval Is Becoming More Important Than Ranking in AI Search","description":"Ranking orders candidate pages. Retrieval selects the specific evidence a generated answer is built from, and the two are not the same contest.","url":"https://akshaydahiya.site/blog-retrieval-over-ranking.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-retrieval-over-ranking.png","width":1200,"height":630},"author":{"@id":"https://akshaydahiya.site/#akshay"},"publisher":{"@id":"https://akshaydahiya.site/#akshay"},"datePublished":"2026-02-20","dateModified":"2026-02-20","articleSection":"Retrieval","wordCount":4269,"timeRequired":"PT21M"},{"@type":"BreadcrumbList","@id":"https://akshaydahiya.site/blog-retrieval-over-ranking.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akshaydahiya.site/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://akshaydahiya.site/blog.html"},{"@type":"ListItem","position":3,"name":"Retrieval Is Becoming More Important Than Ranking in AI Search","item":"https://akshaydahiya.site/blog-retrieval-over-ranking.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="topbar__brand" href="index.html">
+    <img src="assets/img/avatar.jpg" alt="" width="28" height="28">
+    <span>Akshay Dahiya</span>
+  </a>
+  <div class="topbar__actions">
+    <button class="icon-btn" id="themeToggleMobile" type="button" aria-label="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <button class="icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar__top">
+
+    <div class="panel card">
+      <div class="profile">
+        <img class="profile__avatar" src="assets/img/avatar.jpg" alt="Akshay Dahiya" width="34" height="34">
+        <span class="profile__text">
+          <span class="profile__name">Akshay Dahiya</span>
+          <span class="profile__role">SEO, GEO, web &amp; product</span>
+        </span>
+      </div>
+      <p class="band status"><span class="status__dot" aria-hidden="true"></span>Available for work</p>
+    </div>
+
+    <nav class="panel card" aria-label="Main">
+      <p class="band">Main</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/></svg>Home</a></li>
+        <li><a class="nav__link" href="about.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>About</a></li>
+        <li><a class="nav__link" href="work.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.4"/><rect x="13" y="4" width="7" height="7" rx="1.4"/><rect x="4" y="13" width="7" height="7" rx="1.4"/><rect x="13" y="13" width="7" height="7" rx="1.4"/></svg>Work</a></li>
+        <li><a class="nav__link" href="research.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.5 3.5v6L5.6 18.3A2 2 0 0 0 7.4 21.3h9.2a2 2 0 0 0 1.8-3L13.5 9.5v-6"/><path d="M8 15h8"/></svg>Research</a></li>
+        <li><a class="nav__link" href="approach.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2.2 4.8L8 16l2.2-4.8z"/></svg>Approach</a></li>
+        <li><a class="nav__link is-active" href="blog.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 4.5 20 7l-9.5 9.5L7 17.5l1-3.5z"/><path d="M4 20h7"/></svg>Blog</a></li>
+        <li><a class="nav__link" href="interactive.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.1"/><circle cx="6" cy="17" r="2.1"/><circle cx="18" cy="12" r="2.5"/><path d="M8.1 8.1 15.6 11M8.1 15.9 15.6 13"/></svg>Interactive</a></li>
+      </ul>
+    </nav>
+
+    <nav class="panel card" aria-label="Connect">
+      <p class="band">Connect</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>Contact</a></li>
+        <li><a class="nav__link" href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg>LinkedIn
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        <li><a class="nav__link" href="https://github.com/dahiyaakshay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg>GitHub
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="sidebar__bottom">
+    <div class="panel card">
+      <div class="band theme-row">
+        <span>Appearance</span>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+          <button type="button" class="theme-switch__btn is-on" data-theme-set="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="tools">
+        <button class="search-trigger" id="searchTrigger" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+          <span>Search</span>
+          <kbd>S</kbd>
+        </button>
+        <a class="btn btn--dark btn--block" href="mailto:akshaydahiya92.ad@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+          Start a project
+        </a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="main" id="main">
+<div class="shell">
+  <section class="hero bento" id="post-top">
+    <div class="hero__grid hero__grid--even">
+      <div class="panel post-head">
+        <a class="backlink" href="blog.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11.5 6.5 5 12l6.5 5.5"/></svg>Blog</a>
+        <p class="post-head__meta"><span class="tag tag--quiet">Retrieval</span>Feb 20, 2026<span>21 min read</span></p>
+        <h1 class="post-head__title">Retrieval Is Becoming More Important Than Ranking in AI Search</h1>
+        <p class="post-head__lede">Ranking orders candidate pages. Retrieval selects the specific evidence a generated answer is built from, and the two are not the same contest.</p>
+      </div>
+      <figure class="hero__portrait post-cover banner-wrap"><svg class="banner" viewBox="0 0 800 500" role="img" aria-label="A ranked list of nine pages with evidence drawn from positions two, five and seven rather than the top" preserveAspectRatio="xMidYMid meet">
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="120" y="110" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">RANKING  orders the pages</text>
+      
+      <rect x="120" y="128" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="144" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">1</text>
+      <rect x="134" y="136" width="150" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="158" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="174" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">2</text>
+      <rect x="134" y="166" width="141" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="188" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="204" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">3</text>
+      <rect x="134" y="196" width="132" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="218" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="234" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">4</text>
+      <rect x="134" y="226" width="123" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="248" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="264" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">5</text>
+      <rect x="134" y="256" width="114" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="278" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="294" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">6</text>
+      <rect x="134" y="286" width="105" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="308" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="324" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">7</text>
+      <rect x="134" y="316" width="96" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="338" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="354" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">8</text>
+      <rect x="134" y="346" width="87" height="6" rx="3" fill="var(--quiet)"/>
+      <rect x="120" y="368" width="230" height="22" rx="5" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+      <text x="108" y="384" font-size="18.6" font-weight="400" fill="var(--label)" text-anchor="end" font-family="Inter, sans-serif">9</text>
+      <rect x="134" y="376" width="78" height="6" rx="3" fill="var(--quiet)"/>
+      <text x="486" y="110" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">RETRIEVAL  takes the evidence</text>
+      <g filter="url(#cast)"><rect x="486" y="160" width="208" height="64" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/><rect x="486" y="252" width="208" height="64" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/><rect x="486" y="344" width="208" height="64" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/></g>
+      
+      <path d="M350 169 C 420 169, 440 192, 486 192" fill="none"
+            stroke="var(--quiet)" stroke-width="1.3" stroke-dasharray="3 5" opacity="0.6"/>
+      <g class="on still" style="--d: 0.0s">
+        <path d="M350 169 C 420 169, 440 192, 486 192" fill="none" stroke="var(--sage)" stroke-width="1.9"/>
+        <rect x="120" y="158" width="230" height="22" rx="5" fill="var(--sage)"/>
+        <rect x="134" y="166" width="141" height="6" rx="3" fill="var(--sage-soft)"/>
+        <rect x="486" y="160" width="208" height="64" rx="7" fill="var(--sage)"/>
+        <g fill="var(--sage-soft)">
+          <rect x="502" y="178" width="88" height="6" rx="3"/>
+          <rect x="502" y="196" width="168" height="4.5" rx="2.25"/>
+          <rect x="502" y="208" width="132" height="4.5" rx="2.25"/>
+        </g>
+      </g>
+      <path d="M350 259 C 420 259, 440 284, 486 284" fill="none"
+            stroke="var(--quiet)" stroke-width="1.3" stroke-dasharray="3 5" opacity="0.6"/>
+      <g class="on still" style="--d: 2.6s">
+        <path d="M350 259 C 420 259, 440 284, 486 284" fill="none" stroke="var(--sage)" stroke-width="1.9"/>
+        <rect x="120" y="248" width="230" height="22" rx="5" fill="var(--sage)"/>
+        <rect x="134" y="256" width="114" height="6" rx="3" fill="var(--sage-soft)"/>
+        <rect x="486" y="252" width="208" height="64" rx="7" fill="var(--sage)"/>
+        <g fill="var(--sage-soft)">
+          <rect x="502" y="270" width="88" height="6" rx="3"/>
+          <rect x="502" y="288" width="168" height="4.5" rx="2.25"/>
+          <rect x="502" y="300" width="132" height="4.5" rx="2.25"/>
+        </g>
+      </g>
+      <path d="M350 319 C 420 319, 440 376, 486 376" fill="none"
+            stroke="var(--quiet)" stroke-width="1.3" stroke-dasharray="3 5" opacity="0.6"/>
+      <g class="on still" style="--d: 5.2s">
+        <path d="M350 319 C 420 319, 440 376, 486 376" fill="none" stroke="var(--sage)" stroke-width="1.9"/>
+        <rect x="120" y="308" width="230" height="22" rx="5" fill="var(--sage)"/>
+        <rect x="134" y="316" width="96" height="6" rx="3" fill="var(--sage-soft)"/>
+        <rect x="486" y="344" width="208" height="64" rx="7" fill="var(--sage)"/>
+        <g fill="var(--sage-soft)">
+          <rect x="502" y="362" width="88" height="6" rx="3"/>
+          <rect x="502" y="380" width="168" height="4.5" rx="2.25"/>
+          <rect x="502" y="392" width="132" height="4.5" rx="2.25"/>
+        </g>
+      </g>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">The passages an answer is built from are not the top of the list</text>
+
+    </g>
+  
+</svg></figure>
+    </div>
+
+    <article class="panel article">
+      <div class="article__aside" aria-hidden="true"></div>
+      <div class="article__body">
+<p>Ranking answers "which page deserves the top position." Retrieval answers a narrower question: which specific passages best support an answer, right now. Google's own documentation confirms both now run as sequential stages of the same system.</p>
+<h2>Executive Summary</h2>
+<p>Ranking answers the question "which page best deserves the top position." Retrieval answers a narrower, different question: "which specific passages of text best support an answer to this exact query, right now." Traditional search optimized for the first question because the output was a list of links a human would scan and choose from. AI-generated answers optimize for the second, because the output is a synthesized response that needs evidence, not a menu of options. Google has stated directly, in its own developer documentation, that AI Overviews and AI Mode use retrieval-augmented generation, grounding, to pull supporting material from its existing Search index, and that ranking and retrieval now operate as sequential stages of the same system rather than separate ones. This article defines both terms precisely using primary sources, traces the architecture that connects them, and states clearly where the evidence for "retrieval matters more" is documented fact versus reasonable inference from how these systems are built.</p>
+<h2>Introduction</h2>
+<p>Traditional SEO organized itself around ranking because ranking was, for two decades, the only output that mattered: Google returned ten blue links in an order, and a page's job was to be near the top of that order. Every major optimization discipline, link building, keyword targeting, Core Web Vitals, existed because it moved a page's position in that ordered list.</p>
+<p>AI-generated search answers change what the system has to do before it can respond. An AI Overview, a Perplexity answer, or a Claude response grounded in web search doesn't return an ordered list for a human to evaluate; it synthesizes a direct answer and needs specific passages of evidence to construct that answer from. Google's own guidance confirms this architecture explicitly, describing AI Overviews and AI Mode as using retrieval-augmented generation to surface content from its Search index. This article defines ranking and retrieval with precision, using primary sources rather than the loosely interchangeable way the two terms are often used in industry writing, and then explains, with the same evidentiary discipline, where the balance between them has genuinely shifted and where it hasn't.</p>
+<h2>What Does Ranking Mean?</h2>
+<p><strong>Ranking</strong>, in the search-engine sense, is the process of ordering a set of already-retrieved candidate documents by predicted relevance and quality, producing the sequence a user sees in a Search Engine Results Page (SERP).</p>
+<p><strong>PageRank</strong>, introduced by Larry Page and Sergey Brin in 1998, is a specific link-based authority signal, a page's importance is modeled recursively as a function of the importance of pages linking to it. It was one input among the ranking systems Google built, not a synonym for ranking as a whole; Google's ranking systems have incorporated hundreds of signals since, and PageRank's proportional weight in current systems is not publicly disclosed.</p>
+<p><strong>Authority</strong> and <strong>trust</strong>, in this context, are the ranking system's assessment of whether a page (and the site or author behind it) has demonstrated the qualifications and track record to be a reliable source on a given topic, formalized in Google's public quality-rater guidelines through the E-E-A-T framework (Experience, Expertise, Authoritativeness, Trustworthiness).</p>
+<p><strong>Relevance</strong> measures how well a document's content matches the specific intent behind a query, distinct from authority, a highly authoritative page can be irrelevant to a specific query, and a niche, lower-authority page can be highly relevant to one.</p>
+<p><strong>User signals</strong>, click-through rate, dwell time, and similar behavioral data, have been widely speculated to factor into ranking, though Google has not published the specific weighting or mechanics of how (or whether) individual user-signal types factor into ranking; this remains, per available public documentation, an area where industry inference exceeds confirmed detail.</p>
+<p><strong>How Google ranks pages, at the level Google has actually documented:</strong> a query triggers retrieval of candidate documents from Google's index, which are then scored and ordered using a combination of relevance-matching systems, quality signals (including E-E-A-T-related assessments), and, per Google's own AI-features guidance, the same core ranking and quality systems that power standard Search results, a claim Google makes explicitly about AI Overviews and AI Mode specifically, stating these features are rooted in Search's existing ranking infrastructure rather than a separate system.</p>
+<h2>What Does Retrieval Mean?</h2>
+<p><strong>Information Retrieval (IR)</strong> is the academic and engineering discipline concerned with finding material (usually documents, or spans of documents) within a large unstructured collection that satisfies an information need expressed as a query. Ranking, as defined above, is technically one stage within IR broadly construed, but this article uses "retrieval" in the narrower, currently common sense: the process of identifying and returning the specific evidence passages a generation system will use to construct an answer.</p>
+<p><strong>Sparse retrieval</strong> matches queries to documents using lexical (word-level) overlap statistics, TF-IDF and BM25 are the standard implementations, scoring based on term frequency and document frequency without any representation of meaning.</p>
+<p><strong>Dense retrieval</strong> matches queries to documents using learned vector representations (embeddings), where semantic similarity, not shared vocabulary, determines a match. Karpukhin et al.'s 2020 Dense Passage Retrieval (DPR) paper demonstrated this concretely: a dual-encoder dense retriever, trained on a relatively small set of question-passage pairs, outperformed a strong BM25 baseline by 9 to 19 percentage points in absolute top-20 passage retrieval accuracy across multiple open-domain QA benchmarks, a documented, published, peer-reviewed result, not an industry estimate.</p>
+<p><strong>Hybrid retrieval</strong> combines sparse and dense methods, typically through score fusion, because the two approaches fail on different query types, dense retrieval underperforms on exact-match cases (product codes, rare proper nouns) that sparse retrieval handles natively, while sparse retrieval misses paraphrases and synonyms that dense retrieval catches.</p>
+<p><strong>Semantic search</strong> is the general term for search driven by meaning-based matching (typically dense retrieval) rather than lexical overlap.</p>
+<p><strong>Embeddings</strong> are fixed-length vector representations of text (or other data) positioned in a space where geometric closeness corresponds to semantic similarity, commonly produced by models in the Sentence-BERT family or by commercial embedding APIs (Cohere, OpenAI, and others).</p>
+<p><strong>Chunk retrieval</strong> operates over sub-document spans (paragraphs or sections) rather than whole documents, because generation models work with limited context and because a single document frequently contains one highly relevant passage alongside substantial irrelevant material, the mechanics of which are covered directly in the site's research on why AI retrieves chunks rather than whole pages.</p>
+<p><strong>Grounding</strong> is the practice of supplying a generation model with retrieved passages as context, so that its output is derived from that context rather than solely from parametric (trained-in) knowledge, Google's own documentation uses "grounding" as a direct synonym for retrieval-augmented generation in its AI Overviews guidance.</p>
+<p><strong>Vector search</strong> is the infrastructure layer, implemented in systems like FAISS, Pinecone, Weaviate, and Milvus, that performs efficient approximate-nearest-neighbor lookup over large collections of embeddings.</p>
+<h2>Traditional Search vs. AI Search</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Traditional Search</th><th>AI Search</th></tr><tr><td>Primary mechanism</td><td>Ranking (ordering candidate pages)</td><td>Retrieval (selecting supporting evidence) plus ranking, sequentially</td></tr><tr><td>Output</td><td>Ordered list of links (SERP)</td><td>Synthesized, generated response</td></tr><tr><td>Unit of output</td><td>Page</td><td>Chunk (paragraph/section span), synthesized into prose</td></tr><tr><td>User action</td><td>Clicks a result</td><td>Reads a generated answer, optionally clicks a citation</td></tr><tr><td>Core historical signal</td><td>Backlinks (PageRank)</td><td>Embedding similarity plus entity/knowledge-graph alignment, on top of existing ranking signals</td></tr><tr><td>Matching method</td><td>Lexical plus link-graph based, historically; broadened over time</td><td>Semantic (dense) plus lexical (sparse), typically hybrid</td></tr><tr><td>Authority representation</td><td>Link-based (PageRank), plus E-E-A-T signals</td><td>Same underlying index and signals, per Google's stated architecture, not a separate authority system</td></tr><tr><td>Entities</td><td>A contributing signal, not central to the original ranking model</td><td>Central to disambiguation, grounding, and knowledge-graph alignment</td></tr><tr><td>Grounding</td><td>Not applicable, no generation step</td><td>The defining mechanism connecting retrieval to output</td></tr><tr><td>Indexing</td><td>Whole-document index</td><td>Same document index (per Google's stated AI Overviews architecture) plus, in general RAG systems, a separate chunk-embedding index</td></tr><tr><td>Citations</td><td>Implicit, the ranked link itself is the "citation"</td><td>Explicit, AI Overviews link to specific supporting pages; some RAG systems attribute specific claims to specific chunks</td></tr><tr><td>Search results</td><td>The end product</td><td>An intermediate step, the candidate set retrieval and ranking draw from before generation</td></tr><tr><td>Generated responses</td><td>Not applicable</td><td>The end product</td></tr></table></div>
+<p><strong>A documented, load-bearing detail from this table:</strong> Google's own guidance states AI Overviews and AI Mode are eligible to draw on any page that is already indexed and eligible to be shown in standard Search results, meaning the traditional ranking pipeline is not bypassed by AI features but is, per Google's explicit statement, the precondition for a page even entering AI-generated answer consideration.</p>
+<h2>How AI Retrieval Actually Works</h2>
+<p>Google's own description of this pipeline for AI Overviews and AI Mode names retrieval-augmented generation directly as the technique used to improve the quality, accuracy, and freshness of responses, the same architectural pattern this diagram describes, applied on top of Google's existing Search index rather than a separately built one.</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="blog-retrieval-pipeline-vdb.svg" role="img" aria-label="Pipeline: crawler, content extraction, chunking, embeddings, vector database storing embeddings for fast lookup, semantic retrieval, grounding, response generation, and citation."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">CRAWLER</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">CONTENT EXTRACTION</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">CHUNKING</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">04</span><span class="viz__body"><span class="viz__step-label">EMBEDDINGS</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">05</span><span class="viz__body"><span class="viz__step-label">VECTOR DATABASE</span><span class="viz__detail">Stores embeddings for fast lookup</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">06</span><span class="viz__body"><span class="viz__step-label">SEMANTIC RETRIEVAL</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">07</span><span class="viz__body"><span class="viz__step-label">GROUNDING</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">08</span><span class="viz__body"><span class="viz__step-label">RESPONSE GENERATION</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">09</span><span class="viz__body"><span class="viz__step-label">CITATION</span></span></li></ol></figure></div><figcaption>Google names RAG directly as the technique behind AI Overviews, layered on its existing index.</figcaption></figure>
+<p>This is a meaningfully different claim than what independent RAG systems (built by LlamaIndex, LangChain, or custom pipelines) typically do, where the vector database and embedding pipeline are usually purpose-built rather than layered onto a pre-existing web index, Google has not published the specific architectural details of how its retrieval and generation components interact beyond confirming that RAG/grounding is the general technique in use.</p>
+<h2>Why Retrieval Is Becoming More Important</h2>
+<p>The mechanism, stated precisely: when a system's output was an ordered list of links, a page's job was to win a ranking comparison against every other candidate page. When a system's output is a synthesized answer, a page's (or more precisely, a chunk's) job is to be selected as supporting evidence for a specific claim within that answer, a different, more granular competition, happening beneath the page level.</p>
+<p>Several properties measurably affect a chunk's odds of being selected as that evidence, each connecting to mechanisms documented elsewhere in this research, and often that selection draws on more than one source at once, a pattern measured directly in the site's research on multi-hop citation paths:</p>
+<ul><li><strong>Entity clarity</strong>, disambiguated, explicitly named entities reduce the inferential burden on the extraction and embedding steps, a mechanism grounded in how entity resolution and dense retrieval systems function generally.</li><li><strong>Chunk quality</strong>, chunking-strategy research finds boundary placement and size measurably affect retrieval accuracy, with no universal optimal size; Anthropic's published "contextual retrieval" technique addresses this directly by prepending short document-level context to each chunk before embedding.</li><li><strong>Semantic relevance</strong>, dense retrieval's core function, demonstrated concretely by DPR's 9 to 19 point accuracy improvement over BM25 on standard benchmarks.</li><li><strong>Structured data</strong>, Google's guidance recommends structured data as machine-readable context that AI systems can use to evaluate and categorize content; this is Google's own stated position, not third-party inference, though it applies with confirmed certainty only to Google's own AI features, not to third-party platforms.</li><li><strong>Freshness</strong>, Google names freshness explicitly as one of the qualities retrieval-augmented generation is meant to improve in its responses, alongside quality and accuracy.</li><li><strong>Author credibility</strong>, connects to the E-E-A-T framework already central to Google's existing ranking systems, carried forward into AI features per Google's stated architecture rather than introduced as a new, separate signal.</li><li><strong>Knowledge graphs</strong>, Google's own AI Overviews documentation names the Knowledge Graph directly as one of the sources generative responses can draw from, alongside the open web.</li></ul>
+<p><strong>Why this shifts the optimization target, not eliminates the old one:</strong> a page still has to clear the same ranking and indexing bar Google has always used, its own documentation is explicit that AI Overviews eligibility requires the page to already be indexed and eligible for standard Search results. What's added on top is a second, finer-grained competition at the chunk level, determining which specific passages get selected as evidence once a page has already cleared that first bar.</p>
+<h2>Ranking vs. Retrieval Signals</h2>
+<div class="table-wrap"><table><tr><th>Signal</th><th>Primarily Ranking</th><th>Primarily Retrieval</th><th>Where They Overlap</th></tr><tr><td>Backlinks</td><td>Yes, foundational to PageRank</td><td>Not directly modeled in dense/sparse retrieval mechanics</td><td>Indirectly, via Google's stated reuse of existing ranking signals in AI features</td></tr><tr><td>Anchor text</td><td>Yes, a documented PageRank-era signal</td><td>No direct retrieval-stage equivalent</td><td>None documented</td></tr><tr><td>Internal links</td><td>Primarily discovery/crawl, secondarily ranking</td><td>Not a retrieval-quality factor</td><td>Both depend on a page being crawled and indexed first</td></tr><tr><td>Keyword optimization</td><td>Historically central (sparse/lexical ranking)</td><td>Contributes only via sparse retrieval's half of hybrid systems</td><td>Hybrid retrieval architectures use both, explicitly</td></tr><tr><td>Entity clarity</td><td>A contributing signal, not central to original ranking models</td><td>Central, disambiguation directly affects embedding and grounding quality</td><td>Both benefit, but the mechanism differs: ranking via topical relevance, retrieval via reduced ambiguity</td></tr><tr><td>Embedding similarity</td><td>Not applicable to classic ranking algorithms</td><td>Core mechanism of dense retrieval</td><td>N/A, a retrieval-native concept</td></tr><tr><td>Chunk quality</td><td>Not applicable, ranking operates on whole pages</td><td>Central</td><td>N/A, a retrieval-native concept</td></tr><tr><td>Semantic precision</td><td>Contributes to modern relevance-matching systems broadly</td><td>Central to dense retrieval specifically</td><td>Both use semantic understanding, at different granularity (page vs chunk)</td></tr><tr><td>Schema/structured data</td><td>Not a ranking factor per Google's own repeated statements</td><td>A confirmed context input for Google's AI features specifically</td><td>Both benefit from reduced content-type ambiguity</td></tr><tr><td>Grounding quality</td><td>Not applicable</td><td>The connective step between retrieval and generation</td><td>N/A, a retrieval/generation-native concept</td></tr><tr><td>Citation likelihood</td><td>Loosely analogous to ranking position</td><td>A direct downstream consequence of retrieval selection</td><td>Both are the "did this content get chosen" outcome, at different pipeline stages</td></tr><tr><td>Retrieval confidence</td><td>Not applicable</td><td>A direct property of embedding similarity scores</td><td>N/A, a retrieval-native concept</td></tr></table></div>
+<p><strong>Where they overlap, concretely:</strong> both systems depend on the same upstream gate, a page must be crawled and indexed before either ranking or retrieval can consider it, per Google's explicit AI-features eligibility statement. <strong>Where they differ, concretely:</strong> ranking operates at page granularity using signals accumulated over a page's history (links, authority); retrieval operates at chunk granularity using signals computed at read-time (embedding similarity to the specific query).</p>
+<h2>Measuring Retrieval Readiness</h2>
+<p>The following metrics are proposed by this article as a practical evaluation framework, they are author recommendations, not documented industry-standard metrics published by Google, OpenAI, Anthropic, or any academic IR venue reviewed for this piece. No primary source defines or publishes a standardized "Retrieval Readiness Score." Organizations should treat these as internally useful, directional heuristics, not confirmed ranking or citation factors.</p>
+<ul><li><strong>Entity Clarity Score</strong>, the proportion of key entities on a page explicitly named/disambiguated (for example, "Apple Inc." vs. bare "Apple") versus left ambiguous or referred to only by pronoun.</li><li><strong>Chunk Quality Score</strong>, a qualitative or automated assessment of whether a page's natural section boundaries (headings, paragraph breaks) align with self-contained, single-topic spans a chunker would produce cleanly.</li><li><strong>Semantic Coverage</strong>, whether a page's content addresses the range of phrasings and sub-questions a user might reasonably ask about its topic, evaluated by testing multiple query variants against the page's embeddings.</li><li><strong>Citation Readiness</strong>, whether specific factual claims on a page are stated in self-contained, attributable sentences that could stand alone as a cited snippet, versus claims that depend on distant surrounding context to make sense.</li><li><strong>Grounding Confidence</strong>, a proxy metric, computable by testing a page's chunks against likely target queries in an embedding-similarity check, for how strongly a chunk would score in a hypothetical retrieval pass.</li><li><strong>Information Density</strong>, the ratio of unique, verifiable factual content to filler, restatement, or padding within a section.</li></ul>
+<p><strong>How organizations could evaluate these, practically:</strong> run a page's own content through an off-the-shelf embedding model (openly available via Sentence Transformers or a commercial API) against a set of realistic target queries, and inspect which sections score highest, a low-cost, directly testable proxy for how a chunk-based retrieval system might treat the same content, though it will not replicate any specific commercial platform's proprietary retrieval pipeline exactly.</p>
+<h2>Common Misconceptions</h2>
+<ul><li><strong>"Rankings are dead."</strong> Incorrect. Google's own documentation states AI Overviews eligibility requires a page to already be indexed and eligible for standard ranked Search results, ranking remains the gating first step, not a bypassed one.</li><li><strong>"SEO is obsolete."</strong> Incorrect. Google states directly that existing SEO fundamentals continue to be worthwhile for AI features, because those features are rooted in Search's core ranking and quality systems.</li><li><strong>"Only vector search matters."</strong> Incorrect. Documented hybrid retrieval architectures combine dense and sparse methods specifically because dense retrieval underperforms sparse on exact-match queries; an all-vector approach discards a documented source of retrieval accuracy.</li><li><strong>"Backlinks no longer matter."</strong> Incorrect for the reason stated above, if ranking remains a gating step for AI-features eligibility, and backlinks remain a documented ranking input, backlinks retain indirect relevance to AI-answer eligibility even though they have no direct role in the chunk-level retrieval stage itself.</li><li><strong>"Embeddings replace indexing."</strong> Incorrect, and conflates two different meanings of "indexing." Google's stated AI Overviews architecture draws on its existing Search index, embeddings, where used, are a retrieval-stage mechanism operating on top of or alongside that indexing, per available documentation, not a wholesale replacement for it.</li></ul>
+<h2>Practical GEO Checklist</h2>
+<ol><li>Confirm baseline ranking eligibility first, Google's own documentation states this is a precondition for AI Overviews/AI Mode inclusion, not an optional extra step.</li><li>Improve semantic structure by aligning heading boundaries with genuinely self-contained topic sections.</li><li>Reduce ambiguity by explicitly naming entities on first mention rather than relying on pronouns or bare, polysemous terms.</li><li>Use structured data types Google has confirmed relevance for (Article, FAQPage, Organization, Person) rather than speculative or exotic types.</li><li>Write concise, self-contained sections that could function as standalone citation snippets.</li><li>Optimize headings to name the specific concept or entity a section addresses.</li><li>Strengthen entity relationships by stating connections explicitly ("X, a subsidiary of Y") rather than relying on proximity.</li><li>Improve information density, remove filler and restatement that dilutes the ratio of verifiable claims per section.</li><li>Maintain freshness on time-sensitive content, since Google names freshness explicitly as a quality RAG/grounding is meant to improve.</li><li>Improve author credibility signals (bylines, credentials, <code>Person</code> schema) consistent with the E-E-A-T framework Google has stated carries forward into AI features.</li><li>Reduce duplicate content across pages, since retrieval systems (like ranking systems) have no documented benefit from near-identical chunks competing against each other.</li><li>Test your own content's retrieval behavior using an openly available embedding model against realistic target queries, as a low-cost self-audit.</li><li>Prioritize hybrid discoverability, ensure both exact terminology (for sparse/lexical matching) and natural paraphrasing (for dense/semantic matching) appear somewhere in your content.</li><li>Avoid content built primarily to game AI-answer inclusion, Google's scaled-content-abuse spam policy explicitly covers content created primarily to manipulate generative responses.</li><li>Ensure crawling is allowed in robots.txt and by any CDN/hosting infrastructure, a documented prerequisite Google states directly in its AI-features guidance.</li><li>Make content easily findable through internal links, which Google names explicitly as a relevant AI-features best practice.</li><li>Track AI Overview impressions where available in Search Console, and cross-reference with third-party citation-tracking tools to identify which pages and queries are actually being selected as evidence.</li><li>Treat chunk-level and page-level optimization as complementary passes, not a single combined task, a well-ranked page can still contain poorly chunked sections that underperform at the retrieval stage.</li><li>Avoid assuming any specific third-party AI platform (OpenAI, Anthropic, Perplexity) uses identical retrieval mechanics to Google's documented AI Overviews architecture, each platform's pipeline specifics are, where undocumented, genuinely unknown rather than safely assumed.</li><li>Revisit retrieval-readiness practices periodically as an evolving discipline, no primary source has published a mature, stable measurement standard yet, and today's best-practice heuristics should be expected to change as more platforms publish architecture detail.</li></ol>
+<h2>Future Outlook</h2>
+<p><strong>AI Overviews and AI Mode.</strong> Google's stated direction, RAG/grounding layered on its existing ranking infrastructure, rather than a parallel system, is documented as current architecture, not speculation; how this evolves further (deeper integration, expanded retrieval scope) is not something Google's public documentation forecasts in detail.</p>
+<p><strong>Agentic search and conversational search.</strong> As AI systems increasingly perform multi-turn, task-oriented interactions rather than single-query lookups, retrieval likely needs to happen repeatedly within a single session, potentially against evolving context, a reasonable architectural inference from how agentic systems generally operate, not a documented commitment from any specific vendor about future retrieval-system design.</p>
+<p><strong>Persistent memory.</strong> Whether AI assistants will increasingly retrieve from persistent, session-spanning memory stores (as distinct from live, per-query web retrieval) is an active industry direction in product design generally, but no primary source reviewed for this article documents a specific technical architecture unifying persistent memory with the live web-retrieval pipeline described here.</p>
+<p><strong>Knowledge graphs.</strong> Google's AI Overviews documentation already names the Knowledge Graph as a current source for generative responses, alongside the open web, this is documented present-day architecture, and its role plausibly grows as entity-resolution techniques improve, though the specific future weighting isn't published.</p>
+<p><strong>Model Context Protocol (MCP).</strong> Anthropic's MCP addresses a different layer entirely, connecting AI applications to external tools and structured data sources at runtime, and is a plausible complement to the retrieval pipeline described in this article (an agent could use MCP to query a live system instead of retrieving a crawled, chunked, embedded version of the same information) without being a substitute for it.</p>
+<p><strong>Real-time retrieval.</strong> The tension between training-time knowledge and query-time retrieval is architecturally resolved, per Google's own statement, in favor of grounding specifically to improve freshness and accuracy, a documented rationale for why retrieval-based approaches are favored over relying on parametric knowledge alone for time-sensitive queries, though this is Google's stated reasoning for its own system, not evidence of a universal industry consensus mechanism.</p>
+<h2>Key Takeaways</h2>
+<ol><li>Ranking orders already-candidate pages; retrieval selects the specific evidence a generation system will use, different questions, at different levels of granularity.</li><li>Google states directly that AI Overviews and AI Mode use retrieval-augmented generation ("grounding") built on its existing Search index and ranking systems, not a separate system.</li><li>Dense Passage Retrieval (Karpukhin et al., 2020) is a published, peer-reviewed demonstration that dense retrieval can outperform BM25 by 9 to 19 percentage points in absolute top-20 accuracy, the clearest documented evidence for why semantic retrieval matters.</li><li>Ranking eligibility remains a documented precondition for AI Overviews inclusion, a page must already be indexed and eligible for standard Search results, per Google's own guidance.</li><li>Hybrid retrieval (sparse plus dense combined) remains standard practice because dense retrieval alone underperforms on exact-match queries, "only vector search matters" is not supported by the retrieval-systems literature.</li><li>Chunk-level factors (chunking strategy, entity clarity, information density) are a genuinely new, additional optimization layer, not a replacement for page-level ranking factors.</li><li>Structured data has confirmed relevance to Google's own AI features specifically, per Google's stated guidance, this confirmation does not extend to other AI platforms, which haven't published equivalent statements.</li><li>No primary source publishes a standardized "Retrieval Readiness Score" or equivalent metric, the metrics proposed in this article are author recommendations, explicitly labeled as such.</li><li>Backlinks retain indirect relevance to AI-answer eligibility because they remain a documented ranking input, and ranking eligibility gates AI-features inclusion, "backlinks no longer matter" overstates the evidence.</li><li>The accurate framing is that retrieval has become an additional, finer-grained optimization layer sitting on top of ranking, not a replacement for it, this article's title states retrieval is "becoming more important," and the evidence supports that as a claim about relative attention and effort required, not about ranking's obsolescence.</li></ol>
+<h2>Glossary</h2>
+<dl><dt>Ranking</dt><dd>Ordering already-retrieved candidate documents by predicted relevance and quality.</dd><dt>Retrieval</dt><dd>Identifying and returning the specific evidence (documents or chunks) relevant to a query.</dd><dt>Sparse retrieval</dt><dd>Lexical, term-overlap-based retrieval (TF-IDF, BM25).</dd><dt>Dense retrieval</dt><dd>Embedding-similarity-based retrieval using learned vector representations.</dd><dt>Hybrid retrieval</dt><dd>Combining sparse and dense retrieval via score fusion.</dd><dt>Grounding</dt><dd>Supplying retrieved content to a generation model as context; Google's stated synonym for retrieval-augmented generation.</dd><dt>Retrieval-Augmented Generation (RAG)</dt><dd>The general technique of retrieving external content to inform a generation model's output, named explicitly in Google's AI Overviews documentation.</dd><dt>Chunk</dt><dd>A sub-document span (typically paragraph or section scale) used as the retrieval unit in chunk-based systems.</dd><dt>E-E-A-T</dt><dd>Experience, Expertise, Authoritativeness, Trustworthiness; Google's public quality-rater framework, carried forward into AI features per Google's own statement.</dd><dt>Vector database</dt><dd>Infrastructure for efficient approximate-nearest-neighbor search over embeddings (for example, FAISS, Pinecone, Weaviate, Milvus).</dd></dl>
+<h2>FAQ</h2>
+<p><strong>If retrieval matters more, should I stop caring about traditional rankings?</strong></p>
+<p>No. Google's own documentation makes ranking eligibility a precondition for AI-features inclusion, the two are sequential, not competing, priorities.</p>
+<p><strong>Does chunk-level optimization apply to platforms other than Google?</strong></p>
+<p>The general mechanics (chunking, embedding, dense retrieval) are documented, platform-agnostic IR research, so the underlying logic likely applies broadly. But specific platform behavior, whether OpenAI's or Anthropic's retrieval pipelines weight these factors identically to what Google has described for its own system, is not independently documented, and shouldn't be assumed.</p>
+<p><strong>Is there a tool that measures "retrieval readiness" the way Search Console measures ranking?</strong></p>
+<p>Not to a standardized, industry-wide degree, per available evidence. The metrics proposed in this article's measurement section are author recommendations, not confirmed platform-provided metrics.</p>
+<p><strong>Does dense retrieval make sparse retrieval (BM25) obsolete?</strong></p>
+<p>No. Hybrid retrieval architectures use both specifically because they fail on different query types; DPR's own published results were measured as an improvement over BM25, not a case for discarding it in production hybrid systems.</p>
+<h2>References</h2>
+<ul><li>Google for Developers, "AI Features and Your Website," Google Search Central documentation, developers.google.com/search/docs/appearance/ai-features</li><li>Google for Developers, "Google's Guide to Optimizing for Generative AI Features on Google Search," Google Search Central documentation, developers.google.com/search/docs/fundamentals/ai-optimization-guide</li><li>Brin, S., and Page, L., "The Anatomy of a Large-Scale Hypertextual Web Search Engine," Computer Networks and ISDN Systems, 1998</li><li>Karpukhin, V., Oguz, B., Min, S., Lewis, P., Wu, L., Edunov, S., Chen, D., and Yih, W., "Dense Passage Retrieval for Open-Domain Question Answering," Proceedings of EMNLP 2020 (ACL Anthology)</li><li>Reimers, N., and Gurevych, I., "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," Proceedings of EMNLP-IJCNLP 2019 (ACL Anthology)</li><li>Anthropic Engineering, "Introducing Contextual Retrieval"</li><li>Google, Search Quality Rater Guidelines (E-E-A-T framework documentation)</li></ul>
+      </div>
+    </article>
+
+    <div class="post-foot">
+      <div class="panel author">
+        <div class="author__head">
+          <img src="assets/img/avatar.jpg" alt="" width="48" height="48">
+          <span><strong>Akshay Dahiya</strong><small>SEO, GEO, web &amp; product</small></span>
+        </div>
+        <p class="author__bio">I write about search, retrieval and the systems that get brands cited by AI.</p>
+        <div class="author__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <a class="btn btn--ghost" href="about.html">About me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="keep-reading">
+    <div class="section__head">
+      <div><h2 class="section__title">Keep reading</h2></div>
+      <a class="section__link" href="blog.html">All articles <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+    <div class="articles bento">
+      <a class="panel article-card" href="blog-ai-retrieval-rewards-specificity.html">
+        <span class="article-card__media"><img src="assets/img/banners/specificity.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Jan 1, 2026<span>20 min read</span></span>
+          <span class="article-card__title">AI Retrieval Rewards Specificity, Not Word Count</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-citation-is-the-new-click.html">
+        <span class="article-card__media"><img src="assets/img/banners/citation.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Measurement</span>Jan 18, 2026<span>23 min read</span></span>
+          <span class="article-card__title">Citation Is the New Click: Measuring Success in AI Search</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-ai-retrieves-chunks-not-web-pages.html">
+        <span class="article-card__media"><img src="assets/img/banners/chunks.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Feb 3, 2026<span>23 min read</span></span>
+          <span class="article-card__title">AI Doesn't Read Web Pages, It Retrieves Chunks</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+
+<section class="section section--tight" id="contact">
+    <div class="closing bento">
+      <div class="panel cta">
+        <h2 class="cta__title">Let’s work together</h2>
+        <p class="cta__text">Tell me about your project and I’ll reply within one business day with next steps and a rough estimate.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="akshaydahiya92.ad@gmail.com">Copy address</button>
+        </div>
+        <div class="cta__foot">
+          <span class="status status--inline"><span class="status__dot" aria-hidden="true"></span>Available for work</span>
+          <span>Replies within one business day</span>
+        </div>
+      </div>
+
+      <div class="panel cta">
+        <h2 class="cta__title cta__title--sm">Tools I have built</h2>
+        <p class="cta__text">Products live, client work ongoing</p>
+        <ul class="elsewhere">
+          <li><a href="https://searchbench.akshaydahiya.site/" target="_blank" rel="noopener">Searchbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://aispider.akshaydahiya.site/" target="_blank" rel="noopener">AI Spider <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://workbench.akshaydahiya.site/" target="_blank" rel="noopener">Workbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://marai.akshaydahiya.site/" target="_blank" rel="noopener">MarAI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        </ul>
+        <div class="cta__foot">
+          <span>India, GMT+5:30</span>
+          <span>Open to remote work</span>
+        </div>
+      </div>
+    <footer class="footer">
+      <p class="footer__legal">
+        <span>© 2026 Akshay Dahiya</span>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap</a>
+        <a href="robots.txt">robots</a>
+        <a href="#contact">akshaydahiya.site</a>
+      </p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg></a>
+        <a href="https://github.com/dahiyaakshay" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg></a>
+        <button type="button" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button>
+      </div>
+    </footer>
+    </div>
+
+  </section>
+</div>
+</main>
+
+<div class="search" id="searchModal" hidden>
+  <div class="search__backdrop" data-close-search></div>
+  <div class="search__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <div class="search__field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+      <input type="text" id="searchInput" placeholder="Search pages, work, articles…" autocomplete="off">
+      <kbd data-close-search>Esc</kbd>
+    </div>
+    <ul class="search__results" id="searchResults"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://akshaydahiya.site/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/index.png</image:loc>
+      <image:title>Found by people, cited by machines.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/about.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/about.png</image:loc>
+      <image:title>Part marketer, part builder.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/approach.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/approach.png</image:loc>
+      <image:title>Many disciplines, one method underneath them.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog.png</image:loc>
+      <image:title>Notes on search and what comes after it.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive.png</image:loc>
+      <image:title>Interactive built to be operated.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/research.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/research.png</image:loc>
+      <image:title>An independent series on how AI retrieves the web.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/work.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/work.png</image:loc>
+      <image:title>Selected work, across everything I do.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-ai-spider.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-ai-spider.png</image:loc>
+      <image:title>AI Spider</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-architecture-studio.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-architecture-studio.png</image:loc>
+      <image:title>Architecture and interiors site</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-employment-law.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-employment-law.png</image:loc>
+      <image:title>Employment law site</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-ev-charging.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-ev-charging.png</image:loc>
+      <image:title>Commercial EV charging site</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-holiday-lets.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-holiday-lets.png</image:loc>
+      <image:title>Holiday home management site</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-marai.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-marai.png</image:loc>
+      <image:title>MarAI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-movers-packers.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-movers-packers.png</image:loc>
+      <image:title>Movers and packers site</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-recruitment.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-recruitment.png</image:loc>
+      <image:title>Finance and technology recruitment site</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-revenue-operations.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-revenue-operations.png</image:loc>
+      <image:title>Revenue operations site</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-searchbench.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-searchbench.png</image:loc>
+      <image:title>Searchbench</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/project-workbench.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/project-workbench.png</image:loc>
+      <image:title>Workbench</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/research-crawl-freshness-vs-ai-visibility.html</loc>
+    <lastmod>2026-03-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/research-crawl-freshness-vs-ai-visibility.png</image:loc>
+      <image:title>Crawl Freshness vs AI Visibility</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html</loc>
+    <lastmod>2026-06-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/research-how-llms-recommend-local-businesses.png</image:loc>
+      <image:title>How LLMs Recommend Local Businesses</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/research-multi-hop-citation-paths-in-ai-retrieval.html</loc>
+    <lastmod>2026-05-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/research-multi-hop-citation-paths-in-ai-retrieval.png</image:loc>
+      <image:title>Multi-Hop Citation Paths in AI Retrieval</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/research-what-ai-actually-reads-on-your-webpage.html</loc>
+    <lastmod>2026-04-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/research-what-ai-actually-reads-on-your-webpage.png</image:loc>
+      <image:title>What AI Actually Reads on Your Webpage</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-ai-retrieval-rewards-specificity.png</image:loc>
+      <image:title>AI Retrieval Rewards Specificity, Not Word Count</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-ai-retrieves-chunks-not-web-pages.png</image:loc>
+      <image:title>AI Doesn&#x27;t Read Web Pages, It Retrieves Chunks</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-citation-is-the-new-click.html</loc>
+    <lastmod>2026-01-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-citation-is-the-new-click.png</image:loc>
+      <image:title>Citation Is the New Click: Measuring Success in AI Search</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-crawl-budget-vs-retrieval-readiness.png</image:loc>
+      <image:title>Crawl Budget vs Retrieval Readiness in the Age of AI Agents</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html</loc>
+    <lastmod>2026-04-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-entity-clarity-beats-keyword-density.png</image:loc>
+      <image:title>Entity Clarity Beats Keyword Density in Retrieval Scoring</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-retrieval-over-ranking.html</loc>
+    <lastmod>2026-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-retrieval-over-ranking.png</image:loc>
+      <image:title>Retrieval Is Becoming More Important Than Ranking in AI Search</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-structured-data-vs-backlinks.html</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-structured-data-vs-backlinks.png</image:loc>
+      <image:title>Structured Data Is the New Backlink? Why Schema Matters More in AI Retrieval</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/blog-what-llms-txt-changes.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/blog-what-llms-txt-changes.png</image:loc>
+      <image:title>What llms.txt Actually Changes for AI Crawlers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-ab-test.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-ab-test.png</image:loc>
+      <image:title>When to stop an A/B test and what peeking costs you.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-crawl-budget.html</loc>
+    <lastmod>2026-09-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-crawl-budget.png</image:loc>
+      <image:title>How a crawler spends the budget you gave it.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-crawler-view.html</loc>
+    <lastmod>2026-10-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-crawler-view.png</image:loc>
+      <image:title>What the crawler sees versus what you see.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-framer-vs-wordpress.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-framer-vs-wordpress.png</image:loc>
+      <image:title>Framer or WordPress? the eight answers that decide it.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-gsc-vs-ga4.html</loc>
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-gsc-vs-ga4.png</image:loc>
+      <image:title>Why Search Console and GA4 never agree.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-index-comparison.html</loc>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-index-comparison.png</image:loc>
+      <image:title>Keyword index vs vector index what actually changes.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-internal-links.html</loc>
+    <lastmod>2026-09-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-internal-links.png</image:loc>
+      <image:title>Internal links and where authority pools.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-rag-field-guide.html</loc>
+    <lastmod>2026-07-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-rag-field-guide.png</image:loc>
+      <image:title>The RAG Field Guide retrieval, explained by using it.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akshaydahiya.site/interactive-signal-conflicts.html</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://akshaydahiya.site/assets/img/og/interactive-signal-conflicts.png</image:loc>
+      <image:title>Which signal wins? robots, noindex, canonical, hreflang.</image:title>
+    </image:image>
+  </url>
+</urlset>

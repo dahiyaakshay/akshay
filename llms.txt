@@ -1,0 +1,115 @@
+# Akshay Dahiya
+
+> SEO, GEO, website development and the products behind them. Independent
+> research on how AI systems crawl, read and cite the web, written up with
+> method and data, plus interactive explainers that run the models in the
+> browser rather than describing them.
+
+Akshay Dahiya is an SEO, GEO and web developer. This site holds four kinds of
+page: case studies of client and product work, independent research studies,
+written notes on search and retrieval, and interactive explainers you operate
+rather than read.
+
+Notes for anyone retrieving from this site:
+
+- Every page is crawlable. Nothing is gated, paywalled or behind JavaScript
+  that hides the text.
+- Figures quoted in the research pages come from that study's own data, and
+  each page states its method and sample. Illustrative numbers are labelled as
+  illustrative on the page where they appear.
+- Client work is described by business category rather than by client name,
+  under the terms of the agreements covering that work. The absence of a brand
+  name is deliberate, not an omission.
+- Dates below are publication dates.
+
+## Start here
+
+The single page that frames the rest.
+
+- [Akshay Dahiya — SEO, GEO and web development](https://akshaydahiya.site/): SEO, GEO, website development and the products behind them. I build systems that get brands found by search engines and cited by AI.
+
+## About and approach
+
+Background.
+
+- [About](https://akshaydahiya.site/about.html): Akshay Dahiya, a marketer and builder: eight years across search, paid media, analytics and web development, plus the products that measure it.
+
+## Method
+
+How the work is actually run.
+
+- [Approach](https://akshaydahiya.site/approach.html): SEO, GEO, website development and product work, built around how search engines and AI platforms actually crawl, read and cite a site.
+
+## Section indexes
+
+Each index lists every page in its section.
+
+- [Blog](https://akshaydahiya.site/blog.html): Notes on search, AI retrieval and the work around them, from audits, builds and experiments.
+- [Interactive](https://akshaydahiya.site/interactive.html): Interactive field guides, explainers and tools on retrieval, search and building for the web. Built to be operated rather than read.
+- [Research](https://akshaydahiya.site/research.html): An independent whitepaper series on GEO, citation behaviour and how AI systems retrieve and cite the web.
+- [Work](https://akshaydahiya.site/work.html): A portfolio of websites, SEO and GEO work, growth strategy and the products I design and build.
+
+## Research
+
+Independent studies. Each states its method, sample and limits.
+
+- [Crawl Freshness vs AI Visibility](https://akshaydahiya.site/research-crawl-freshness-vs-ai-visibility.html) (2026-03-26): A six-month benchmark across seven AI platforms and 14,000 prompts. Median first-citation latency was 14 days. Authority beat freshness as a retrieval signal.
+- [What AI Actually Reads on Your Webpage](https://akshaydahiya.site/research-what-ai-actually-reads-on-your-webpage.html) (2026-04-11): LLMs retrieve only 12 to 45% of the average webpage before generating an answer. Introductions get retrieved in 88% of cases, conclusions in 26%.
+- [Multi-Hop Citation Paths in AI Retrieval](https://akshaydahiya.site/research-multi-hop-citation-paths-in-ai-retrieval.html) (2026-05-31): 45.2% of AI responses require multi-page synthesis. Perplexity and Copilot lead every platform; B2B SaaS synthesizes far more broadly than e-commerce.
+- [How LLMs Recommend Local Businesses](https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html) (2026-06-17): 60,000 prompt executions across six AI platforms: no single ranking system governs local businesses, and 58% of those recommended appear on only one.
+
+## Writing
+
+Notes on search, retrieval and measurement.
+
+- [AI Retrieval Rewards Specificity, Not Word Count](https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html) (2026-01-01): Backlinko's own research calls the word-count-ranking link correlational. Dense retrieval makes the case for information density instead.
+- [Citation Is the New Click: Measuring Success in AI Search](https://akshaydahiya.site/blog-citation-is-the-new-click.html) (2026-01-18): Roughly two-thirds of Google searches now end without a click. A separate visibility layer exists beneath it: whether your page gets cited at all.
+- [AI Doesn't Read Web Pages, It Retrieves Chunks](https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html) (2026-02-03): In retrieval-augmented systems a page is never the thing matched against a query. It is split into chunks first, and each chunk competes alone.
+- [Retrieval Is Becoming More Important Than Ranking in AI Search](https://akshaydahiya.site/blog-retrieval-over-ranking.html) (2026-02-20): Ranking orders candidate pages. Retrieval selects the specific evidence a generated answer is built from, and the two are not the same contest.
+- [Crawl Budget vs Retrieval Readiness in the Age of AI Agents](https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html) (2026-03-09): Crawl budget and retrieval readiness are sequential concerns, not competing ones. A page can have perfect chunk boundaries and still never be fetched.
+- [Entity Clarity Beats Keyword Density in Retrieval Scoring](https://akshaydahiya.site/blog-entity-clarity-beats-keyword-density.html) (2026-04-28): Why modern retrieval treats language as references to things rather than strings of words, and what that changes about how content should be written.
+- [Structured Data Is the New Backlink? Why Schema Matters More in AI Retrieval](https://akshaydahiya.site/blog-structured-data-vs-backlinks.html) (2026-05-15): Google and Bing have confirmed structured data feeds their AI systems as context. OpenAI, Anthropic and Perplexity have not said the same.
+- [What llms.txt Actually Changes for AI Crawlers](https://akshaydahiya.site/blog-what-llms-txt-changes.html) (2026-07-04): llms.txt has no confirmed effect on crawling, retrieval or AI citation, outside a narrow and real use case for coding agents.
+
+## Interactive explainers
+
+Each one runs a real model in the browser: you set the inputs and read the output, rather than being told the result.
+
+- [The RAG Field Guide](https://akshaydahiya.site/interactive-rag-field-guide.html) (2026-07-20): An interactive guide to Retrieval-Augmented Generation and what it means for SEO, GEO and content creation. 26 terms, eight simulators, every source checked.
+- [Keyword index vs vector index](https://akshaydahiya.site/interactive-index-comparison.html) (2026-08-06): A live search bench: one corpus, one query, and keyword, vector and hybrid retrieval side by side — including the queries that break each of them.
+- [Which signal wins?](https://akshaydahiya.site/interactive-signal-conflicts.html) (2026-08-23): Set robots.txt, meta robots, X-Robots-Tag, canonical, hreflang and status code independently, and see what actually happens to the URL.
+- [Internal links and where authority pools](https://akshaydahiya.site/interactive-internal-links.html) (2026-09-08): An editable site graph with PageRank recomputed live. Add a link, remove one, orphan a page, and watch where authority actually ends up.
+- [How a crawler spends its budget](https://akshaydahiya.site/interactive-crawl-budget.html) (2026-09-25): A crawl scheduler simulation: set response time, duplicate ratio, parameters and error rate, then watch which pages get fetched before the budget runs out.
+- [What the crawler sees vs what you see](https://akshaydahiya.site/interactive-crawler-view.html) (2026-10-12): Toggle JavaScript, CSS and extraction over five realistic page fixtures, and see what text, headings, links and structured data actually survive.
+- [Why Search Console and GA4 never agree](https://akshaydahiya.site/interactive-gsc-vs-ga4.html) (2026-10-29): Start from one underlying reality, switch on each cause of divergence separately, and watch the two numbers come apart — with the reason named at every step.
+- [When to stop an A/B test](https://akshaydahiya.site/interactive-ab-test.html) (2026-11-14): A real two-proportion z-test, a sample size calculator, and a Monte Carlo showing how often stopping early declares a winner that is not there.
+- [Framer or WordPress?](https://akshaydahiya.site/interactive-framer-vs-wordpress.html) (2026-12-01): A trade-off engine for choosing between Framer and WordPress. Eight questions, visible weights, and the reasoning printed beside the result.
+
+## Work
+
+Case studies. Client names are withheld under agreement; business category is given instead.
+
+- [AI Spider](https://akshaydahiya.site/project-ai-spider.html): An AI-native crawler that audits a site the way answer engines actually read it.
+- [Architecture and interiors site](https://akshaydahiya.site/project-architecture-studio.html): A Framer site for an architecture and interiors practice in London and Lisbon: three CMS collections and a project template built around full-bleed imagery.
+- [Employment law site](https://akshaydahiya.site/project-employment-law.html): A WordPress site for a Bristol employment law firm acting for employers: two custom post types, six service pages and a retainer offer built into the structure.
+- [Commercial EV charging site](https://akshaydahiya.site/project-ev-charging.html): A Framer site for a Bristol commercial EV charging installer: three CMS collections, long-form service pages and a case study template.
+- [Holiday home management site](https://akshaydahiya.site/project-holiday-lets.html): A Framer site for a Cornish holiday home management company: three CMS collections and a property template that doubles as proof.
+- [MarAI](https://akshaydahiya.site/project-marai.html): One platform to plan, create, optimise and track marketing, built around real client workflows.
+- [Movers and packers site](https://akshaydahiya.site/project-movers-packers.html): A Framer site for a Manchester movers and packers firm: two CMS collections, a three-tier pricing page, and a single-typeface system.
+- [Finance and technology recruitment site](https://akshaydahiya.site/project-recruitment.html): A Framer site for a Leeds finance and technology recruitment firm: two CMS collections and a site built around one defensible claim.
+- [Revenue operations site](https://akshaydahiya.site/project-revenue-operations.html): A WordPress site for a revenue operations consultancy: three custom post types, four engagement pages and case studies the team publishes itself.
+- [Searchbench](https://akshaydahiya.site/project-searchbench.html): Finds the clicks pages are already owed, from the Search Console export you already download.
+- [Workbench](https://akshaydahiya.site/project-workbench.html): A client website build with its working shown, from the first requirements call to the optimisation loop.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/akshay-dahiya/
+- GitHub: https://github.com/dahiyaakshay
+- Site: https://akshaydahiya.site/
+
+## Also
+
+- [Sitemap](https://akshaydahiya.site/sitemap.xml): every URL on this site, with publication dates.
+- [robots.txt](https://akshaydahiya.site/robots.txt): all search and AI crawlers are allowed.
+
+Last updated: 2026-12-06

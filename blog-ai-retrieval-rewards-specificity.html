@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Specificity Beats Word Count in AI Retrieval · Akshay Dahiya</title>
+<meta name="description" content="Backlinko's own research calls the word-count-ranking link correlational. Dense retrieval makes the case for information density instead.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Akshay Dahiya">
+<meta name="theme-color" content="#E8E8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Akshay Dahiya">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html">
+<meta property="og:title" content="Specificity Beats Word Count in AI Retrieval · Akshay Dahiya">
+<meta property="og:description" content="Backlinko&#x27;s own research calls the word-count-ranking link correlational. Dense retrieval makes the case for information density instead.">
+<meta property="og:image" content="https://akshaydahiya.site/assets/img/og/blog-ai-retrieval-rewards-specificity.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Retrieval Rewards Specificity, Not Word Count — akshaydahiya.site">
+<meta property="article:published_time" content="2026-01-01">
+<meta property="article:modified_time" content="2026-01-01">
+<meta property="article:author" content="Akshay Dahiya">
+<meta property="article:section" content="Writing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Specificity Beats Word Count in AI Retrieval · Akshay Dahiya">
+<meta name="twitter:description" content="Backlinko&#x27;s own research calls the word-count-ranking link correlational. Dense retrieval makes the case for information density instead.">
+<meta name="twitter:image" content="https://akshaydahiya.site/assets/img/og/blog-ai-retrieval-rewards-specificity.png">
+<meta name="twitter:image:alt" content="AI Retrieval Rewards Specificity, Not Word Count — akshaydahiya.site">
+<link rel="alternate" type="application/xml" href="https://akshaydahiya.site/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/plain" href="https://akshaydahiya.site/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akshaydahiya.site/#website","url":"https://akshaydahiya.site/","name":"Akshay Dahiya","inLanguage":"en","description":"SEO, GEO, website development and the products behind them.","publisher":{"@id":"https://akshaydahiya.site/#akshay"}},{"@type":"Person","@id":"https://akshaydahiya.site/#akshay","name":"Akshay Dahiya","url":"https://akshaydahiya.site/","image":"https://akshaydahiya.site/assets/img/avatar.jpg","jobTitle":"SEO, GEO and web developer","sameAs":["https://www.linkedin.com/in/akshay-dahiya/","https://github.com/dahiyaakshay"]},{"@type":"WebPage","@id":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html#webpage","url":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html","name":"Specificity Beats Word Count in AI Retrieval · Akshay Dahiya","description":"Backlinko's own research calls the word-count-ranking link correlational. Dense retrieval makes the case for information density instead.","inLanguage":"en","isPartOf":{"@id":"https://akshaydahiya.site/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-ai-retrieval-rewards-specificity.png","width":1200,"height":630},"breadcrumb":{"@id":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html#breadcrumb"}},{"@type":"BlogPosting","@id":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html#article","isPartOf":{"@id":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html#webpage"},"mainEntityOfPage":{"@id":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html#webpage"},"headline":"AI Retrieval Rewards Specificity, Not Word Count","name":"AI Retrieval Rewards Specificity, Not Word Count","description":"Backlinko's own research calls the word-count-ranking link correlational. Dense retrieval makes the case for information density instead.","url":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-ai-retrieval-rewards-specificity.png","width":1200,"height":630},"author":{"@id":"https://akshaydahiya.site/#akshay"},"publisher":{"@id":"https://akshaydahiya.site/#akshay"},"datePublished":"2026-01-01","dateModified":"2026-01-01","articleSection":"Retrieval","wordCount":4144,"timeRequired":"PT20M"},{"@type":"BreadcrumbList","@id":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akshaydahiya.site/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://akshaydahiya.site/blog.html"},{"@type":"ListItem","position":3,"name":"AI Retrieval Rewards Specificity, Not Word Count","item":"https://akshaydahiya.site/blog-ai-retrieval-rewards-specificity.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="topbar__brand" href="index.html">
+    <img src="assets/img/avatar.jpg" alt="" width="28" height="28">
+    <span>Akshay Dahiya</span>
+  </a>
+  <div class="topbar__actions">
+    <button class="icon-btn" id="themeToggleMobile" type="button" aria-label="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <button class="icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar__top">
+
+    <div class="panel card">
+      <div class="profile">
+        <img class="profile__avatar" src="assets/img/avatar.jpg" alt="Akshay Dahiya" width="34" height="34">
+        <span class="profile__text">
+          <span class="profile__name">Akshay Dahiya</span>
+          <span class="profile__role">SEO, GEO, web &amp; product</span>
+        </span>
+      </div>
+      <p class="band status"><span class="status__dot" aria-hidden="true"></span>Available for work</p>
+    </div>
+
+    <nav class="panel card" aria-label="Main">
+      <p class="band">Main</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/></svg>Home</a></li>
+        <li><a class="nav__link" href="about.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>About</a></li>
+        <li><a class="nav__link" href="work.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.4"/><rect x="13" y="4" width="7" height="7" rx="1.4"/><rect x="4" y="13" width="7" height="7" rx="1.4"/><rect x="13" y="13" width="7" height="7" rx="1.4"/></svg>Work</a></li>
+        <li><a class="nav__link" href="research.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.5 3.5v6L5.6 18.3A2 2 0 0 0 7.4 21.3h9.2a2 2 0 0 0 1.8-3L13.5 9.5v-6"/><path d="M8 15h8"/></svg>Research</a></li>
+        <li><a class="nav__link" href="approach.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2.2 4.8L8 16l2.2-4.8z"/></svg>Approach</a></li>
+        <li><a class="nav__link is-active" href="blog.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 4.5 20 7l-9.5 9.5L7 17.5l1-3.5z"/><path d="M4 20h7"/></svg>Blog</a></li>
+        <li><a class="nav__link" href="interactive.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.1"/><circle cx="6" cy="17" r="2.1"/><circle cx="18" cy="12" r="2.5"/><path d="M8.1 8.1 15.6 11M8.1 15.9 15.6 13"/></svg>Interactive</a></li>
+      </ul>
+    </nav>
+
+    <nav class="panel card" aria-label="Connect">
+      <p class="band">Connect</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>Contact</a></li>
+        <li><a class="nav__link" href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg>LinkedIn
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        <li><a class="nav__link" href="https://github.com/dahiyaakshay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg>GitHub
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="sidebar__bottom">
+    <div class="panel card">
+      <div class="band theme-row">
+        <span>Appearance</span>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+          <button type="button" class="theme-switch__btn is-on" data-theme-set="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="tools">
+        <button class="search-trigger" id="searchTrigger" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+          <span>Search</span>
+          <kbd>S</kbd>
+        </button>
+        <a class="btn btn--dark btn--block" href="mailto:akshaydahiya92.ad@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+          Start a project
+        </a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="main" id="main">
+<div class="shell">
+  <section class="hero bento" id="post-top">
+    <div class="hero__grid hero__grid--even">
+      <div class="panel post-head">
+        <a class="backlink" href="blog.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11.5 6.5 5 12l6.5 5.5"/></svg>Blog</a>
+        <p class="post-head__meta"><span class="tag tag--quiet">Retrieval</span>Jan 1, 2026<span>20 min read</span></p>
+        <h1 class="post-head__title">AI Retrieval Rewards Specificity, Not Word Count</h1>
+        <p class="post-head__lede">Backlinko's own research calls the word-count-ranking link correlational. Dense retrieval makes the case for information density instead.</p>
+      </div>
+      <figure class="hero__portrait post-cover banner-wrap"><svg class="banner" viewBox="0 0 800 500" role="img" aria-label="A 2,400 word page carrying three facts beside a 420 word page carrying nine, with a scan sweeping each" preserveAspectRatio="xMidYMid meet">
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="56" y="76" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">2,400 WORDS</text>
+      <text x="56" y="94" font-size="16.2" font-weight="500" fill="var(--sage)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">3 FACTS</text>
+      <g filter="url(#cast)"><rect x="56" y="108" width="192" height="300" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/></g>
+      <rect x="74" y="148" width="168" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="162" width="154" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="176" width="140" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="204" width="154" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="218" width="140" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="232" width="168" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="246" width="154" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="260" width="140" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="288" width="154" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="302" width="140" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="316" width="168" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="330" width="154" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="344" width="140" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="372" width="154" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/><rect x="74" y="386" width="140" height="5" rx="2.5" fill="var(--quiet)" opacity="1.0"/>
+      <rect x="74" y="190" width="168" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="74" y="274" width="168" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="74" y="358" width="168" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/>
+      <g class="scan" style="--sweep: 250px">
+        <rect x="56" y="134" width="192" height="22" fill="var(--sage)" opacity="0.16"/>
+        <line x1="56" y1="134" x2="248" y2="134" stroke="var(--sage)" stroke-width="1.4"/>
+      </g>
+
+      <line x1="400" y1="108" x2="400" y2="408" stroke="var(--line)" stroke-width="1.2" stroke-dasharray="4 6"/>
+
+      <text x="480" y="76" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">420 WORDS</text>
+      <text x="480" y="94" font-size="16.2" font-weight="500" fill="var(--sage)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">9 FACTS</text>
+      <g filter="url(#cast)"><rect x="480" y="108" width="192" height="156" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/></g>
+      <rect x="498" y="148" width="168" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="162" width="154" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="176" width="140" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="190" width="168" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="204" width="154" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="218" width="140" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="232" width="168" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="246" width="154" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/><rect x="498" y="260" width="140" height="5" rx="2.5" fill="var(--sage)" opacity="1.0"/>
+      <g class="scan" style="--sweep: 106px">
+        <rect x="480" y="134" width="192" height="22" fill="var(--sage)" opacity="0.16"/>
+        <line x1="480" y1="134" x2="672" y2="134" stroke="var(--sage)" stroke-width="1.4"/>
+      </g>
+      <text x="480" y="304" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Scored per chunk,</text>
+      <text x="480" y="326" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">not per page.</text>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Information density beats word count</text>
+
+    </g>
+  
+</svg></figure>
+    </div>
+
+    <article class="panel article">
+      <div class="article__aside" aria-hidden="true"></div>
+      <div class="article__body">
+<p>The correlation between word count and rankings was always about backlinks, not length. Dense retrieval makes the case for information density mechanistic instead of correlational.</p>
+<h2>Executive Summary</h2>
+<p>Backlinko's widely cited analysis of Google search results found that first-page results average around 1,447 words, a correlation the SEO industry spent a decade treating as near-causal, producing a generation of content briefs specifying minimum word counts as a proxy for quality. Backlinko's own researchers were explicit that this is a correlation study, and that longer content's advantage traces substantially to backlinks, a confirmed ranking factor that longer content happens to attract more of, not to length itself. AI retrieval systems break this proxy relationship further: dense retrieval matches a query against a specific chunk's embedding, and a chunk diluted by repetition, filler, or unfocused tangents produces a less precise vector than a chunk saying the same substantive thing concisely. This article separates the documented, correlation-only evidence for word count from the mechanistic, better-grounded case for information density in retrieval systems specifically, and states clearly where long-form content remains genuinely valuable, since comprehensiveness and padding are not the same thing.</p>
+<h2>Introduction</h2>
+<p>Traditional SEO encouraged longer content because the correlational evidence, however imperfect, was consistently in one direction: Backlinko's 2016 analysis of 11.8 million search results, and its 2019 follow-up analysis of 912 million blog posts, both found first-page results and highly shared content skewing long. Many publishers and content teams reasonably, if imprecisely, translated that correlation into a working assumption: more words signals more comprehensive coverage, which signals more quality, which should rank better.</p>
+<p>Modern AI retrieval systems evaluate content through a different mechanism entirely, not by scoring a whole page's word count, but by embedding individual chunks and matching them against a query's embedding at retrieval time. This article works through why that mechanism structurally favors information density over length, without overstating the case: comprehensive, well-researched long-form content remains valuable for genuinely complex topics, and this article does not claim short articles categorically outperform long ones. What follows separates the specific, documented mechanics of retrieval scoring from the correlational, causation-uncertain evidence base traditional SEO built its length-based advice on.</p>
+<h2>Why Longer Content Became Popular</h2>
+<p><strong>Long-form SEO</strong> as an industry practice grew out of a sequence of correlation studies, the most influential being Backlinko's 2016 analysis of 11.8 million Google search results, which found the average word count of a first-page result to be approximately 1,447 words (an earlier, more widely repeated figure from the same lineage of research cited 1,890 words, with the specific number varying across the study's different published versions and update years).</p>
+<p><strong>Comprehensive content and topic coverage</strong> became the accompanying rationale: the assumption that longer content could cover a topic more exhaustively, satisfying more of a searcher's potential follow-up questions within a single page.</p>
+<p><strong>Ranking studies</strong> beyond Backlinko's reinforced the pattern directionally, Ahrefs' own large-scale analysis found a correlation between content length and backlinks specifically, though notably Ahrefs also reported this correlation weakening or reversing beyond roughly 1,000 words in at least one of its published analyses, a detail frequently omitted when the "longer content ranks better" claim is repeated.</p>
+<p><strong>Historical context:</strong> SerpIQ's 2012 study, an earlier and less rigorous predecessor to Backlinko's work, is frequently credited with popularizing the "ideal content length" framing industry-wide, well before AI retrieval existed as a consideration at all.</p>
+<p><strong>The limitation, stated with the precision this topic requires:</strong> Backlinko's own published research is explicit that longer content correlates with more backlinks, and that backlinks are the more directly confirmed ranking factor, meaning the length-ranking correlation may be substantially, or even primarily, mediated by link accumulation rather than length itself affecting relevance scoring. Google's own John Mueller has been characterized, across secondary SEO-industry reporting, as stating that good content outperforms merely long content, this article was not able to verify an exact, primary-sourced quotation for this specific framing, and notes that caveat explicitly rather than presenting it as a confirmed direct quote.</p>
+<p><strong>Correlation does not imply causation, stated directly because this is the single most important caveat in this section:</strong> every study cited above measures an association between length and ranking outcomes across a large sample; none of them isolates length as an independently manipulated variable while holding backlinks, domain authority, search intent match, and content quality constant. Backlinko's own researchers state this limitation openly in their published work. This article treats the length-ranking correlation as real and worth acknowledging, while treating any causal claim built on it, "longer content ranks because it's longer," as unsupported by the cited evidence.</p>
+<h2>How AI Retrieval Evaluates Content</h2>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="blog-retrieval-scoring-pipeline.svg" role="img" aria-label="Pipeline from document through chunking, chunk embeddings, vector database, semantic similarity search matched against the query&#x27;s own embedding, entity extraction, knowledge graph cross-reference, grounding, context window, to generated response. Nothing in this pipeline scores a page for total word count."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">DOCUMENT</span><span class="viz__detail">The source page, before it&#x27;s split</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">CHUNKING</span><span class="viz__detail">Split into retrieval-sized spans</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">CHUNK EMBEDDINGS</span><span class="viz__detail">Each chunk becomes one fixed-length vector</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">04</span><span class="viz__body"><span class="viz__step-label">VECTOR DATABASE</span><span class="viz__detail">Indexes chunk vectors for lookup</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">05</span><span class="viz__body"><span class="viz__step-label">SEMANTIC SIMILARITY SEARCH</span><span class="viz__detail">Matched against the query&#x27;s own embedding, generated the same way</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">06</span><span class="viz__body"><span class="viz__step-label">ENTITY EXTRACTION</span><span class="viz__detail">Disambiguates what the chunk actually names</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">07</span><span class="viz__body"><span class="viz__step-label">KNOWLEDGE GRAPH</span><span class="viz__detail">Cross-references structured facts</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">08</span><span class="viz__body"><span class="viz__step-label">GROUNDING</span><span class="viz__detail">Retrieved chunks become model context</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">09</span><span class="viz__body"><span class="viz__step-label">CONTEXT WINDOW</span><span class="viz__detail">Caps how much retrieved content fits per query</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">10</span><span class="viz__body"><span class="viz__step-label">GENERATED RESPONSE</span><span class="viz__detail">The final output</span></span></li></ol><p class="viz__note">Nothing in this pipeline scores a page for total word count.</p></figure></div><figcaption>Nothing in this pipeline scores a page for total word count.</figcaption></figure>
+<p><strong>Semantic retrieval</strong> matches a query's embedding against the embeddings of individually chunked spans of content, as detailed in this article's companion research on chunk retrieval, the unit being scored is the chunk, not the page.</p>
+<p><strong>Embeddings</strong> represent a chunk's meaning as a single fixed-length vector; a chunk that packs a specific claim, entity, and supporting detail into two sentences produces a more precisely targeted vector than the same substantive content diluted across ten sentences of restatement and transition.</p>
+<p><strong>Chunk retrieval</strong> and <strong>entity extraction</strong> operate on that same chunk-level unit, disambiguated, explicitly named entities within a chunk reduce the ambiguity a retrieval and generation system otherwise has to resolve through inference.</p>
+<p><strong>Grounding</strong> supplies the retrieved chunks, not the source page in full, as context to a generation model, meaning a page's total word count has no direct bearing on what actually reaches the model unless the specific relevant chunk itself is well-formed.</p>
+<p><strong>Knowledge graphs</strong> provide a structured cross-reference independent of any document's length, a fact verified against Wikidata or Google's Knowledge Graph carries the same weight whether it appears in a 200-word page or a 5,000-word one.</p>
+<p><strong>Context windows</strong>, as covered in this article's companion research on chunking, impose an upper bound on how much retrieved content can be used per query, but that bound operates on the retrieved, already-selected chunks, not on a page's total length before selection; a long page contributes only whichever chunks actually get retrieved, and its remaining length is simply never seen by the model in that turn.</p>
+<p><strong>The mechanistic conclusion this pipeline supports:</strong> nothing in this architecture rewards a page for having more total words. What it rewards, at the chunk level, is a chunk's semantic precision, entity clarity, and self-contained completeness, properties length can support but does not, by itself, produce.</p>
+<h2>Information Density vs. Word Count</h2>
+<p><strong>Information density</strong>, the ratio of unique, substantive, verifiable content to total word count within a given span of text.</p>
+<p><strong>Semantic density</strong>, a closely related concept describing how much distinct meaning an embedding-sized unit of text conveys; a chunk with high semantic density uses its available tokens to convey more distinct, retrievable facts or claims rather than repeating or padding around a smaller core of substance.</p>
+<p><strong>Redundancy</strong>, the presence of restated ideas that add length without adding new, retrievable information; in IR terms, redundant content within a single chunk doesn't improve that chunk's match quality for any query, since the embedding already captures the idea after its first, clearest expression.</p>
+<p><strong>Signal-to-noise ratio</strong>, borrowed from information theory, describing the proportion of a text span that constitutes meaningful, query-relevant content ("signal") versus filler, transitional padding, or irrelevant tangents ("noise"); a lower ratio dilutes an embedding's specificity.</p>
+<p><strong>Precision</strong>, a standard information retrieval metric: the proportion of retrieved results that are actually relevant to the query (relevant retrieved divided by total retrieved).</p>
+<p><strong>Recall</strong>, the complementary standard IR metric: the proportion of all truly relevant items in a collection that were successfully retrieved (relevant retrieved divided by total relevant in the collection).</p>
+<p><strong>Why repeating the same idea multiple times often adds little value, stated mechanistically:</strong> an embedding model converts a chunk's full text into one fixed-length vector. Restating an already-established point a second or third time within that chunk does not meaningfully shift the vector further toward that point's semantic direction, the model has already captured it after the first clear statement, while it does consume tokens that could otherwise represent additional, genuinely distinct information. In a chunk-size-constrained system, that's a direct opportunity cost: tokens spent on repetition are tokens not spent on additional retrievable substance.</p>
+<h2>Why Specificity Improves Retrieval</h2>
+<p><strong>Named entities</strong>, explicit, disambiguated references (a company's full legal name, a specific product version) reduce the inferential burden on entity extraction and embedding, a mechanism detailed at length in this article's companion research on entity clarity.</p>
+<p><strong>Dates and numbers</strong>, concrete, specific figures make a chunk more useful as a citable, verifiable claim; a vague statement ("recently," "significantly") carries less retrievable value than a specific one ("in March 2026," "a 23% increase"), because the specific version can be matched against date- or magnitude-specific queries the vague version simply cannot answer.</p>
+<p><strong>Definitions</strong>, a chunk that explicitly defines a term it uses reduces the ambiguity a retrieval or grounding system would otherwise have to resolve from context alone, and makes the chunk independently useful even when retrieved without its surrounding page.</p>
+<p><strong>Examples</strong>, concrete illustrations anchor an abstract claim to specific, verifiable instances, giving an embedding model more distinct semantic content to represent than the abstract claim alone.</p>
+<p><strong>Technical terminology</strong>, used precisely and correctly, functions similarly to named entities: it resolves to a specific, matchable concept rather than requiring inference from a looser, more general description.</p>
+<p><strong>Original insights and unique observations</strong>, content that states something not readily available elsewhere in the retrieval corpus has a structural advantage in any system that's implicitly or explicitly weighting novelty or source diversity, though this article notes that no primary source reviewed here publishes the specific mechanics of how, or whether, any major AI platform's retrieval system explicitly rewards novelty as a scored factor, this is a reasonable inference from general information-retrieval principles (a system serving redundant content from many sources gains little by retrieving all of them), not a confirmed platform-specific finding.</p>
+<p><strong>Why precise language reduces ambiguity, stated as the connecting principle across all of the above:</strong> every one of these properties works by the same mechanism already established in this article's companion research on entity clarity and chunk quality, reducing the amount of inferential reconstruction a downstream system has to perform to correctly interpret a chunk's meaning. Vague, hedged, or generic language leaves more of that interpretive work to inference, which is a documented source of retrieval imprecision; specific, concrete language leaves less.</p>
+<h2>Long Articles vs. Dense Articles</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Long Articles</th><th>Dense Articles</th></tr><tr><td>Word count</td><td>High, sometimes by design</td><td>Not the target metric, length follows from substance, not the reverse</td></tr><tr><td>Information density</td><td>Variable, can be high or low independent of length</td><td>The explicit target</td></tr><tr><td>Keyword repetition</td><td>Historically encouraged, now understood as ineffective under BM25 saturation and unhelpful for embeddings</td><td>Avoided in favor of varied, entity-rich phrasing</td></tr><tr><td>Entity richness</td><td>Not guaranteed by length alone</td><td>A direct, intentional design goal</td></tr><tr><td>Topic breadth</td><td>Can cover more sub-topics within one page</td><td>May intentionally cover less breadth per single chunk, in favor of depth per chunk</td></tr><tr><td>Semantic precision</td><td>Can be diluted across many topics/chunks within one long page</td><td>Higher, chunk by chunk, by design</td></tr><tr><td>Comprehensiveness</td><td>A genuine potential advantage for complex, multi-faceted topics</td><td>Achievable at the page level even with dense (not padded) individual sections</td></tr><tr><td>Retrieval confidence</td><td>Depends entirely on individual chunk quality within the page, not the page's total length</td><td>Directly targeted by the density-first approach</td></tr><tr><td>Useful evidence per chunk</td><td>Variable, a long page can contain both excellent and diluted chunks side by side</td><td>Consistently higher by design, assuming the density goal is genuinely met rather than merely claimed</td></tr></table></div>
+<p><strong>Where long-form content still has genuine advantages, stated without hedging:</strong> topics that are legitimately complex, multi-faceted, or require substantial supporting evidence and nuance benefit from the space long-form content provides, this article itself, addressing a technical topic requiring definitions, mechanisms, caveats, and evidence across many sub-questions, is a length-appropriate example rather than a counter-example. The distinction this article draws is not length versus brevity; it's density versus padding. A long article built from consistently dense, information-rich sections retains every retrieval advantage a short dense article has, chunk by chunk, while also covering more ground. A long article built from padding, repetition, and filler gets none of that benefit despite its word count.</p>
+<h2>Practical Examples</h2>
+<p><strong>Before, vague, low-density:</strong></p>
+<blockquote>Our software is really fast and efficient. It helps businesses save time and money. Many companies have seen great results using our platform. It's designed to be user-friendly and works well for teams of all sizes. Customers love how easy it is to use.</blockquote>
+<p>Five sentences, zero named entities, zero verifiable numbers, zero specific mechanism explaining why it's fast or efficient. An embedding of this paragraph carries almost no distinguishing signal, the same five sentences, with different adjectives, could describe thousands of unrelated products.</p>
+<p><strong>After, specific, entity-rich, information-dense:</strong></p>
+<blockquote>Northbridge's query engine processes 50,000 concurrent requests with a median latency of 40ms, benchmarked against PostgreSQL 16 on identical hardware. Acme Logistics reduced their nightly batch-reporting job from 6 hours to 11 minutes after migrating in Q1 2026. The platform's REST API supports teams from 5 to 500 users without a re-architecture step, using the same underlying indexing engine at every scale.</blockquote>
+<p>Same length, roughly, as the "after" is a comparable word count, but every sentence now carries a specific, retrievable, independently citable claim: a named product, a measured latency figure, a named customer with a specific, dated outcome, a specific technical claim about architecture. <strong>Why the rewritten version is more retrieval-friendly:</strong> each sentence could independently serve as a grounded answer to a distinct, specific query ("how fast is Northbridge's query engine," "has anyone reduced reporting time using Northbridge," "does Northbridge require re-architecture to scale"), the vague version could serve none of those specific queries with any retrievable precision, regardless of how many times it were repeated or how long the surrounding page were.</p>
+<h2>Common Misconceptions</h2>
+<ul><li><strong>"More words always rank better."</strong> Incorrect, per Backlinko's own published caveat that its findings are correlational, and per Ahrefs' finding that the length-backlink correlation itself weakens or reverses beyond roughly 1,000 words in at least one of its analyses.</li><li><strong>"AI prefers long articles."</strong> Incorrect as a general claim. Retrieval operates on individually embedded chunks; a long article's aggregate length has no direct scoring role in chunk-level semantic similarity matching.</li><li><strong>"Repeating keywords improves retrieval."</strong> Incorrect. Under BM25, keyword repetition is subject to term-frequency saturation, producing diminishing returns; under dense retrieval, repeating an already-captured idea does not meaningfully shift a chunk's embedding and consumes tokens that could otherwise add distinct, retrievable substance.</li><li><strong>"Every article should be 3,000-plus words."</strong> Incorrect as a universal rule. Appropriate length should follow from what a topic genuinely requires to be covered with precision and evidence, not from a fixed target applied uniformly regardless of topic complexity.</li><li><strong>"AI retrieves entire pages."</strong> Incorrect, and addressed in detail in this article's companion research on chunk retrieval: retrieval-augmented systems match queries against individually embedded chunks, not whole documents, as standard, documented architecture across every major vector-database and RAG-framework vendor examined in that research.</li></ul>
+<h2>Practical GEO Checklist</h2>
+<ol><li>Increase information density within each section rather than each section's word count.</li><li>Reduce repetition, state a claim once, clearly, rather than restating it with varied phrasing across a section.</li><li>Use descriptive headings that name the specific claim or concept a section addresses, aiding both human scanning and chunk-boundary quality.</li><li>Add named entities explicitly, on first mention within each section, per this article's companion research on entity clarity.</li><li>Include original data or figures where genuinely available, specific, verifiable numbers carry more retrievable value than generalized claims.</li><li>Define technical concepts explicitly within the content itself, rather than assuming shared context a chunk retrieved in isolation won't have.</li><li>Provide concrete examples that anchor abstract claims to specific, verifiable instances.</li><li>Use structured data on confirmed-relevant types, per this article's companion research on structured data's documented role in Google's AI features specifically.</li><li>Improve semantic precision by choosing specific, technical terminology over vague, general phrasing where accuracy allows.</li><li>Write for humans first, density and specificity serve human readers directly; they are not a separate, machine-only optimization layer distinct from good writing.</li><li>Audit existing long-form content for sections that restate an already-established point without adding new substance, and cut or consolidate them.</li><li>Test whether a section would remain meaningful and specific if read in isolation, disconnected from its surrounding page, the same test this article's companion chunking research recommends at the chunk level specifically.</li><li>Avoid padding introductions and conclusions with generic framing that adds length without adding retrievable content.</li><li>Prioritize one well-supported, specific claim per section over several vague, overlapping ones.</li><li>Match length to topic complexity deliberately, a genuinely complex, multi-faceted topic justifies more length; a narrow, well-defined one does not.</li><li>Replace vague quantifiers ("many," "significantly," "often") with specific figures wherever the underlying data exists to support them.</li><li>Avoid keyword-density targets as a content-brief metric entirely, they optimize for a signal both BM25's saturation function and dense retrieval's embedding mechanics render largely ineffective.</li><li>Combine density with comprehensiveness where a topic genuinely warrants both, long, consistently dense content retains every chunk-level retrieval advantage that short dense content has.</li><li>Review content for restated ideas across separate sections, not just within a single section, since cross-section redundancy dilutes a page's overall chunk quality just as within-section redundancy does.</li><li>Treat this as a rewriting discipline, not a length-cutting exercise, the goal is raising the density of existing length where it's justified, and removing padding where it isn't, not defaulting to short content regardless of topic.</li></ol>
+<h2>Future Outlook</h2>
+<p><strong>Longer context windows.</strong> As covered in this article's companion research on chunking, context windows have grown substantially by mid-2026, changing how much retrieved content can be included per query without eliminating the underlying need to select which content to retrieve from a large corpus in the first place, meaning density's relevance to what actually gets selected for retrieval is not diminished by larger windows, even as more selected content can now be used per query.</p>
+<p><strong>Agentic search.</strong> Multi-step agentic retrieval, where a system may issue several retrieval calls within a single session, plausibly compounds the cost of low-density content across steps, an agent building on an imprecise intermediate retrieval result carries that imprecision forward, a reasonable architectural inference rather than a documented, measured finding specific to any named production system.</p>
+<p><strong>Adaptive chunking.</strong> Published 2026-era techniques exploring query-dependent chunk granularity (as detailed in this article's companion chunking research) represent an active research direction distinct from static, one-time chunking, and would plausibly reward content whose density holds up regardless of exactly where a chunk boundary falls, dense content is more robust to chunking-strategy variation than padded content, which can lose its already-thin substance entirely if split awkwardly.</p>
+<p><strong>Real-time retrieval.</strong> Google's own stated architecture for AI Overviews, retrieval-augmented generation against its existing, continuously updated Search index, is a documented example of retrieval operating on live content; nothing in that architecture, per Google's own guidance, rewards page length independent of the specific retrieved and grounded content's relevance and quality.</p>
+<p><strong>Knowledge graphs.</strong> Continued reliance on structured, entity-linked facts (Google's Knowledge Graph, Wikidata) for grounding, as opposed to inferring facts from unstructured prose, plausibly reinforces the density argument further: a fact verified directly against a knowledge graph node carries the same evidentiary weight regardless of how many surrounding words a source article contains.</p>
+<p><strong>Context engineering</strong>, the emerging discipline of deliberately structuring what content gets assembled into a model's context window, as distinct from simply retrieving the top-N highest-similarity chunks, represents a plausible next step where content that is dense, self-contained, and cleanly boundaried at the chunk level has a structural advantage, since it requires less surrounding context to remain useful when assembled alongside other retrieved material. This is a reasonable extrapolation from current architecture and terminology use in the field, not a documented, named production capability this article can point to with a specific primary source.</p>
+<h2>Key Takeaways</h2>
+<ol><li>Backlinko's own published research explicitly frames its length-ranking finding as correlational, and attributes a substantial part of that correlation to backlinks, a confirmed ranking factor, rather than to length itself.</li><li>Ahrefs' research found the length-backlink correlation weakening or reversing beyond roughly 1,000 words in at least one published analysis, a detail the "longer always ranks better" narrative typically omits.</li><li>Retrieval-augmented systems score individually embedded chunks, not whole pages, a page's total word count has no direct role in chunk-level semantic similarity matching.</li><li>Repeating an already-established idea within a chunk does not meaningfully shift that chunk's embedding, and consumes tokens that could otherwise represent additional, distinct, retrievable substance.</li><li>Specificity, named entities, concrete numbers, explicit definitions, precise terminology, reduces the inferential burden on extraction, embedding, and grounding, the same mechanism established in this article's companion research on entity clarity.</li><li>This article does not claim short content categorically outperforms long content; it distinguishes density from padding, and long, consistently dense content retains every chunk-level advantage short dense content has.</li><li>Complex, multi-faceted topics genuinely warrant more length; the appropriate target is topic-matched depth, not a fixed word-count minimum applied universally.</li><li>No primary source reviewed for this article documents word count as a direct ranking or retrieval-scoring factor for any major platform, Google, OpenAI, Anthropic, or Microsoft.</li><li>The evidentiary case for density in retrieval is substantially mechanistic (how embeddings and chunk-level matching work) rather than a large-scale, controlled empirical study isolating density as an independent variable, this article states that distinction explicitly rather than overstating the evidence base.</li><li>The future of GEO is unlikely to reward websites for publishing more words. It is more likely to reward websites that publish clearer ideas, stronger evidence, richer entities, and information that AI systems can retrieve, ground, and confidently cite.</li></ol>
+<h2>Glossary</h2>
+<dl><dt>Information density</dt><dd>The ratio of unique, substantive, verifiable content to total word count within a given span of text.</dd><dt>Semantic density</dt><dd>How much distinct, retrievable meaning an embedding-sized unit of text conveys.</dd><dt>Redundancy</dt><dd>Restated content that adds length without adding new, retrievable information.</dd><dt>Signal-to-noise ratio</dt><dd>The proportion of a text span constituting meaningful, query-relevant content versus filler.</dd><dt>Precision (IR)</dt><dd>The proportion of retrieved results that are actually relevant to a query.</dd><dt>Recall (IR)</dt><dd>The proportion of all truly relevant items in a collection that were successfully retrieved.</dd><dt>Chunk</dt><dd>A contiguous, independently embedded and retrieved span of text extracted from a larger document.</dd><dt>Padding</dt><dd>Content added primarily to increase length rather than to add distinct, retrievable substance.</dd></dl>
+<h2>FAQ</h2>
+<p><strong>Should I shorten all my existing long-form content?</strong></p>
+<p>Not necessarily. Audit for padding and redundancy specifically; content that's long because it covers a genuinely complex topic with consistent density across its sections doesn't need cutting on length grounds alone.</p>
+<p><strong>Is there an ideal word count for AI retrieval?</strong></p>
+<p>No primary source reviewed for this article publishes one, and this article does not propose one, the appropriate length follows from what a specific topic requires to be covered with precision and evidence, which varies by topic.</p>
+<p><strong>Does removing repetition hurt keyword coverage for traditional SEO?</strong></p>
+<p>Not meaningfully, per the mechanics described in this article's companion research on entity clarity and retrieval, varied, specific, entity-rich phrasing (synonyms, related terms, precise terminology) captures the semantic territory keyword repetition was historically meant to cover, without the diminishing-returns problem repetition specifically creates under both BM25 and embedding-based matching.</p>
+<p><strong>Can a short article ever outperform a comprehensive long one?</strong></p>
+<p>For a narrow, well-defined query where a short article states the answer with more precision and less surrounding noise than a long article buries the same answer within, yes, this is a chunk-level, query-specific outcome rather than a general rule that short content outperforms long content across the board.</p>
+<h2>References</h2>
+<ul><li>Backlinko, "We Analyzed 11.8 Million Google Search Results: Here's What We Learned About SEO"</li><li>Backlinko, "We Analyzed 912 Million Blog Posts: Here's What We Learned About Content Marketing"</li><li>Ahrefs, published analysis of content length and backlink correlation (cited across secondary SEO-industry sources; this article was unable to independently access Ahrefs' original primary publication and notes this as a limitation)</li><li>Karpukhin, V., et al., "Dense Passage Retrieval for Open-Domain Question Answering," Proceedings of EMNLP 2020 (ACL Anthology)</li><li>Reimers, N., and Gurevych, I., "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," Proceedings of EMNLP-IJCNLP 2019 (ACL Anthology)</li><li>Robertson, S., and Zaragoza, H., "The Probabilistic Relevance Framework: BM25 and Beyond," Foundations and Trends in Information Retrieval, 2009</li><li>Pinecone, "Chunking Strategies for LLM Applications"</li><li>Google for Developers, "AI Features and Your Website," Google Search Central documentation</li></ul>
+      </div>
+    </article>
+
+    <div class="post-foot">
+      <div class="panel author">
+        <div class="author__head">
+          <img src="assets/img/avatar.jpg" alt="" width="48" height="48">
+          <span><strong>Akshay Dahiya</strong><small>SEO, GEO, web &amp; product</small></span>
+        </div>
+        <p class="author__bio">I write about search, retrieval and the systems that get brands cited by AI.</p>
+        <div class="author__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <a class="btn btn--ghost" href="about.html">About me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="keep-reading">
+    <div class="section__head">
+      <div><h2 class="section__title">Keep reading</h2></div>
+      <a class="section__link" href="blog.html">All articles <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+    <div class="articles bento">
+      <a class="panel article-card" href="blog-citation-is-the-new-click.html">
+        <span class="article-card__media"><img src="assets/img/banners/citation.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Measurement</span>Jan 18, 2026<span>23 min read</span></span>
+          <span class="article-card__title">Citation Is the New Click: Measuring Success in AI Search</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-ai-retrieves-chunks-not-web-pages.html">
+        <span class="article-card__media"><img src="assets/img/banners/chunks.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Feb 3, 2026<span>23 min read</span></span>
+          <span class="article-card__title">AI Doesn't Read Web Pages, It Retrieves Chunks</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-retrieval-over-ranking.html">
+        <span class="article-card__media"><img src="assets/img/banners/retrieval-ranking.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Feb 20, 2026<span>21 min read</span></span>
+          <span class="article-card__title">Retrieval Is Becoming More Important Than Ranking in AI Search</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+
+<section class="section section--tight" id="contact">
+    <div class="closing bento">
+      <div class="panel cta">
+        <h2 class="cta__title">Let’s work together</h2>
+        <p class="cta__text">Tell me about your project and I’ll reply within one business day with next steps and a rough estimate.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="akshaydahiya92.ad@gmail.com">Copy address</button>
+        </div>
+        <div class="cta__foot">
+          <span class="status status--inline"><span class="status__dot" aria-hidden="true"></span>Available for work</span>
+          <span>Replies within one business day</span>
+        </div>
+      </div>
+
+      <div class="panel cta">
+        <h2 class="cta__title cta__title--sm">Tools I have built</h2>
+        <p class="cta__text">Products live, client work ongoing</p>
+        <ul class="elsewhere">
+          <li><a href="https://searchbench.akshaydahiya.site/" target="_blank" rel="noopener">Searchbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://aispider.akshaydahiya.site/" target="_blank" rel="noopener">AI Spider <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://workbench.akshaydahiya.site/" target="_blank" rel="noopener">Workbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://marai.akshaydahiya.site/" target="_blank" rel="noopener">MarAI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        </ul>
+        <div class="cta__foot">
+          <span>India, GMT+5:30</span>
+          <span>Open to remote work</span>
+        </div>
+      </div>
+    <footer class="footer">
+      <p class="footer__legal">
+        <span>© 2026 Akshay Dahiya</span>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap</a>
+        <a href="robots.txt">robots</a>
+        <a href="#contact">akshaydahiya.site</a>
+      </p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg></a>
+        <a href="https://github.com/dahiyaakshay" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg></a>
+        <button type="button" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button>
+      </div>
+    </footer>
+    </div>
+
+  </section>
+</div>
+</main>
+
+<div class="search" id="searchModal" hidden>
+  <div class="search__backdrop" data-close-search></div>
+  <div class="search__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <div class="search__field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+      <input type="text" id="searchInput" placeholder="Search pages, work, articles…" autocomplete="off">
+      <kbd data-close-search>Esc</kbd>
+    </div>
+    <ul class="search__results" id="searchResults"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

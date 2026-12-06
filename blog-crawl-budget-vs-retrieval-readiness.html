@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crawl Budget vs Retrieval Readiness · Akshay Dahiya</title>
+<meta name="description" content="Crawl budget and retrieval readiness are sequential concerns, not competing ones. A page can have perfect chunk boundaries and still never be fetched.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Akshay Dahiya">
+<meta name="theme-color" content="#E8E8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Akshay Dahiya">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html">
+<meta property="og:title" content="Crawl Budget vs Retrieval Readiness · Akshay Dahiya">
+<meta property="og:description" content="Crawl budget and retrieval readiness are sequential concerns, not competing ones. A page can have perfect chunk boundaries and still never be fetched.">
+<meta property="og:image" content="https://akshaydahiya.site/assets/img/og/blog-crawl-budget-vs-retrieval-readiness.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crawl Budget vs Retrieval Readiness in the Age of AI Agents — akshaydahiya.site">
+<meta property="article:published_time" content="2026-03-09">
+<meta property="article:modified_time" content="2026-03-09">
+<meta property="article:author" content="Akshay Dahiya">
+<meta property="article:section" content="Writing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Crawl Budget vs Retrieval Readiness · Akshay Dahiya">
+<meta name="twitter:description" content="Crawl budget and retrieval readiness are sequential concerns, not competing ones. A page can have perfect chunk boundaries and still never be fetched.">
+<meta name="twitter:image" content="https://akshaydahiya.site/assets/img/og/blog-crawl-budget-vs-retrieval-readiness.png">
+<meta name="twitter:image:alt" content="Crawl Budget vs Retrieval Readiness in the Age of AI Agents — akshaydahiya.site">
+<link rel="alternate" type="application/xml" href="https://akshaydahiya.site/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/plain" href="https://akshaydahiya.site/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akshaydahiya.site/#website","url":"https://akshaydahiya.site/","name":"Akshay Dahiya","inLanguage":"en","description":"SEO, GEO, website development and the products behind them.","publisher":{"@id":"https://akshaydahiya.site/#akshay"}},{"@type":"Person","@id":"https://akshaydahiya.site/#akshay","name":"Akshay Dahiya","url":"https://akshaydahiya.site/","image":"https://akshaydahiya.site/assets/img/avatar.jpg","jobTitle":"SEO, GEO and web developer","sameAs":["https://www.linkedin.com/in/akshay-dahiya/","https://github.com/dahiyaakshay"]},{"@type":"WebPage","@id":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html#webpage","url":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html","name":"Crawl Budget vs Retrieval Readiness · Akshay Dahiya","description":"Crawl budget and retrieval readiness are sequential concerns, not competing ones. A page can have perfect chunk boundaries and still never be fetched.","inLanguage":"en","isPartOf":{"@id":"https://akshaydahiya.site/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-crawl-budget-vs-retrieval-readiness.png","width":1200,"height":630},"breadcrumb":{"@id":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html#breadcrumb"}},{"@type":"BlogPosting","@id":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html#article","isPartOf":{"@id":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html#webpage"},"mainEntityOfPage":{"@id":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html#webpage"},"headline":"Crawl Budget vs Retrieval Readiness in the Age of AI Agents","name":"Crawl Budget vs Retrieval Readiness in the Age of AI Agents","description":"Crawl budget and retrieval readiness are sequential concerns, not competing ones. A page can have perfect chunk boundaries and still never be fetched.","url":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-crawl-budget-vs-retrieval-readiness.png","width":1200,"height":630},"author":{"@id":"https://akshaydahiya.site/#akshay"},"publisher":{"@id":"https://akshaydahiya.site/#akshay"},"datePublished":"2026-03-09","dateModified":"2026-03-09","articleSection":"Technical","wordCount":4103,"timeRequired":"PT20M"},{"@type":"BreadcrumbList","@id":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akshaydahiya.site/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://akshaydahiya.site/blog.html"},{"@type":"ListItem","position":3,"name":"Crawl Budget vs Retrieval Readiness in the Age of AI Agents","item":"https://akshaydahiya.site/blog-crawl-budget-vs-retrieval-readiness.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="topbar__brand" href="index.html">
+    <img src="assets/img/avatar.jpg" alt="" width="28" height="28">
+    <span>Akshay Dahiya</span>
+  </a>
+  <div class="topbar__actions">
+    <button class="icon-btn" id="themeToggleMobile" type="button" aria-label="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <button class="icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar__top">
+
+    <div class="panel card">
+      <div class="profile">
+        <img class="profile__avatar" src="assets/img/avatar.jpg" alt="Akshay Dahiya" width="34" height="34">
+        <span class="profile__text">
+          <span class="profile__name">Akshay Dahiya</span>
+          <span class="profile__role">SEO, GEO, web &amp; product</span>
+        </span>
+      </div>
+      <p class="band status"><span class="status__dot" aria-hidden="true"></span>Available for work</p>
+    </div>
+
+    <nav class="panel card" aria-label="Main">
+      <p class="band">Main</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/></svg>Home</a></li>
+        <li><a class="nav__link" href="about.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>About</a></li>
+        <li><a class="nav__link" href="work.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.4"/><rect x="13" y="4" width="7" height="7" rx="1.4"/><rect x="4" y="13" width="7" height="7" rx="1.4"/><rect x="13" y="13" width="7" height="7" rx="1.4"/></svg>Work</a></li>
+        <li><a class="nav__link" href="research.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.5 3.5v6L5.6 18.3A2 2 0 0 0 7.4 21.3h9.2a2 2 0 0 0 1.8-3L13.5 9.5v-6"/><path d="M8 15h8"/></svg>Research</a></li>
+        <li><a class="nav__link" href="approach.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2.2 4.8L8 16l2.2-4.8z"/></svg>Approach</a></li>
+        <li><a class="nav__link is-active" href="blog.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 4.5 20 7l-9.5 9.5L7 17.5l1-3.5z"/><path d="M4 20h7"/></svg>Blog</a></li>
+        <li><a class="nav__link" href="interactive.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.1"/><circle cx="6" cy="17" r="2.1"/><circle cx="18" cy="12" r="2.5"/><path d="M8.1 8.1 15.6 11M8.1 15.9 15.6 13"/></svg>Interactive</a></li>
+      </ul>
+    </nav>
+
+    <nav class="panel card" aria-label="Connect">
+      <p class="band">Connect</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>Contact</a></li>
+        <li><a class="nav__link" href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg>LinkedIn
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        <li><a class="nav__link" href="https://github.com/dahiyaakshay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg>GitHub
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="sidebar__bottom">
+    <div class="panel card">
+      <div class="band theme-row">
+        <span>Appearance</span>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+          <button type="button" class="theme-switch__btn is-on" data-theme-set="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="tools">
+        <button class="search-trigger" id="searchTrigger" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+          <span>Search</span>
+          <kbd>S</kbd>
+        </button>
+        <a class="btn btn--dark btn--block" href="mailto:akshaydahiya92.ad@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+          Start a project
+        </a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="main" id="main">
+<div class="shell">
+  <section class="hero bento" id="post-top">
+    <div class="hero__grid hero__grid--even">
+      <div class="panel post-head">
+        <a class="backlink" href="blog.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11.5 6.5 5 12l6.5 5.5"/></svg>Blog</a>
+        <p class="post-head__meta"><span class="tag tag--quiet">Technical</span>Mar 9, 2026<span>20 min read</span></p>
+        <h1 class="post-head__title">Crawl Budget vs Retrieval Readiness in the Age of AI Agents</h1>
+        <p class="post-head__lede">Crawl budget and retrieval readiness are sequential concerns, not competing ones. A page can have perfect chunk boundaries and still never be fetched.</p>
+      </div>
+      <figure class="hero__portrait post-cover banner-wrap"><svg class="banner" viewBox="0 0 800 500" role="img" aria-label="Pages passing through two gates in sequence, first whether they are fetched and then whether they can be retrieved" preserveAspectRatio="xMidYMid meet">
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="84" y="104" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">PAGES</text>
+      
+      <line x1="112" y1="136" x2="672" y2="136" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="126" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 0.0s; --travel: 560px">
+        <rect x="88" y="129" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+      <line x1="112" y1="168" x2="462" y2="168" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="158" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 0.5s; --travel: 350px">
+        <rect x="88" y="161" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+      <line x1="112" y1="200" x2="672" y2="200" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="190" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 1.0s; --travel: 560px">
+        <rect x="88" y="193" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+      <line x1="112" y1="232" x2="262" y2="232" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="222" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 1.5s; --travel: 150px">
+        <rect x="88" y="225" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+      <line x1="112" y1="264" x2="672" y2="264" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="254" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 2.0s; --travel: 560px">
+        <rect x="88" y="257" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+      <line x1="112" y1="296" x2="462" y2="296" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="286" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 2.5s; --travel: 350px">
+        <rect x="88" y="289" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+      <line x1="112" y1="328" x2="672" y2="328" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="318" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 3.0s; --travel: 560px">
+        <rect x="88" y="321" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+      <line x1="112" y1="360" x2="262" y2="360" stroke="var(--quiet)" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.5"/>
+      <rect x="84" y="350" width="20" height="20" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="1.3"/>
+      <g class="run" style="--d: 3.5s; --travel: 150px">
+        <rect x="88" y="353" width="14" height="14" rx="3" fill="var(--sage)"/>
+      </g>
+
+      <rect x="262" y="112" width="4" height="296" rx="2" fill="var(--sage)" opacity="0.5"/>
+      <text x="274" y="130" font-size="17.8" font-weight="500" fill="var(--sage)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">GATE 1</text>
+      <text x="274" y="148" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Fetched?</text>
+      <text x="274" y="168" font-size="17.0" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">crawl budget, robots</text>
+
+      <rect x="462" y="112" width="4" height="296" rx="2" fill="var(--sage)" opacity="0.5"/>
+      <text x="482" y="130" font-size="17.8" font-weight="500" fill="var(--sage)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">GATE 2</text>
+      <text x="482" y="148" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Retrievable?</text>
+      <text x="482" y="168" font-size="17.0" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">chunk boundaries</text>
+
+      <rect x="668" y="150" width="76" height="212" rx="8" fill="var(--sage-soft)" stroke="var(--sage)" stroke-width="1.3"/>
+      <text x="706" y="142" font-size="17.8" font-weight="500" fill="var(--sage)" text-anchor="middle" font-family="Inter, sans-serif" letter-spacing="0.07em">CITED</text>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">Clean chunks cannot save an unfetched page</text>
+
+    </g>
+  
+</svg></figure>
+    </div>
+
+    <article class="panel article">
+      <div class="article__aside" aria-hidden="true"></div>
+      <div class="article__body">
+<p>Traditional crawl-budget thinking doesn't disappear when the visitor is a retrieval agent. It becomes the first of two sequential gates, not the only one.</p>
+<h2>Executive Summary</h2>
+<p>Crawl budget is a real, documented constraint: Google's own crawling infrastructure documentation defines it as the product of crawl capacity (what a server can handle) and crawl demand (how much Google wants to revisit a given URL), and states plainly that most small and medium sites never need to think about it. AI retrieval introduces a second, largely separate concern, once a page has been fetched, does its structure let a system chunk it, embed it, and ground an answer in it correctly? These are sequential problems, not competing ones: a page with perfect chunk boundaries and flawless entity clarity is retrieval-inert if no crawler ever reaches it. Cloudflare's 2025 to 2026 traffic data shows AI crawlers now account for roughly a quarter to a third of verified bot traffic on its network, with wildly different crawl-to-referral economics than Googlebot. This article separates what's documented about each concern, states where they overlap, and is explicit about where evidence currently runs out.</p>
+<h2>Introduction</h2>
+<p>Crawl budget became a major SEO topic because Google formalized it as a named, documented concept in January 2017, giving technical SEOs a concrete lever to point to on large sites where indexing delays were a real, measurable problem, enterprise catalogs with millions of URLs, news publishers pushing thousands of pages a day, sites where Googlebot's finite capacity genuinely couldn't keep pace with content volume.</p>
+<p>AI retrieval systems, the pipelines behind RAG-based chat products and AI-powered search, introduced a second pipeline that a page's content has to pass through after crawling: chunking, embedding, and grounding. Because that second pipeline gets most of the current attention, a common and incorrect inference has followed: that crawling itself is now a solved, secondary problem, since "AI doesn't rank pages the old way." This gets the relationship backwards. Chunking, embedding, and grounding are downstream of a successful fetch. A page an AI crawler never retrieves cannot be chunked, embedded, or cited, regardless of how well-structured its content is. This article works through both pipelines explicitly, states where they diverge, and is precise about which claims are documented fact versus reasonable inference.</p>
+<h2>What Is Crawl Budget?</h2>
+<p>Google's crawling infrastructure documentation defines crawl budget as the resources, time, HTTP requests, bandwidth, that Googlebot allocates to a given site within a period, treating each unique hostname as a separate site with its own budget. The documentation states the effective budget is the minimum of two independent factors:</p>
+<ul><li><strong>Crawl capacity limit</strong>, the maximum rate Googlebot can fetch from a site without degrading real-user experience, adjusted automatically based on server response time; a server responding in 200ms supports a higher crawl rate than one responding in 1,500ms.</li><li><strong>Crawl demand</strong>, how much Google wants to crawl a given URL, driven by two sub-factors the documentation names explicitly: popularity (roughly proxied by inbound-link-derived signals) and staleness (how frequently Google's systems want to recrawl a URL to catch changes).</li></ul>
+<p><strong>The pipeline this feeds into</strong>, stated in Google's own documentation and consistent across its guidance, runs: discovery (finding a URL exists, via links, sitemaps, or other signals) → crawling (fetching the URL) → rendering (executing JavaScript where needed to see the final DOM) → indexing (storing a processed version) → ranking (surfacing it for relevant queries). Crawl budget affects only the first two steps of that chain, a page can be discovered and never crawled if demand or capacity runs out, but a page that is crawled still has to clear rendering and indexing before ranking is even possible.</p>
+<p><strong>Canonicalization</strong> matters to this budget directly: duplicate or near-duplicate URLs (parameter variations, session IDs, printer-friendly versions) consume crawl capacity without adding unique content, and Google's own guidance recommends consolidating these via canonical tags or redirects rather than relying on <code>noindex</code> to "save" budget, the documentation is explicit that a page Google crawls and then <code>noindex</code>s has already spent the same crawl cost as one it fully indexes.</p>
+<p><strong>Which sites actually need to optimize this:</strong> Google's documentation states this directly, if a site doesn't have a large number of rapidly changing pages, or if pages tend to get crawled the same day they're published, crawl budget management isn't a relevant concern; keeping a sitemap current and monitoring the Page Indexing report is sufficient. Independent analysis of Google's guidance places the threshold roughly at sites exceeding a million unique pages that update at least weekly, though Google's own documentation doesn't state a specific numeric cutoff, it defines the condition (rapid change at scale, or observed indexing delay) rather than a hard page count.</p>
+<h2>How Traditional Search Works</h2>
+<p>Each stage in this pipeline is a hard gate: a page that fails rendering (JavaScript that never resolves, content hidden behind interaction) may index with incomplete content or not at all; a page that indexes but carries weak relevance and authority signals may never surface in ranking regardless of how well it was crawled. Crawl budget determines only whether a page enters this pipeline at all, and how promptly, it says nothing about what happens once a page is inside it.</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="blog-traditional-search-pipeline.svg" role="img" aria-label="Traditional search pipeline: crawler discovers and fetches URLs, renderer executes JavaScript and builds the DOM, indexer stores the processed content, ranking applies PageRank and relevance signals, and results surface for relevant queries. Every stage is a hard gate, and crawl budget only affects the first two."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">CRAWLER</span><span class="viz__detail">Discovers and fetches URLs</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">RENDERER</span><span class="viz__detail">Executes JS, builds the final DOM</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">INDEXER</span><span class="viz__detail">Stores the processed content</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">04</span><span class="viz__body"><span class="viz__step-label">RANKING</span><span class="viz__detail">PageRank plus relevance signals</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">05</span><span class="viz__body"><span class="viz__step-label">SEARCH RESULTS</span><span class="viz__detail">Surfaced for relevant queries</span></span></li></ol><p class="viz__note">Every stage is a hard gate. Crawl budget only affects the first two.</p></figure></div><figcaption>Crawl budget governs entry into this pipeline. It says nothing about what happens once inside it.</figcaption></figure>
+<h2>How AI Retrieval Works</h2>
+<p>The first stage is identical to traditional search: something still has to crawl the page. Everything after that diverges.</p>
+<p><strong>Content extraction</strong> strips navigation, ads, and boilerplate, the same problem Jeremy Howard's llms.txt proposal identified explicitly as difficult and imprecise for HTML specifically. <strong>Chunking</strong> splits extracted text into retrieval-sized units, typically paragraph- or section-scale; this step has no equivalent in the traditional pipeline, which ranks whole pages, not spans within them. <strong>Embeddings</strong> convert each chunk into a vector via a model such as those in the Sentence-BERT family. <strong>Vector retrieval</strong> finds the chunks nearest a query's embedding using approximate-nearest-neighbor structures (implemented in systems like FAISS, Pinecone, Weaviate, and Milvus). <strong>Grounding</strong> supplies retrieved chunks to a generation model as context. <strong>Citation</strong>, where implemented, tracks which chunk supported which claim in the output.</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="blog-ai-retrieval-pipeline.svg" role="img" aria-label="AI retrieval pipeline: crawler discovers and fetches URLs, content extraction strips boilerplate, chunking splits text into retrieval-sized units, embeddings vectorize each chunk, vector retrieval finds nearest neighbors, grounding supplies chunks as context, generation produces a response, and citation attributes claims to source chunks where implemented."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">CRAWLER</span><span class="viz__detail">Discovers and fetches URLs, identical to traditional search</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">CONTENT EXTRACTION</span><span class="viz__detail">Strips boilerplate, isolates the real text</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">CHUNKING</span><span class="viz__detail">Splits text into retrieval-sized units, no equivalent upstream</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">04</span><span class="viz__body"><span class="viz__step-label">EMBEDDINGS</span><span class="viz__detail">Vectorizes each chunk</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">05</span><span class="viz__body"><span class="viz__step-label">VECTOR RETRIEVAL</span><span class="viz__detail">Nearest-neighbor search against the query embedding</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">06</span><span class="viz__body"><span class="viz__step-label">GROUNDING</span><span class="viz__detail">Supplies chunks to the model as context</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">07</span><span class="viz__body"><span class="viz__step-label">GENERATION</span><span class="viz__detail">Model produces a response</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">08</span><span class="viz__body"><span class="viz__step-label">CITATION</span><span class="viz__detail">Attributes claims back to source chunks, where implemented</span></span></li></ol><p class="viz__note">The first stage is identical to traditional search. Everything after it diverges.</p></figure></div><figcaption>The first stage is identical to traditional search. Everything after it is genuinely new.</figcaption></figure>
+<h2>Crawl Budget vs. Retrieval Readiness</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Crawl Budget (Traditional)</th><th>Retrieval Readiness (AI)</th></tr><tr><td>What it governs</td><td>Whether and how promptly a URL gets fetched at all</td><td>Whether fetched content can be usefully chunked, embedded, and grounded</td></tr><tr><td>Primary constraint</td><td>Server capacity × Google's crawl demand</td><td>Content structure, boilerplate ratio, chunk-boundary quality</td></tr><tr><td>Unit of concern</td><td>Whole URL</td><td>Sub-page span (chunk)</td></tr><tr><td>Crawl frequency</td><td>Directly modeled (staleness factor)</td><td>Not a retrieval-readiness concept, a chunk's quality doesn't depend on how often its source page is recrawled, only on the extraction/chunking process applied</td></tr><tr><td>Indexing</td><td>A discrete pipeline stage (store processed page)</td><td>No single equivalent, embeddings plus vector index serve an analogous storage role but for chunks, not pages</td></tr><tr><td>Rendering</td><td>A hard gate, unrendered JS content may never index</td><td>Equally a hard gate for AI crawlers, most of which have limited or no JavaScript execution (documented for GPTBot and ClaudeBot's stated behavior; neither publishes a rendering engine comparable to Googlebot's)</td></tr><tr><td>Chunk quality</td><td>Not applicable, traditional ranking doesn't chunk</td><td>Central, poor chunk boundaries (cutting mid-sentence, mixing topics) directly degrade retrieval, per chunking-strategy research</td></tr><tr><td>Semantic retrieval</td><td>Not applicable, BM25/PageRank-era ranking is lexical and link-based</td><td>Central, dense retrieval depends entirely on embedding quality</td></tr><tr><td>Entity extraction</td><td>Not a documented factor in crawl scheduling</td><td>A documented input to disambiguation and grounding quality in retrieval pipelines generally</td></tr><tr><td>Knowledge graphs</td><td>Not connected to crawl budget mechanics</td><td>Used for grounding and disambiguation, independent of crawl frequency</td></tr><tr><td>Embeddings</td><td>Not applicable</td><td>The core representation AI retrieval depends on</td></tr><tr><td>Grounding</td><td>Not applicable, no generation step in traditional search</td><td>The step where retrieved chunks become model input</td></tr><tr><td>Citation</td><td>Not applicable in the traditional pipeline (ranking, not attribution)</td><td>A distinct downstream step, present in some but not all AI systems</td></tr></table></div>
+<p><strong>The load-bearing point:</strong> these are not alternative ways of measuring the same thing. Crawl budget is a gate at the entrance of the pipeline. Retrieval readiness describes what happens to content that has already passed through that gate. A page can have excellent retrieval readiness and never be crawled at all, in which case retrieval readiness is irrelevant, the content is invisible to the system regardless of internal structure.</p>
+<h2>Why Retrieval Readiness Is Becoming Critical</h2>
+<p>Once a page is reliably crawled, several structural properties measurably affect what happens next in an AI pipeline, each grounded in documented mechanics rather than the crawl-scheduling factors above:</p>
+<ul><li><strong>Clear headings</strong>, headings that name the concept they introduce give a chunker a natural, semantically meaningful split point, rather than forcing arbitrary fixed-length splits that can cut mid-thought.</li><li><strong>Logical chunking boundaries</strong>, research on RAG chunking strategies consistently finds that chunk size and boundary placement measurably affect retrieval quality, with no single universal correct size, optimal size varies by query type and corpus, and recent work (AI21, 2026) shows the best-performing chunk size varies even within a single corpus depending on the specific query. Anthropic's own published "contextual retrieval" technique addresses this directly by prepending short, chunk-specific context to each chunk before embedding, specifically to reduce the information loss that occurs when a chunk is read in isolation from its surrounding document.</li><li><strong>Entity clarity</strong>, disambiguated, explicitly named entities reduce the inferential burden on both the chunking/extraction step and the embedding model, a mechanism discussed in detail in entity-resolution research generally.</li><li><strong>Internal linking</strong>, still primarily a crawl-discovery mechanism (helping crawlers find pages at all) rather than a retrieval-readiness one; its effect on chunking or embedding quality specifically is not documented.</li><li><strong>Structured data</strong>, where a platform is confirmed to parse it (Google's AI Overviews/AI Mode, per Google's own statements), reduces entity and content-type ambiguity at the extraction stage; unconfirmed for other AI platforms.</li><li><strong>Author information</strong>, supplies an explicit, attributable entity that grounding and citation steps can reference, where a system tracks provenance.</li><li><strong>Fresh content</strong>, matters differently across the two pipelines: for crawl budget, freshness (staleness) is a documented factor in how often Google recrawls a URL; for retrieval readiness, freshness affects whether an embedded chunk reflects current information, a separate question from crawl scheduling.</li><li><strong>Machine-readable pages</strong>, pages that render fully without requiring interaction produce cleaner extraction; the same rendering gate that affects traditional indexing affects AI content extraction, since a crawler that can't execute the JavaScript can't extract text that only appears after it runs.</li></ul>
+<p>Why these influence downstream retrieval, stated precisely: each of these properties reduces the amount of inference a downstream system (chunker, embedding model, or generation model) has to perform to correctly interpret the content, the same underlying mechanism as entity clarity's effect on retrieval, applied to structural and provenance signals rather than just terminology.</p>
+<h2>Does Crawl Budget Still Matter?</h2>
+<p>Stated per site category, distinguishing Google's documented guidance from reasonable extrapolation to AI crawlers specifically, where AI crawler behavior isn't separately documented:</p>
+<ul><li><strong>Small websites</strong> (a few hundred to a few thousand pages, infrequent updates), Google's documentation states crawl budget management isn't a relevant concern here. No evidence suggests AI crawlers behave differently at this scale, though this is inference, not a documented AI-crawler-specific statement.</li><li><strong>Medium websites</strong> (thousands to tens of thousands of pages), generally still below the threshold where Google's guidance considers crawl budget management necessary, provided update frequency isn't extreme and indexing delays aren't already observed.</li><li><strong>Large enterprise websites</strong> (hundreds of thousands to millions of pages), this is where Google's crawl budget documentation explicitly applies; duplicate URL consolidation, canonicalization, and reducing crawl waste become directly relevant to whether new or updated pages get indexed promptly.</li><li><strong>News websites</strong>, high crawl demand from staleness (frequent updates) and often from popularity; Google's documentation and Search Console's Crawl Stats report are directly relevant here.</li><li><strong>E-commerce</strong>, frequently combines large URL counts (faceted navigation, parameter-based filtering) with high duplicate-content risk, a well-documented crawl-budget failure mode Google's guidance addresses specifically (recommending consolidation via canonicalization rather than blanket <code>noindex</code>).</li><li><strong>Forums</strong>, often generate enormous URL counts through pagination and sorting parameters; a documented pattern of crawl waste if unmanaged.</li><li><strong>Documentation websites</strong>, typically well below the scale threshold for crawl budget concerns, but the primary confirmed use case for llms.txt-style AI-crawler tooling (coding agents, RAG pipelines built to fetch curated summaries) makes retrieval readiness disproportionately relevant here relative to their size.</li><li><strong>Government websites</strong>, scale varies enormously; large multi-agency sites with millions of archived pages can hit genuine crawl-budget constraints, while smaller municipal sites typically don't.</li></ul>
+<p><strong>On AI-crawler-specific budget behavior:</strong> Cloudflare's traffic data shows AI crawlers now represent a substantial and growing share of verified bot traffic, approximately 20% for AI crawlers plus roughly 6 to 7% for AI-search bots in mid-2026 data, with combined AI-related traffic exceeding traditional search-engine crawler traffic in some measurement windows. Crucially, Cloudflare's data also shows AI crawlers operate on radically different economics than Googlebot: Anthropic's ClaudeBot has been measured at crawl-to-referral ratios in the tens of thousands to one in some industry verticals (meaning it crawls many thousands of pages for every one referral sent back to a site), compared to Google's roughly 5:1 ratio in the same analysis. Whether individual AI crawlers apply anything analogous to Google's crawl capacity/demand model is not publicly documented by OpenAI or Anthropic, this article states that gap explicitly rather than assuming parity with Googlebot's documented behavior.</p>
+<h2>Common Misconceptions</h2>
+<ul><li><strong>"Crawl budget is dead."</strong> Incorrect. Google's crawl budget documentation remains current and unrevised in its core mechanics; large, frequently updated sites still face the same discovery-to-crawl bottleneck it describes, independent of anything happening in AI retrieval.</li><li><strong>"AI doesn't crawl websites."</strong> Incorrect. Cloudflare's data documents sustained, high-volume crawling from GPTBot, ClaudeBot, and other named AI crawlers, AI retrieval, whatever else it changes, still begins with a crawl.</li><li><strong>"Only embeddings matter."</strong> Incorrect. Embeddings operate on content that must first be crawled, extracted, and chunked; a flawless embedding of unreachable content is not possible, because unreachable content is never embedded.</li><li><strong>"Indexing is obsolete."</strong> Incorrect for traditional search, indexing remains a documented, necessary stage before ranking. For AI retrieval, "indexing" in the vector sense (storing chunk embeddings) is arguably more central than ever, not less; the term applies differently across pipelines but isn't absent from either.</li><li><strong>"Robots.txt no longer matters."</strong> Incorrect. OpenAI's crawler documentation explicitly states GPTBot and its other crawlers are controlled via robots.txt; Anthropic's ClaudeBot likewise respects robots.txt per widely observed behavior. Blocking or allowing these crawlers via robots.txt remains a functioning, documented control mechanism.</li></ul>
+<h2>Practical GEO Checklist</h2>
+<ol><li>Confirm your site's scale actually warrants crawl-budget attention, check Search Console's Page Indexing report for observed delays before assuming a problem exists.</li><li>Consolidate duplicate URLs (parameters, session IDs, filtered/sorted views) via canonical tags or redirects rather than relying on <code>noindex</code>.</li><li>Use robots.txt to block crawling of genuinely low-value URL patterns (infinite scroll endpoints, internal search results, admin paths).</li><li>Return correct HTTP status codes (404/410) for permanently removed content, rather than soft-404s that waste crawl attempts.</li><li>Keep XML sitemaps current and limited to canonical, indexable URLs.</li><li>Ensure mobile and desktop versions expose the same link set, or that all desktop links are represented in the sitemap, a specific, documented Google recommendation.</li><li>Reduce server response time where feasible; Google's crawl capacity limit is directly, automatically responsive to it.</li><li>Audit and reduce crawl waste from faceted navigation and pagination on e-commerce and forum-style sites specifically.</li><li>Explicitly allow or disallow named AI crawlers (GPTBot, ClaudeBot, PerplexityBot, and others) in robots.txt based on a deliberate decision, not by default inaction.</li><li>Ensure critical content renders without requiring user interaction, both traditional indexing and AI content extraction depend on a full, non-interactive render.</li><li>Write headings that name the concept or entity they introduce, giving chunkers a natural, meaningful split point.</li><li>Avoid burying a direct answer inside a long, undifferentiated block of prose, retrieval and chunking both benefit from discrete, addressable sections.</li><li>Keep one core topic per section; mixed-topic sections force chunkers into an imprecise choice between splitting mid-thought or retrieving irrelevant adjacent content.</li><li>Use explicit entity naming (full names, not pronouns) across section boundaries, since chunks are often retrieved and read in isolation from the rest of the document.</li><li>Add structured data where you've confirmed a specific platform uses it (Google's AI Overviews/AI Mode, Bing), rather than assuming universal benefit.</li><li>Include author and publication-date information as machine-parseable metadata, supporting provenance where citation tracking exists downstream.</li><li>Maintain clean internal linking as a discovery mechanism, its primary documented value remains helping crawlers find pages, not improving embedding quality.</li><li>Monitor Search Console's Crawl Stats report and server logs for AI-crawler-specific request patterns, since this data is not surfaced identically to traditional crawl-budget tooling.</li><li>Don't assume AI crawlers render JavaScript the way Googlebot does; verify via server logs whether AI-crawler requests are hitting server-rendered or client-rendered content.</li><li>Treat crawl accessibility and retrieval readiness as sequential audits, not a single combined checklist item, fix crawl-level blockers first, since no amount of chunk-boundary optimization compensates for a page that's never fetched.</li></ol>
+<h2>Future Outlook</h2>
+<p><strong>Agentic search and Retrieval-Augmented Generation.</strong> As AI products increasingly retrieve live, per-query rather than relying solely on pre-trained knowledge, the crawl-to-retrieval pipeline described in this article becomes the operative path for an increasing share of AI-sourced answers, a trend documented in Cloudflare's data showing rising AI-crawler volume, though the precise long-term mix of training-time versus query-time retrieval isn't something any single source has published a definitive forecast for.</p>
+<p><strong>Persistent AI indexes.</strong> Whether AI platforms will build and maintain something functionally equivalent to a traditional search index, rather than relying on live, per-query crawling or on knowledge baked in during training, is not something OpenAI, Anthropic, or other major labs have described in published architecture detail. Cloudflare's data distinguishing "training" crawl purpose (a documented majority of current AI crawl volume) from "live search" crawl purpose suggests the two models currently coexist, with training still dominant by volume as of mid-2026 measurements.</p>
+<p><strong>Knowledge graphs.</strong> Continued use of structured, entity-linked knowledge (Google's Knowledge Graph, Wikidata) alongside vector retrieval is an observed architectural pattern in production systems generally, though the specific weighting between graph-based and embedding-based retrieval in any particular AI product isn't publicly documented in comparable detail across vendors.</p>
+<p><strong>Model Context Protocol (MCP).</strong> Anthropic's MCP, introduced November 2024, addresses a different layer than either crawling or chunking, it standardizes how an AI application connects to external tools and data sources at runtime, rather than describing how static web content gets crawled or chunked. It's a plausible complement to both pipelines (an agent could use MCP to query a live database instead of retrieving a crawled, chunked, embedded version of the same information) but shouldn't be conflated with either crawl budget or retrieval readiness, it solves the "how does an agent access structured systems" problem, not the "how does an agent read the web" problem this article focuses on.</p>
+<p><strong>How crawling and retrieval likely evolve together, not as a replacement:</strong> every documented AI retrieval pipeline examined in this article begins with a crawl. No evidence, from Google, OpenAI, Anthropic, or Cloudflare's traffic measurements, supports a trajectory where crawling becomes unnecessary; the more defensible reading of the evidence is that crawling remains the gating first step, while the value distribution across the rest of the pipeline (chunking, embedding, grounding) has grown as a proportion of what determines final content usefulness, precisely because more of that pipeline now exists at all.</p>
+<h2>Key Takeaways</h2>
+<ol><li>Google's crawl budget documentation defines it as the minimum of crawl capacity (server-driven) and crawl demand (popularity plus staleness); this definition is unchanged by AI retrieval's existence.</li><li>Crawl budget governs whether and how promptly a page is fetched; retrieval readiness governs what happens to a page's content after it's already been fetched, these are sequential, not competing, concerns.</li><li>Most small and medium sites don't need crawl-budget optimization, per Google's own stated guidance; this remains true regardless of AI retrieval considerations.</li><li>Large, high-URL-count, or rapidly updating sites (enterprise catalogs, news, e-commerce, forums) are where Google's documentation says crawl budget management is genuinely necessary.</li><li>AI crawlers (GPTBot, ClaudeBot, and others) are documented, high-volume, real crawlers per Cloudflare's traffic data, "AI doesn't crawl" is factually incorrect.</li><li>AI-crawler economics differ sharply from Googlebot's: Cloudflare data shows crawl-to-referral ratios for some AI crawlers in the thousands-to-one range, versus roughly 5:1 for Google in the same analysis.</li><li>Chunking, embedding, and grounding have no equivalent in traditional search's crawl-render-index-rank pipeline; they are genuinely new stages, not renamed old ones.</li><li>Chunking-strategy research finds no universal optimal chunk size, it varies by corpus and query type, and recent work shows it can vary even within a single corpus depending on the specific query asked.</li><li>Robots.txt remains a documented, functioning control mechanism for AI crawlers, OpenAI's official documentation states GPTBot is controlled via robots.txt directives.</li><li>No primary source, Google, OpenAI, Anthropic, or independent traffic data, supports the claim that crawling has become unnecessary; the evidence supports crawling as an unchanged first gate, with a genuinely new, additional pipeline now sitting downstream of it.</li></ol>
+<h2>Glossary</h2>
+<dl><dt>Crawl budget</dt><dd>The combined effect of crawl capacity and crawl demand determining how many pages Googlebot fetches from a site in a given period.</dd><dt>Crawl capacity limit</dt><dd>The maximum crawl rate a server can sustain without degrading real-user experience, adjusted automatically by Google based on server response time.</dd><dt>Crawl demand</dt><dd>How much a search engine wants to crawl a given URL, driven by popularity and staleness.</dd><dt>Rendering</dt><dd>Executing a page's JavaScript to produce its final DOM before indexing.</dd><dt>Canonicalization</dt><dd>Consolidating duplicate or near-duplicate URLs into a single authoritative version.</dd><dt>Chunking</dt><dd>Splitting extracted content into retrieval-sized spans (typically paragraph- or section-scale) prior to embedding.</dd><dt>Embedding</dt><dd>A vector representation of text positioned so that semantic similarity corresponds to geometric closeness.</dd><dt>Vector retrieval</dt><dd>Finding the nearest chunks to a query embedding via approximate-nearest-neighbor search.</dd><dt>Grounding</dt><dd>Supplying retrieved chunks to a generation model as context for its response.</dd><dt>Crawl-to-referral ratio</dt><dd>The number of pages an AI crawler fetches per referral (click-back) it sends to the source site, used by Cloudflare's analysis to characterize different platforms' crawling economics.</dd><dt>Model Context Protocol (MCP)</dt><dd>Anthropic's open standard for connecting AI applications to external tools and data sources at runtime, distinct from web crawling or content chunking.</dd></dl>
+<h2>FAQ</h2>
+<p><strong>Do I need to worry about crawl budget if I'm optimizing for AI retrieval?</strong></p>
+<p>Only if your site already meets the scale/update-frequency threshold where Google's documentation says crawl budget matters. Retrieval readiness doesn't change that threshold, it's a separate, downstream concern.</p>
+<p><strong>Does blocking GPTBot or ClaudeBot in robots.txt affect my Google Search rankings?</strong></p>
+<p>No documented mechanism connects AI-crawler robots.txt directives to Google Search ranking; they are separate, independently controllable crawlers per OpenAI's own crawler documentation.</p>
+<p><strong>Is chunk-boundary optimization worth the effort for a small site?</strong></p>
+<p>If your site is small enough that crawl budget isn't a concern per Google's guidance, and your content is being crawled reliably by whichever systems you care about, chunking-strategy improvements are a reasonable, evidence-backed lever, but they only matter once the crawling step is already working.</p>
+<p><strong>Will AI crawlers eventually behave like Googlebot, with a documented capacity/demand model?</strong></p>
+<p>Unknown. Neither OpenAI nor Anthropic has published crawl-scheduling documentation comparable to Google's; this is a gap in available evidence, not a settled question either way.</p>
+<h2>References</h2>
+<ul><li>Google for Developers, "Crawl Budget Management," Google Crawling Infrastructure documentation, developers.google.com/crawling/docs/crawl-budget</li><li>Google Search Central Blog, coverage of crawl budget best-practices updates (mobile/desktop link parity), November 2024</li><li>OpenAI, "Overview of OpenAI Crawlers," developers.openai.com/api/docs/bots</li><li>Cloudflare Blog, "From Googlebot to GPTBot: Who's crawling your site in 2025," July 1, 2025</li><li>Cloudflare Blog, "A deeper look at AI crawlers: breaking down traffic by purpose and industry," August 28, 2025</li><li>Cloudflare Radar, AI bots summary and crawl-purpose data, 2026</li><li>Answer.AI, "/llms.txt, a proposal to provide information to help LLMs use websites," September 3, 2024 (cited for the HTML-extraction-difficulty problem statement)</li><li>Anthropic Engineering, "Introducing Contextual Retrieval" (chunk-context-prepending technique for RAG)</li><li>AI21, "Chunk size is query-dependent: a simple multi-scale approach to RAG retrieval," 2026</li><li>Reimers, N., and Gurevych, I., "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," EMNLP-IJCNLP 2019 (ACL Anthology)</li></ul>
+      </div>
+    </article>
+
+    <div class="post-foot">
+      <div class="panel author">
+        <div class="author__head">
+          <img src="assets/img/avatar.jpg" alt="" width="48" height="48">
+          <span><strong>Akshay Dahiya</strong><small>SEO, GEO, web &amp; product</small></span>
+        </div>
+        <p class="author__bio">I write about search, retrieval and the systems that get brands cited by AI.</p>
+        <div class="author__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <a class="btn btn--ghost" href="about.html">About me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="keep-reading">
+    <div class="section__head">
+      <div><h2 class="section__title">Keep reading</h2></div>
+      <a class="section__link" href="blog.html">All articles <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+    <div class="articles bento">
+      <a class="panel article-card" href="blog-ai-retrieval-rewards-specificity.html">
+        <span class="article-card__media"><img src="assets/img/banners/specificity.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Jan 1, 2026<span>20 min read</span></span>
+          <span class="article-card__title">AI Retrieval Rewards Specificity, Not Word Count</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-citation-is-the-new-click.html">
+        <span class="article-card__media"><img src="assets/img/banners/citation.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Measurement</span>Jan 18, 2026<span>23 min read</span></span>
+          <span class="article-card__title">Citation Is the New Click: Measuring Success in AI Search</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-ai-retrieves-chunks-not-web-pages.html">
+        <span class="article-card__media"><img src="assets/img/banners/chunks.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Feb 3, 2026<span>23 min read</span></span>
+          <span class="article-card__title">AI Doesn't Read Web Pages, It Retrieves Chunks</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+
+<section class="section section--tight" id="contact">
+    <div class="closing bento">
+      <div class="panel cta">
+        <h2 class="cta__title">Let’s work together</h2>
+        <p class="cta__text">Tell me about your project and I’ll reply within one business day with next steps and a rough estimate.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="akshaydahiya92.ad@gmail.com">Copy address</button>
+        </div>
+        <div class="cta__foot">
+          <span class="status status--inline"><span class="status__dot" aria-hidden="true"></span>Available for work</span>
+          <span>Replies within one business day</span>
+        </div>
+      </div>
+
+      <div class="panel cta">
+        <h2 class="cta__title cta__title--sm">Tools I have built</h2>
+        <p class="cta__text">Products live, client work ongoing</p>
+        <ul class="elsewhere">
+          <li><a href="https://searchbench.akshaydahiya.site/" target="_blank" rel="noopener">Searchbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://aispider.akshaydahiya.site/" target="_blank" rel="noopener">AI Spider <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://workbench.akshaydahiya.site/" target="_blank" rel="noopener">Workbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://marai.akshaydahiya.site/" target="_blank" rel="noopener">MarAI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        </ul>
+        <div class="cta__foot">
+          <span>India, GMT+5:30</span>
+          <span>Open to remote work</span>
+        </div>
+      </div>
+    <footer class="footer">
+      <p class="footer__legal">
+        <span>© 2026 Akshay Dahiya</span>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap</a>
+        <a href="robots.txt">robots</a>
+        <a href="#contact">akshaydahiya.site</a>
+      </p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg></a>
+        <a href="https://github.com/dahiyaakshay" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg></a>
+        <button type="button" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button>
+      </div>
+    </footer>
+    </div>
+
+  </section>
+</div>
+</main>
+
+<div class="search" id="searchModal" hidden>
+  <div class="search__backdrop" data-close-search></div>
+  <div class="search__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <div class="search__field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+      <input type="text" id="searchInput" placeholder="Search pages, work, articles…" autocomplete="off">
+      <kbd data-close-search>Esc</kbd>
+    </div>
+    <ul class="search__results" id="searchResults"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

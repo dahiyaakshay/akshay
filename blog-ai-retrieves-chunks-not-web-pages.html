@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Retrieves Chunks, Not Web Pages · Akshay Dahiya</title>
+<meta name="description" content="In retrieval-augmented systems a page is never the thing matched against a query. It is split into chunks first, and each chunk competes alone.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Akshay Dahiya">
+<meta name="theme-color" content="#E8E8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Akshay Dahiya">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html">
+<meta property="og:title" content="AI Retrieves Chunks, Not Web Pages · Akshay Dahiya">
+<meta property="og:description" content="In retrieval-augmented systems a page is never the thing matched against a query. It is split into chunks first, and each chunk competes alone.">
+<meta property="og:image" content="https://akshaydahiya.site/assets/img/og/blog-ai-retrieves-chunks-not-web-pages.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Doesn&#x27;t Read Web Pages, It Retrieves Chunks — akshaydahiya.site">
+<meta property="article:published_time" content="2026-02-03">
+<meta property="article:modified_time" content="2026-02-03">
+<meta property="article:author" content="Akshay Dahiya">
+<meta property="article:section" content="Writing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Retrieves Chunks, Not Web Pages · Akshay Dahiya">
+<meta name="twitter:description" content="In retrieval-augmented systems a page is never the thing matched against a query. It is split into chunks first, and each chunk competes alone.">
+<meta name="twitter:image" content="https://akshaydahiya.site/assets/img/og/blog-ai-retrieves-chunks-not-web-pages.png">
+<meta name="twitter:image:alt" content="AI Doesn&#x27;t Read Web Pages, It Retrieves Chunks — akshaydahiya.site">
+<link rel="alternate" type="application/xml" href="https://akshaydahiya.site/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/plain" href="https://akshaydahiya.site/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akshaydahiya.site/#website","url":"https://akshaydahiya.site/","name":"Akshay Dahiya","inLanguage":"en","description":"SEO, GEO, website development and the products behind them.","publisher":{"@id":"https://akshaydahiya.site/#akshay"}},{"@type":"Person","@id":"https://akshaydahiya.site/#akshay","name":"Akshay Dahiya","url":"https://akshaydahiya.site/","image":"https://akshaydahiya.site/assets/img/avatar.jpg","jobTitle":"SEO, GEO and web developer","sameAs":["https://www.linkedin.com/in/akshay-dahiya/","https://github.com/dahiyaakshay"]},{"@type":"WebPage","@id":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html#webpage","url":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html","name":"AI Retrieves Chunks, Not Web Pages · Akshay Dahiya","description":"In retrieval-augmented systems a page is never the thing matched against a query. It is split into chunks first, and each chunk competes alone.","inLanguage":"en","isPartOf":{"@id":"https://akshaydahiya.site/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-ai-retrieves-chunks-not-web-pages.png","width":1200,"height":630},"breadcrumb":{"@id":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html#breadcrumb"}},{"@type":"BlogPosting","@id":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html#article","isPartOf":{"@id":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html#webpage"},"mainEntityOfPage":{"@id":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html#webpage"},"headline":"AI Doesn't Read Web Pages, It Retrieves Chunks","name":"AI Doesn't Read Web Pages, It Retrieves Chunks","description":"In retrieval-augmented systems a page is never the thing matched against a query. It is split into chunks first, and each chunk competes alone.","url":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/blog-ai-retrieves-chunks-not-web-pages.png","width":1200,"height":630},"author":{"@id":"https://akshaydahiya.site/#akshay"},"publisher":{"@id":"https://akshaydahiya.site/#akshay"},"datePublished":"2026-02-03","dateModified":"2026-02-03","articleSection":"Retrieval","wordCount":4696,"timeRequired":"PT23M"},{"@type":"BreadcrumbList","@id":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akshaydahiya.site/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://akshaydahiya.site/blog.html"},{"@type":"ListItem","position":3,"name":"AI Doesn't Read Web Pages, It Retrieves Chunks","item":"https://akshaydahiya.site/blog-ai-retrieves-chunks-not-web-pages.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="topbar__brand" href="index.html">
+    <img src="assets/img/avatar.jpg" alt="" width="28" height="28">
+    <span>Akshay Dahiya</span>
+  </a>
+  <div class="topbar__actions">
+    <button class="icon-btn" id="themeToggleMobile" type="button" aria-label="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <button class="icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar__top">
+
+    <div class="panel card">
+      <div class="profile">
+        <img class="profile__avatar" src="assets/img/avatar.jpg" alt="Akshay Dahiya" width="34" height="34">
+        <span class="profile__text">
+          <span class="profile__name">Akshay Dahiya</span>
+          <span class="profile__role">SEO, GEO, web &amp; product</span>
+        </span>
+      </div>
+      <p class="band status"><span class="status__dot" aria-hidden="true"></span>Available for work</p>
+    </div>
+
+    <nav class="panel card" aria-label="Main">
+      <p class="band">Main</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/></svg>Home</a></li>
+        <li><a class="nav__link" href="about.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>About</a></li>
+        <li><a class="nav__link" href="work.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.4"/><rect x="13" y="4" width="7" height="7" rx="1.4"/><rect x="4" y="13" width="7" height="7" rx="1.4"/><rect x="13" y="13" width="7" height="7" rx="1.4"/></svg>Work</a></li>
+        <li><a class="nav__link" href="research.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.5 3.5v6L5.6 18.3A2 2 0 0 0 7.4 21.3h9.2a2 2 0 0 0 1.8-3L13.5 9.5v-6"/><path d="M8 15h8"/></svg>Research</a></li>
+        <li><a class="nav__link" href="approach.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2.2 4.8L8 16l2.2-4.8z"/></svg>Approach</a></li>
+        <li><a class="nav__link is-active" href="blog.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 4.5 20 7l-9.5 9.5L7 17.5l1-3.5z"/><path d="M4 20h7"/></svg>Blog</a></li>
+        <li><a class="nav__link" href="interactive.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.1"/><circle cx="6" cy="17" r="2.1"/><circle cx="18" cy="12" r="2.5"/><path d="M8.1 8.1 15.6 11M8.1 15.9 15.6 13"/></svg>Interactive</a></li>
+      </ul>
+    </nav>
+
+    <nav class="panel card" aria-label="Connect">
+      <p class="band">Connect</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>Contact</a></li>
+        <li><a class="nav__link" href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg>LinkedIn
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        <li><a class="nav__link" href="https://github.com/dahiyaakshay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg>GitHub
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="sidebar__bottom">
+    <div class="panel card">
+      <div class="band theme-row">
+        <span>Appearance</span>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+          <button type="button" class="theme-switch__btn is-on" data-theme-set="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="tools">
+        <button class="search-trigger" id="searchTrigger" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+          <span>Search</span>
+          <kbd>S</kbd>
+        </button>
+        <a class="btn btn--dark btn--block" href="mailto:akshaydahiya92.ad@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+          Start a project
+        </a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="main" id="main">
+<div class="shell">
+  <section class="hero bento" id="post-top">
+    <div class="hero__grid hero__grid--even">
+      <div class="panel post-head">
+        <a class="backlink" href="blog.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11.5 6.5 5 12l6.5 5.5"/></svg>Blog</a>
+        <p class="post-head__meta"><span class="tag tag--quiet">Retrieval</span>Feb 3, 2026<span>23 min read</span></p>
+        <h1 class="post-head__title">AI Doesn't Read Web Pages, It Retrieves Chunks</h1>
+        <p class="post-head__lede">In retrieval-augmented systems a page is never the thing matched against a query. It is split into chunks first, and each chunk competes alone.</p>
+      </div>
+      <figure class="hero__portrait post-cover banner-wrap"><svg class="banner" viewBox="0 0 800 500" role="img" aria-label="A page is stripped of boilerplate and split into four chunks of equal height; each chunk becomes a point in vector space, and retrieval moves from chunk to chunk as each one becomes the nearest match to the query" preserveAspectRatio="xMidYMid meet">
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+
+    <!-- 1. the page. The header band is boilerplate and reaches no chunk. -->
+    <g filter="url(#cast)">
+      <rect x="56" y="110" width="180" height="280" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+      <path d="M56 118a8 8 0 0 1 8-8h164a8 8 0 0 1 8 8v22H56z" fill="var(--sage-soft)"/>
+      <g fill="var(--quiet)" opacity="0.55">
+        <rect x="72" y="120" width="40" height="5" rx="2.5"/>
+        <rect x="120" y="120" width="28" height="5" rx="2.5"/>
+        <rect x="156" y="120" width="34" height="5" rx="2.5"/>
+      </g>
+      <g fill="var(--quiet)">
+        <rect x="74" y="162" width="104" height="6" rx="3"/>
+        <rect x="74" y="180" width="144" height="4.5" rx="2.25"/>
+        <rect x="74" y="192" width="128" height="4.5" rx="2.25"/>
+        <rect x="74" y="216" width="88" height="6" rx="3"/>
+        <rect x="74" y="234" width="144" height="4.5" rx="2.25"/>
+        <rect x="74" y="246" width="120" height="4.5" rx="2.25"/>
+        <rect x="74" y="270" width="96" height="6" rx="3"/>
+        <rect x="74" y="288" width="144" height="4.5" rx="2.25"/>
+        <rect x="74" y="300" width="134" height="4.5" rx="2.25"/>
+        <rect x="74" y="324" width="80" height="6" rx="3"/>
+        <rect x="74" y="342" width="144" height="4.5" rx="2.25"/>
+        <rect x="74" y="354" width="112" height="4.5" rx="2.25"/>
+      </g>
+    </g>
+
+    <g stroke="var(--sage)" fill="none" stroke-width="1.5">
+      <path d="M252 250 L288 250"/>
+      <path d="M281 245 L288 250 L281 255"/>
+    </g>
+
+    <!-- 3. vector space -->
+    <rect x="556" y="110" width="188" height="280" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+    <g stroke="var(--line)" stroke-width="0.8" opacity="0.5">
+      <line x1="556" y1="180" x2="744" y2="180"/>
+      <line x1="556" y1="250" x2="744" y2="250"/>
+      <line x1="556" y1="320" x2="744" y2="320"/>
+      <line x1="603" y1="110" x2="603" y2="390"/>
+      <line x1="650" y1="110" x2="650" y2="390"/>
+      <line x1="697" y1="110" x2="697" y2="390"/>
+    </g>
+
+    <g stroke="var(--sage)" fill="none" stroke-width="1.5">
+      <path d="M512 250 L544 250"/>
+      <path d="M537 245 L544 250 L537 255"/>
+    </g>
+
+    <g class="field">
+
+      <!-- dashed links and paper dots sit underneath, always on -->
+      <g stroke="var(--quiet)" stroke-width="1.3" stroke-dasharray="3 5" opacity="0.55" fill="none">
+        <path d="M650 250 L596 158"/>
+        <path d="M650 250 L672 214"/>
+        <path d="M650 250 L604 316"/>
+        <path d="M650 250 L702 344"/>
+      </g>
+
+      <!-- 2. four chunks: 64 high, 8 apart, 280 in total, the body height they came from -->
+      <g filter="url(#cast)">
+        <rect x="300" y="110" width="200" height="64" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+        <rect x="300" y="182" width="200" height="64" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+        <rect x="300" y="254" width="200" height="64" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+        <rect x="300" y="326" width="200" height="64" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+      </g>
+      <g fill="var(--quiet)">
+        <rect x="316" y="128" width="92" height="6" rx="3"/>
+        <rect x="316" y="146" width="156" height="4.5" rx="2.25"/>
+        <rect x="316" y="158" width="118" height="4.5" rx="2.25"/>
+        <rect x="316" y="200" width="76" height="6" rx="3"/>
+        <rect x="316" y="218" width="156" height="4.5" rx="2.25"/>
+        <rect x="316" y="230" width="132" height="4.5" rx="2.25"/>
+        <rect x="316" y="272" width="88" height="6" rx="3"/>
+        <rect x="316" y="290" width="156" height="4.5" rx="2.25"/>
+        <rect x="316" y="302" width="124" height="4.5" rx="2.25"/>
+        <rect x="316" y="344" width="84" height="6" rx="3"/>
+        <rect x="316" y="362" width="156" height="4.5" rx="2.25"/>
+        <rect x="316" y="374" width="108" height="4.5" rx="2.25"/>
+      </g>
+      <g fill="var(--quiet)">
+        <circle cx="596" cy="158" r="5"/>
+        <circle cx="672" cy="214" r="5"/>
+        <circle cx="604" cy="316" r="5"/>
+        <circle cx="702" cy="344" r="5"/>
+      </g>
+
+      <!-- the sage overlays, each taking its turn -->
+      <g class="pair-1" style="--d: 0s">
+        <circle class="halo" cx="596" cy="158" r="22" fill="var(--sage)"/>
+        <g class="on" style="--d: 0s">
+          <path d="M650 250 L596 158" stroke="var(--sage)" stroke-width="1.8" fill="none"/>
+          <rect x="300" y="110" width="200" height="64" rx="7" fill="var(--sage)"/>
+          <g fill="var(--sage-soft)">
+            <rect x="316" y="128" width="92" height="6" rx="3"/>
+            <rect x="316" y="146" width="156" height="4.5" rx="2.25"/>
+            <rect x="316" y="158" width="118" height="4.5" rx="2.25"/>
+          </g>
+          <circle cx="596" cy="158" r="7" fill="var(--sage)"/>
+        </g>
+      </g>
+
+      <g class="pair-2" style="--d: 2s">
+        <circle class="halo" cx="672" cy="214" r="22" fill="var(--sage)" style="--d: 2s"/>
+        <g class="on" style="--d: 2s">
+          <path d="M650 250 L672 214" stroke="var(--sage)" stroke-width="1.8" fill="none"/>
+          <rect x="300" y="182" width="200" height="64" rx="7" fill="var(--sage)"/>
+          <g fill="var(--sage-soft)">
+            <rect x="316" y="200" width="76" height="6" rx="3"/>
+            <rect x="316" y="218" width="156" height="4.5" rx="2.25"/>
+            <rect x="316" y="230" width="132" height="4.5" rx="2.25"/>
+          </g>
+          <circle cx="672" cy="214" r="7" fill="var(--sage)"/>
+        </g>
+      </g>
+
+      <g class="pair-3" style="--d: 4s">
+        <circle class="halo" cx="604" cy="316" r="22" fill="var(--sage)" style="--d: 4s"/>
+        <g class="on" style="--d: 4s">
+          <path d="M650 250 L604 316" stroke="var(--sage)" stroke-width="1.8" fill="none"/>
+          <rect x="300" y="254" width="200" height="64" rx="7" fill="var(--sage)"/>
+          <g fill="var(--sage-soft)">
+            <rect x="316" y="272" width="88" height="6" rx="3"/>
+            <rect x="316" y="290" width="156" height="4.5" rx="2.25"/>
+            <rect x="316" y="302" width="124" height="4.5" rx="2.25"/>
+          </g>
+          <circle cx="604" cy="316" r="7" fill="var(--sage)"/>
+        </g>
+      </g>
+
+      <g class="pair-4" style="--d: 6s">
+        <circle class="halo" cx="702" cy="344" r="22" fill="var(--sage)" style="--d: 6s"/>
+        <g class="on" style="--d: 6s">
+          <path d="M650 250 L702 344" stroke="var(--sage)" stroke-width="1.8" fill="none"/>
+          <rect x="300" y="326" width="200" height="64" rx="7" fill="var(--sage)"/>
+          <g fill="var(--sage-soft)">
+            <rect x="316" y="344" width="84" height="6" rx="3"/>
+            <rect x="316" y="362" width="156" height="4.5" rx="2.25"/>
+            <rect x="316" y="374" width="108" height="4.5" rx="2.25"/>
+          </g>
+          <circle cx="702" cy="344" r="7" fill="var(--sage)"/>
+        </g>
+      </g>
+
+      <!-- the overlap carried across each boundary -->
+      <g fill="var(--sage)" opacity="0.4">
+        <rect x="300" y="174" width="200" height="8" rx="4"/>
+        <rect x="300" y="246" width="200" height="8" rx="4"/>
+        <rect x="300" y="318" width="200" height="8" rx="4"/>
+      </g>
+
+      <!-- the query, pulsing once per chunk -->
+      <circle class="ping" cx="650" cy="250" r="12" fill="var(--sage)"/>
+      <circle cx="650" cy="250" r="12" fill="none" stroke="var(--sage)" stroke-width="1.6"/>
+      <circle cx="650" cy="250" r="4" fill="var(--sage)"/>
+    </g>
+  
+</svg></figure>
+    </div>
+
+    <article class="panel article">
+      <div class="article__aside" aria-hidden="true"></div>
+      <div class="article__body">
+<p>In retrieval-augmented systems, a page is never the thing matched against a query. It's fetched, split into smaller units, and each unit competes independently.</p>
+<h2>Executive Summary</h2>
+<p>When a person imagines an AI chatbot answering a question about a website, the intuitive mental model is that the model "reads" the page, the way a human would. In retrieval-augmented systems, the architecture behind most AI-powered search and most production chatbots grounded in external data, that's not what happens. A page is fetched, stripped of boilerplate, split into smaller units called chunks, and each chunk is converted into a vector. When a query arrives, the system finds the chunks whose vectors are closest to the query's vector and hands only those chunks to the model as context. The page, as a single unit, is never the thing being matched or retrieved. This is not true of every LLM interaction, a model reading a single document a user pastes directly into a chat, or a model with a very large context window processing one file end to end, works differently. But for retrieval, the mechanism that lets an AI system search across many documents at once, chunking is the standard architecture, documented consistently across every major vector-database and RAG-framework vendor. This article explains why, and what it changes about how content should be structured.</p>
+<h2>Introduction</h2>
+<p>The assumption that AI "reads" a webpage the way a person does is a reasonable one to start from, it's how humans experience an LLM's output, as a response that seems to reflect the whole page's content. But retrieval systems, by design, don't operate on whole pages as their basic unit. Pinecone's own documentation on chunking strategies states the problem plainly: when documents are too large to feed into a model's context window whole, or too large to search efficiently across a large collection, they need to be broken into smaller pieces first, pieces small enough to embed precisely and retrieve individually.</p>
+<p>That distinction matters because it's not a minor implementation detail; it changes what "being findable to AI" actually means. A page can be excellent, comprehensive, and well-written, and still perform poorly in retrieval if its internal structure doesn't produce clean, self-contained chunks. This article traces exactly why chunking exists, how the major frameworks implement it differently, and what that means concretely for how content should be structured, while being explicit that this describes retrieval-augmented pipelines specifically, not every way an LLM can consume text.</p>
+<h2>What Is a Chunk?</h2>
+<p><strong>Chunk.</strong> A contiguous span of text, typically a paragraph, a few sentences, or a section, extracted from a larger document and treated as an independent, retrievable unit. A chunk is the thing that gets embedded, stored, and retrieved; it is not the same object as the page it came from.</p>
+<p><strong>Passage.</strong> Used largely interchangeably with "chunk" in academic information retrieval literature, particularly in question-answering research (Karpukhin et al.'s Dense Passage Retrieval paper uses "passage" as its primary term for this same unit).</p>
+<p><strong>Document.</strong> The original, complete source, a webpage, a PDF, a support article, before it's split. In RAG system design, "document" and "chunk" are deliberately distinct terms precisely because a document is rarely the unit that gets matched against a query.</p>
+<p><strong>Embedding.</strong> A fixed-length numerical vector representing a chunk's meaning, positioned in a high-dimensional space such that semantically similar chunks produce vectors that are close together.</p>
+<p><strong>Context window.</strong> The maximum amount of text (measured in tokens) a model can process in a single call, as of mid-2026, this ranges from roughly 200K tokens (Claude's standard tier, with a 1M-token beta) to 1M to 1.1M tokens (GPT-5.x, standard Gemini tiers) up to 10M tokens in some Gemini configurations. Context window size determines an upper bound on how much retrieved content (and everything else in a request, system prompt, conversation history, retrieved chunks) can be included at once; it does not by itself determine retrieval accuracy.</p>
+<p><strong>Semantic unit.</strong> A span of text that expresses one complete, coherent idea, the property good chunking tries to preserve, and naive chunking often breaks.</p>
+<p><strong>The difference between a webpage and a chunk, stated precisely:</strong> a webpage is a rendering unit, it exists to be displayed to a browser and read top to bottom by a human. A chunk is a retrieval unit, it exists to be independently matched against a query, often read by a system in complete isolation from the rest of its source page. Content that reads perfectly in page order can fail badly as an isolated chunk if it depends on context established several paragraphs earlier.</p>
+<h2>Why AI Systems Use Chunks</h2>
+<p><strong>Token limits.</strong> Even with the substantially larger context windows available by mid-2026, retrieval systems typically operate over collections, hundreds, thousands, or millions of documents, far exceeding what any single context window could hold, regardless of size. Chunking is what makes search across a large collection tractable at all; a bigger context window changes how much retrieved content can be used per query, not whether retrieval and chunking are still needed to select that content from a large corpus in the first place.</p>
+<p><strong>Retrieval efficiency.</strong> Vector search operates over an index of embeddings; smaller, focused units produce more precise vector representations than large, topic-mixed ones, since a single embedding has to represent everything in its input, mixing multiple topics in one chunk dilutes the vector's specificity for any one of them.</p>
+<p><strong>Semantic similarity.</strong> A chunk's embedding is only as useful as the coherence of what it represents. Pinecone's own stated rule of thumb for evaluating chunk quality is direct: if a chunk of text makes sense to a human without its surrounding context, it will make sense to the model as well, and fixed-size splitting, which ignores sentence and paragraph boundaries, regularly fails that test.</p>
+<p><strong>Embedding generation and vector databases.</strong> Every embedding call and every vector-index entry has both a computational cost and a monetary cost, scaling with the number of chunks. This is a direct, real engineering constraint, more chunks means more embedding calls, larger indexes, and higher storage and query costs, not a hypothetical one.</p>
+<p><strong>Grounding.</strong> Supplying a generation model with the specific, relevant chunks needed to answer a query, rather than an entire source document, reduces the amount of irrelevant material the model has to filter through to construct a grounded response.</p>
+<p><strong>Latency.</strong> Smaller, targeted context reduces the token count a model has to process per request, directly affecting response time; larger context inputs measurably increase time-to-first-token.</p>
+<p><strong>Cost.</strong> Nearly every commercial LLM API prices by token count, for both input and output; retrieving only the relevant chunks rather than entire documents directly reduces per-query cost at scale.</p>
+<p><strong>Scalability.</strong> A chunked, indexed architecture allows a retrieval system to search across a corpus that grows into the millions of documents without a linear increase in per-query context size, a property whole-document approaches don't have, since a whole-document approach can't cap the size of what a single relevant match might contribute to a query.</p>
+<p><strong>An important caveat, stated per this article's own constraints:</strong> larger context windows do not eliminate the case for chunking, but they do change some of its trade-offs, a system with a very large context window can, in some architectures, retrieve larger chunks or more of them per query without exceeding the window. Independent research on long-context model behavior has documented a separate, real problem here: models retrieving information from the middle of very long contexts perform measurably worse than when that same information sits near the beginning or end, a phenomenon researchers have termed "lost in the middle." This means simply feeding a model more raw text, even within a technically supported context window, does not reliably substitute for retrieving well-chosen, relevant chunks.</p>
+<h2>The Chunking Pipeline</h2>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="blog-chunking-pipeline.svg" role="img" aria-label="Pipeline from webpage through HTML parsing, content cleaning, heading detection, chunk generation, embedding creation, vector database storage, semantic retrieval, grounding, to LLM response. The page itself is never the thing matched against a query, a chunk is."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">WEBPAGE</span><span class="viz__detail">The original, complete source document</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">HTML PARSING</span><span class="viz__detail">Extracts tags, headings, paragraph boundaries</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">CONTENT CLEANING</span><span class="viz__detail">Strips nav, ads, cookie banners, boilerplate</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">04</span><span class="viz__body"><span class="viz__step-label">HEADING DETECTION</span><span class="viz__detail">Finds H1 to H6 as natural split points</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">05</span><span class="viz__body"><span class="viz__step-label">CHUNK GENERATION</span><span class="viz__detail">Applies a splitting strategy to produce chunks</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">06</span><span class="viz__body"><span class="viz__step-label">EMBEDDING CREATION</span><span class="viz__detail">Converts each chunk into a vector</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">07</span><span class="viz__body"><span class="viz__step-label">VECTOR DATABASE</span><span class="viz__detail">Indexes vectors for nearest-neighbor search</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">08</span><span class="viz__body"><span class="viz__step-label">SEMANTIC RETRIEVAL</span><span class="viz__detail">Finds chunks closest to the query embedding</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">09</span><span class="viz__body"><span class="viz__step-label">GROUNDING</span><span class="viz__detail">Supplies retrieved chunks as model context</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">10</span><span class="viz__body"><span class="viz__step-label">LLM RESPONSE</span><span class="viz__detail">The final, synthesized output</span></span></li></ol></figure></div><figcaption>The page itself is never the thing matched against a query. A chunk is.</figcaption></figure>
+<p><strong>HTML parsing</strong> extracts the underlying markup structure, tags, headings, paragraph boundaries, that later stages depend on. <strong>Content cleaning</strong> removes navigation, ads, cookie banners, and other boilerplate that would otherwise pollute embeddings with irrelevant text; this is the same extraction-difficulty problem that motivated the llms.txt proposal specifically for AI consumption. <strong>Heading detection</strong> identifies structural boundaries (H1 to H6) that many chunking strategies use as natural, semantically meaningful split points, rather than arbitrary character counts. <strong>Chunk generation</strong> applies a specific splitting strategy (detailed below) to produce the final retrievable units. <strong>Embedding creation</strong> converts each chunk into a vector via a model such as those in the Sentence-BERT family or a commercial embedding API. <strong>Vector database</strong> storage (FAISS, Pinecone, Weaviate, Milvus, Chroma, and similar systems) indexes these vectors for efficient approximate-nearest-neighbor search. <strong>Semantic retrieval</strong> finds the chunks closest to a query's embedding. <strong>Grounding</strong> supplies those retrieved chunks to a generation model as context. <strong>LLM response</strong> is the final, synthesized output.</p>
+<h2>Different Chunking Strategies</h2>
+<p><strong>Fixed-size chunking</strong> splits text into equal-length spans (by character or token count), optionally with overlap between consecutive chunks to preserve context across a boundary. Advantage: simple, fast, predictable output size. Disadvantage: ignores sentence and paragraph structure entirely, regularly cutting mid-sentence or mid-thought.</p>
+<p><strong>Sliding window chunking</strong> is a variant of fixed-size chunking where consecutive chunks overlap by a defined amount, specifically to preserve transitional context and linked ideas that a hard boundary would otherwise sever. Advantage: reduces the "cut mid-thought" failure of pure fixed-size splitting. Disadvantage: increases total chunk count and storage/embedding cost proportional to the overlap percentage.</p>
+<p><strong>Recursive chunking</strong>, implemented as LangChain's <code>RecursiveCharacterTextSplitter</code>, and documented as LangChain's default splitter for this reason, attempts to split on a prioritized list of separators (paragraph breaks first, then line breaks, then sentences, then words), falling back to a coarser separator only if a resulting chunk still exceeds the target size. Advantage: respects document structure without requiring an embedding model at split time, and handles the majority of general-purpose cases well, per Pinecone's own stated framing of it as a strong middle ground. Disadvantage: still ultimately governed by a size target, so very long unstructured passages can still be split at less-than-ideal points.</p>
+<p><strong>Sentence chunking</strong> splits strictly on sentence boundaries. Advantage: guarantees grammatically complete units. Disadvantage: individual sentences are frequently too short to carry meaningful standalone context, especially for anaphoric references ("it," "this," "the company") to something established in a prior sentence.</p>
+<p><strong>Paragraph chunking</strong> splits on paragraph boundaries. Advantage: aligns well with how content is naturally authored to group related ideas. Disadvantage: paragraph length varies enormously by writing style, producing inconsistent chunk sizes that can exceed embedding-model input limits or retrieval-system size targets.</p>
+<p><strong>Semantic chunking</strong> uses embedding similarity between adjacent sentences to detect genuine topic shifts, splitting where similarity drops below a threshold (commonly a percentile-based cutoff, as implemented in LangChain's <code>SemanticChunker</code>) rather than at a fixed size. Advantage: one 2026 benchmark comparison reported semantic chunking producing the highest accuracy lift among tested strategies against naive baselines in that specific test, a single vendor benchmark, not a peer-reviewed, replicated finding, and results are dataset-dependent. Disadvantage: requires an embedding model at chunking time, adding compute cost and latency to the ingestion pipeline itself.</p>
+<p><strong>Markdown-aware chunking</strong> parses Markdown syntax (headings, lists, code blocks) to split along the document's own declared hierarchy rather than treating it as flat text. Advantage: directly preserves the author's intended structure. Disadvantage: only applicable to content that's actually well-formed Markdown or convertible to it cleanly.</p>
+<p><strong>Section-aware chunking</strong> performs structural splitting first, at document headers and sections, and only applies size limits within those structural boundaries as a second pass, a two-pass pattern some production RAG-pipeline implementations use specifically to avoid breaking a heading's content across chunks arbitrarily. Advantage: combines the structural fidelity of Markdown-aware chunking with a hard ceiling on individual chunk size. Disadvantage: requires the source content to have reliably marked structural boundaries to begin with, unstructured prose gets no benefit from this approach.</p>
+<h2>Why Chunk Quality Matters</h2>
+<p><strong>Retrieval accuracy.</strong> A chunk that mixes two topics produces an embedding that's a compromise between both, weakening its similarity score to queries about either one specifically, this is a direct, mechanical consequence of how embedding models represent meaning as a single vector per input. Which sections of a page actually get selected as chunks in production systems is measured directly in the site's research on what AI actually reads on a webpage.</p>
+<p><strong>Grounding.</strong> A model given a well-bounded, complete chunk has to do less inferential reconstruction to use it correctly; a model given a chunk that starts or ends mid-thought has to either guess at missing context or produce an incomplete answer.</p>
+<p><strong>Citation likelihood.</strong> In systems that track provenance back to source chunks, a self-contained chunk is more likely to be selected and cited cleanly, since it can stand on its own as supporting evidence, a chunk that only makes sense alongside its neighbors is a weaker citation candidate even if its content is relevant.</p>
+<p><strong>Semantic relevance.</strong> Directly tied to retrieval accuracy above, chunk quality and semantic-match quality are the same underlying mechanism, described from two angles.</p>
+<p><strong>Answer completeness.</strong> If a chunk boundary falls in the middle of a multi-part explanation (for instance, splitting a list of steps across two separate chunks), a retrieval system may surface only part of the needed information, producing an incomplete grounded answer even when the source document, read as a whole, fully addressed the query.</p>
+<p><strong>Hallucination reduction.</strong> This is a plausible, mechanistically reasonable connection, a model given incomplete or poorly bounded context has more gaps to fill from parametric knowledge rather than grounded evidence, but no controlled, published study reviewed for this article isolates chunk quality specifically as an independent variable and measures its effect on hallucination rate. This article states that gap explicitly rather than treating the connection as confirmed.</p>
+<p><strong>Trust.</strong> Downstream of the above: a system that reliably retrieves complete, accurate, well-grounded chunks produces answers a user can rely on more consistently; this is a reasonable end-to-end consequence of the mechanisms above, not a separately measured metric on its own.</p>
+<p><strong>A practical example.</strong> A product page listing installation steps as "Step 1... Step 2... Step 3..." within a single unbroken paragraph, with no heading or list markup, is a strong candidate for a fixed-size splitter to cut between Step 2 and Step 3, producing one chunk with an incomplete instruction set. The same content marked up as a proper HTML list, or split by a <code>HowTo</code>-aware or section-aware chunker, would far more reliably stay intact as one retrievable unit.</p>
+<h2>Common Chunking Mistakes</h2>
+<ul><li><strong>Chunks too large</strong>, dilutes the embedding's specificity by forcing it to represent multiple ideas at once, and risks exceeding downstream size limits.</li><li><strong>Chunks too small</strong>, as with pure sentence chunking, risks losing the surrounding context a short span needs to be independently meaningful.</li><li><strong>Broken headings</strong>, a heading separated from the content it introduces (split across a chunk boundary) loses the structural signal that heading was meant to provide to both readers and chunkers.</li><li><strong>Mixed topics</strong>, a chunk covering two unrelated ideas produces a compromised embedding that matches neither topic's queries well.</li><li><strong>No semantic boundaries</strong>, pure fixed-size or fixed-character splitting with no awareness of sentence, paragraph, or structural markers, regularly producing mid-thought cuts.</li><li><strong>Missing context</strong>, a chunk that depends on an antecedent (a pronoun, a previously named entity) established several paragraphs earlier, but retrieved and read in isolation.</li><li><strong>Duplicate chunks</strong>, near-identical content appearing in multiple chunks (from templated boilerplate, or from poor deduplication during ingestion) wastes index space and can crowd out genuinely distinct, relevant chunks in retrieval results.</li><li><strong>Poor document hierarchy</strong>, source content with no clear heading structure at all gives every chunking strategy less to work with, forcing a fallback to size-based splitting regardless of which strategy is nominally configured.</li></ul>
+<h2>Optimising Content for Chunk Retrieval</h2>
+<ul><li><strong>Clear headings</strong>, name the specific concept or entity a section addresses, giving structural and Markdown-aware chunkers a reliable, meaningful split point.</li><li><strong>Logical hierarchy</strong>, consistent use of heading levels (H2 for major sections, H3 for subsections) gives section-aware chunking strategies an accurate structural map to follow.</li><li><strong>Short, focused sections</strong>, content organized so that each section covers one complete idea reduces the odds that any reasonable chunking strategy splits it awkwardly.</li><li><strong>Entity-rich writing</strong>, explicitly naming entities rather than relying on pronouns reduces the context a chunk needs from its neighbors to be independently meaningful, directly addressing the "missing context" failure mode above, a mechanism explored in more depth in the site's research on entity clarity in retrieval scoring.</li><li><strong>Internal links</strong>, primarily a crawl-discovery and site-architecture signal, not a chunk-quality one; included here because it remains a prerequisite (a page must be found and crawled before it can be chunked at all), not because it improves chunking itself.</li><li><strong>Schema</strong>, structured data can supply explicit type and entity context that helps a system interpret a page's content correctly, with confirmed relevance to Google's own AI features specifically; its effect on third-party RAG pipelines' chunking or retrieval isn't independently documented.</li><li><strong>Context preservation</strong>, writing each section so it doesn't depend on unstated information from earlier sections directly reduces the "missing context" failure this article has already identified as a common mistake.</li><li><strong>Semantic continuity</strong>, maintaining a consistent topic focus within a section (rather than drifting across several loosely related ideas) keeps a section's eventual chunk embedding specific and precise.</li></ul>
+<p>Each of these works by the same underlying mechanism: reducing the amount of external context a chunk needs in order to be correctly and independently interpretable, since that is exactly the condition under which retrieval systems will actually use it.</p>
+<h2>Traditional SEO vs. Chunk Optimisation</h2>
+<div class="table-wrap"><table><tr><th>Traditional SEO</th><th>Chunk Optimisation</th></tr><tr><td>Pages</td><td>Chunks (paragraph/section-scale spans within a page)</td></tr><tr><td>Keywords</td><td>Entities (explicitly named, disambiguated)</td></tr><tr><td>Rankings</td><td>Retrieval (semantic similarity match at query time)</td></tr><tr><td>Meta titles</td><td>Semantic structure (headings, hierarchy, section boundaries)</td></tr><tr><td>Page relevance</td><td>Chunk relevance (a sub-page span's match to a specific query)</td></tr><tr><td>Whole-document authority signals (backlinks)</td><td>Embedding quality of individual spans</td></tr><tr><td>Crawl and index the page</td><td>Crawl, extract, chunk, and embed the page's content</td></tr><tr><td>One unit competes per query</td><td>Multiple chunks from the same page can each independently compete for different queries</td></tr></table></div>
+<p><strong>How both approaches complement one another:</strong> a page still needs to be crawled and indexed to be eligible for either traditional ranking or chunk-based retrieval, nothing in this article's chunking discussion bypasses that gate. What changes is the unit of competition within an already-eligible page: traditional SEO optimizes the page as a whole for one ranking position, while chunk optimization recognizes that different sections of the same page may independently win or lose separate retrieval competitions for different queries, an idea with no real equivalent in page-level ranking.</p>
+<h2>Practical GEO Checklist</h2>
+<ol><li>Use descriptive headings that name the specific concept a section covers, not generic labels.</li><li>Maintain one topic per section, mixed-topic sections weaken every chunking strategy that touches them.</li><li>Avoid abrupt topic changes within a single paragraph or section; if a topic shifts, start a new section with its own heading.</li><li>Use entity-rich language, explicit names over pronouns, especially at section starts.</li><li>Preserve context within each section so it can stand alone if retrieved in isolation.</li><li>Reduce ambiguity by disambiguating polysemous terms on first mention within each section, not just once at the top of the page.</li><li>Use structured data (Article, FAQPage, HowTo) where it matches genuine content structure, particularly for confirmed platforms.</li><li>Maintain semantic continuity, keep each section's sentences focused on the same underlying idea.</li><li>Improve information density, remove filler that dilutes a chunk's embedding without adding retrievable substance.</li><li>Write for retrieval explicitly: ask, for each section, "would this make sense if someone read only this paragraph, with no surrounding context?"</li><li>Keep lists and sequential steps in genuine list markup (<code>&lt;ol&gt;</code>, <code>&lt;ul&gt;</code>), not run-on prose, to help both structural chunkers and human readers.</li><li>Use consistent heading-level hierarchy (H2 to H3 to H4) rather than skipping levels or using headings purely for visual styling.</li><li>Avoid extremely long, undifferentiated blocks of text with no internal headings, they force every chunking strategy back onto arbitrary size-based splitting.</li><li>Where content naturally repeats (product variants, templated sections), differentiate each instance enough that chunks aren't near-duplicates of each other.</li><li>Front-load the specific entity or concept a section addresses in its first sentence, rather than building up to it.</li><li>Test how your own content chunks using an open chunking library (LangChain's <code>RecursiveCharacterTextSplitter</code> or similar) to see the actual output before assuming a strategy works.</li><li>Pair chunk-level structure with page-level fundamentals (crawlability, indexing eligibility), chunk optimization cannot compensate for a page that's never fetched.</li><li>Avoid relying solely on very large context windows as a substitute for good structure; "lost in the middle" research shows position within a long context measurably affects retrieval, even within a supported window size.</li><li>Revisit chunking-relevant structure after significant content edits, restructuring a page's content without updating headings can silently degrade downstream chunk quality.</li><li>Treat this as an evolving, testable discipline, chunking-strategy research (semantic chunking, contextual retrieval, late chunking) is active and published results vary by dataset; validate against your own content and query patterns rather than assuming a single strategy is universally best.</li></ol>
+<h2>Future Outlook</h2>
+<p><strong>Longer context windows.</strong> Context windows have grown substantially, from roughly 4K to 8K tokens in early flagship models to 1M tokens and beyond by mid-2026 across major providers. As established above, this changes retrieval trade-offs (more retrieved content can fit per query) without eliminating the underlying need to select which content to retrieve from a large corpus, chunking and retrieval remain necessary for searching across collections larger than any single context window, regardless of how large that window grows.</p>
+<p><strong>Agentic search.</strong> As AI systems perform multi-step tasks requiring several retrieval calls within one session, chunk quality compounds across steps, an agent building on a poorly grounded intermediate retrieval result carries that error forward, a reasonable architectural inference rather than a documented, measured finding specific to any named production system.</p>
+<p><strong>Persistent memory.</strong> Whether AI assistants increasingly retrieve from session-spanning memory stores, in addition to or instead of live document retrieval, is an active product-design direction industry-wide; no primary source reviewed for this article documents a specific technical architecture unifying persistent memory with the chunk-retrieval pipeline described here.</p>
+<p><strong>Dynamic and adaptive retrieval.</strong> Published 2026-era techniques, including approaches selecting chunk granularity per query rather than using a single fixed size across an entire corpus, represent an active, documented research direction, distinct from the static, one-time chunking strategies detailed earlier in this article.</p>
+<p><strong>Knowledge graphs.</strong> Combining chunk-based dense retrieval with structured, entity-linked knowledge-graph lookups is an observed architectural pattern in production RAG systems generally; the specific weighting between the two approaches in any particular commercial product isn't published in comparable detail across vendors.</p>
+<p><strong>Multimodal chunking.</strong> Extending chunking beyond text to images, video segments, and other media is a natural extension of the same underlying problem (breaking large content into independently retrievable, embeddable units), though this article found no primary-source documentation of a standardized approach comparable to the text-chunking strategies detailed above.</p>
+<p><strong>Real-time retrieval.</strong> Google's own stated architecture for AI Overviews and AI Mode, retrieval-augmented generation drawing on its existing, continuously updated Search index, is a documented example of retrieval operating against live, current content rather than a static, one-time-ingested corpus; whether this specific pattern generalizes to how other platforms will architect real-time retrieval isn't something this article can responsibly extrapolate beyond Google's own stated case.</p>
+<h2>Key Takeaways</h2>
+<ol><li>Retrieval-augmented systems match queries against chunks, sub-document spans, not whole pages; this is documented, standard architecture across every major vector-database and RAG-framework vendor examined for this article.</li><li>Chunking is necessary primarily because retrieval operates across large collections that exceed any context window, and because focused, single-topic embeddings retrieve more precisely than broad, mixed-topic ones.</li><li>Larger context windows change how much retrieved content fits per query; they don't eliminate the need to select which content to retrieve from a large corpus in the first place.</li><li>"Lost in the middle" research documents a real, measured degradation in retrieval accuracy for information placed mid-context, even within a technically supported window size.</li><li>Recursive chunking (splitting on a prioritized list of separators) is documented as LangChain's default strategy specifically because it handles general-purpose content well without requiring an embedding model at chunking time.</li><li>Semantic chunking uses embedding-similarity shifts to detect topic boundaries and has shown strong results in at least one published vendor benchmark, though results are dataset-dependent and not established as universally superior.</li><li>Pinecone's stated rule of thumb, a chunk should make sense to a human reading it in isolation, is a practical, testable standard for evaluating chunk quality directly.</li><li>The connection between chunk quality and hallucination reduction is mechanistically plausible but not confirmed by a controlled, published study isolating that specific variable.</li><li>Content structured with clear headings, entity-explicit writing, and topic-focused sections produces measurably better chunk boundaries across every major chunking strategy examined in this article.</li><li>This describes retrieval-augmented pipelines specifically, a model reading one document a user pastes directly, or processing a single file end to end within its context window, is a different, whole-document interaction pattern that doesn't involve this chunking pipeline at all.</li></ol>
+<h2>Glossary</h2>
+<dl><dt>Chunk</dt><dd>A contiguous span of text extracted from a document and treated as an independent retrievable unit.</dd><dt>Passage</dt><dd>Academic IR term largely synonymous with "chunk," used in papers like Dense Passage Retrieval.</dd><dt>Context window</dt><dd>The maximum text length a model can process in a single call.</dd><dt>Recursive chunking</dt><dd>Splitting on a prioritized list of separators (paragraphs, then lines, then sentences, then words), LangChain's documented default strategy.</dd><dt>Semantic chunking</dt><dd>Splitting based on embedding-similarity shifts between adjacent sentences rather than a fixed size.</dd><dt>Chunk overlap</dt><dd>Shared text between consecutive chunks, used to preserve context across a split boundary.</dd><dt>Lost in the middle</dt><dd>A documented phenomenon where information positioned in the middle of a long context is retrieved less reliably than information near the beginning or end.</dd><dt>Vector database</dt><dd>Infrastructure for efficient approximate-nearest-neighbor search over chunk embeddings (FAISS, Pinecone, Weaviate, Milvus, Chroma).</dd><dt>Grounding</dt><dd>Supplying retrieved chunks to a generation model as context for its response.</dd></dl>
+<h2>FAQ</h2>
+<p><strong>Does this mean whole-page content doesn't matter anymore?</strong></p>
+<p>No. A page still needs to be crawled, indexed, and eligible for retrieval before any of its chunks can be considered, page-level fundamentals remain a prerequisite, not a replacement, for chunk-level optimization.</p>
+<p><strong>Do all AI systems chunk content?</strong></p>
+<p>No, and this article does not claim that. Chunking is specific to retrieval-augmented pipelines searching across a corpus. A model processing one document a user provides directly, within its context window, does not necessarily chunk that document first, this depends on the specific application and how it's built.</p>
+<p><strong>Is there one correct chunk size?</strong></p>
+<p>No. Published guidance varies by use case, general documents commonly use smaller chunk sizes, technical reference material commonly uses larger ones, and 2026-era research suggests optimal chunk size can vary even within a single corpus depending on the specific query. This article does not endorse one universal number.</p>
+<p><strong>Will bigger context windows eventually make chunking unnecessary?</strong></p>
+<p>Not for the retrieval problem specifically, retrieving relevant content from a large corpus still requires deciding what to retrieve, which requires some unit of comparison. Bigger context windows change what happens after that selection (how much retrieved content can be included), not whether selection is needed in the first place.</p>
+<h2>References</h2>
+<ul><li>Pinecone, "Chunking Strategies for LLM Applications," pinecone.io/learn/chunking-strategies</li><li>LangChain documentation, <code>RecursiveCharacterTextSplitter</code> and <code>SemanticChunker</code> reference</li><li>Karpukhin, V., et al., "Dense Passage Retrieval for Open-Domain Question Answering," Proceedings of EMNLP 2020 (ACL Anthology)</li><li>Reimers, N., and Gurevych, I., "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," Proceedings of EMNLP-IJCNLP 2019 (ACL Anthology)</li><li>Liu, N. F., et al., "Lost in the Middle: How Language Models Use Long Contexts," Transactions of the Association for Computational Linguistics, 2023</li><li>Anthropic Engineering, "Introducing Contextual Retrieval"</li><li>Answer.AI, "/llms.txt, a proposal to provide information to help LLMs use websites," September 3, 2024 (cited for the HTML-extraction-difficulty problem statement)</li><li>Google for Developers, "AI Features and Your Website," Google Search Central documentation</li></ul>
+      </div>
+    </article>
+
+    <div class="post-foot">
+      <div class="panel author">
+        <div class="author__head">
+          <img src="assets/img/avatar.jpg" alt="" width="48" height="48">
+          <span><strong>Akshay Dahiya</strong><small>SEO, GEO, web &amp; product</small></span>
+        </div>
+        <p class="author__bio">I write about search, retrieval and the systems that get brands cited by AI.</p>
+        <div class="author__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <a class="btn btn--ghost" href="about.html">About me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="keep-reading">
+    <div class="section__head">
+      <div><h2 class="section__title">Keep reading</h2></div>
+      <a class="section__link" href="blog.html">All articles <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+    <div class="articles bento">
+      <a class="panel article-card" href="blog-ai-retrieval-rewards-specificity.html">
+        <span class="article-card__media"><img src="assets/img/banners/specificity.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Jan 1, 2026<span>20 min read</span></span>
+          <span class="article-card__title">AI Retrieval Rewards Specificity, Not Word Count</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-citation-is-the-new-click.html">
+        <span class="article-card__media"><img src="assets/img/banners/citation.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Measurement</span>Jan 18, 2026<span>23 min read</span></span>
+          <span class="article-card__title">Citation Is the New Click: Measuring Success in AI Search</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="blog-retrieval-over-ranking.html">
+        <span class="article-card__media"><img src="assets/img/banners/retrieval-ranking.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Retrieval</span>Feb 20, 2026<span>21 min read</span></span>
+          <span class="article-card__title">Retrieval Is Becoming More Important Than Ranking in AI Search</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+
+<section class="section section--tight" id="contact">
+    <div class="closing bento">
+      <div class="panel cta">
+        <h2 class="cta__title">Let’s work together</h2>
+        <p class="cta__text">Tell me about your project and I’ll reply within one business day with next steps and a rough estimate.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="akshaydahiya92.ad@gmail.com">Copy address</button>
+        </div>
+        <div class="cta__foot">
+          <span class="status status--inline"><span class="status__dot" aria-hidden="true"></span>Available for work</span>
+          <span>Replies within one business day</span>
+        </div>
+      </div>
+
+      <div class="panel cta">
+        <h2 class="cta__title cta__title--sm">Tools I have built</h2>
+        <p class="cta__text">Products live, client work ongoing</p>
+        <ul class="elsewhere">
+          <li><a href="https://searchbench.akshaydahiya.site/" target="_blank" rel="noopener">Searchbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://aispider.akshaydahiya.site/" target="_blank" rel="noopener">AI Spider <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://workbench.akshaydahiya.site/" target="_blank" rel="noopener">Workbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://marai.akshaydahiya.site/" target="_blank" rel="noopener">MarAI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        </ul>
+        <div class="cta__foot">
+          <span>India, GMT+5:30</span>
+          <span>Open to remote work</span>
+        </div>
+      </div>
+    <footer class="footer">
+      <p class="footer__legal">
+        <span>© 2026 Akshay Dahiya</span>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap</a>
+        <a href="robots.txt">robots</a>
+        <a href="#contact">akshaydahiya.site</a>
+      </p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg></a>
+        <a href="https://github.com/dahiyaakshay" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg></a>
+        <button type="button" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button>
+      </div>
+    </footer>
+    </div>
+
+  </section>
+</div>
+</main>
+
+<div class="search" id="searchModal" hidden>
+  <div class="search__backdrop" data-close-search></div>
+  <div class="search__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <div class="search__field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+      <input type="text" id="searchInput" placeholder="Search pages, work, articles…" autocomplete="off">
+      <kbd data-close-search>Esc</kbd>
+    </div>
+    <ul class="search__results" id="searchResults"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

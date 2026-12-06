@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How LLMs Recommend Local Businesses · Akshay Dahiya</title>
+<meta name="description" content="60,000 prompt executions across six AI platforms: no single ranking system governs local businesses, and 58% of those recommended appear on only one.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Akshay Dahiya">
+<meta name="theme-color" content="#E8E8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Akshay Dahiya">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html">
+<meta property="og:title" content="How LLMs Recommend Local Businesses · Akshay Dahiya">
+<meta property="og:description" content="60,000 prompt executions across six AI platforms: no single ranking system governs local businesses, and 58% of those recommended appear on only one.">
+<meta property="og:image" content="https://akshaydahiya.site/assets/img/og/research-how-llms-recommend-local-businesses.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How LLMs Recommend Local Businesses — akshaydahiya.site">
+<meta property="article:published_time" content="2026-06-17">
+<meta property="article:modified_time" content="2026-06-17">
+<meta property="article:author" content="Akshay Dahiya">
+<meta property="article:section" content="Research">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How LLMs Recommend Local Businesses · Akshay Dahiya">
+<meta name="twitter:description" content="60,000 prompt executions across six AI platforms: no single ranking system governs local businesses, and 58% of those recommended appear on only one.">
+<meta name="twitter:image" content="https://akshaydahiya.site/assets/img/og/research-how-llms-recommend-local-businesses.png">
+<meta name="twitter:image:alt" content="How LLMs Recommend Local Businesses — akshaydahiya.site">
+<link rel="alternate" type="application/xml" href="https://akshaydahiya.site/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/plain" href="https://akshaydahiya.site/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://akshaydahiya.site/#website","url":"https://akshaydahiya.site/","name":"Akshay Dahiya","inLanguage":"en","description":"SEO, GEO, website development and the products behind them.","publisher":{"@id":"https://akshaydahiya.site/#akshay"}},{"@type":"Person","@id":"https://akshaydahiya.site/#akshay","name":"Akshay Dahiya","url":"https://akshaydahiya.site/","image":"https://akshaydahiya.site/assets/img/avatar.jpg","jobTitle":"SEO, GEO and web developer","sameAs":["https://www.linkedin.com/in/akshay-dahiya/","https://github.com/dahiyaakshay"]},{"@type":"WebPage","@id":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html#webpage","url":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html","name":"How LLMs Recommend Local Businesses · Akshay Dahiya","description":"60,000 prompt executions across six AI platforms: no single ranking system governs local businesses, and 58% of those recommended appear on only one.","inLanguage":"en","isPartOf":{"@id":"https://akshaydahiya.site/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/research-how-llms-recommend-local-businesses.png","width":1200,"height":630},"breadcrumb":{"@id":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html#breadcrumb"}},{"@type":"Article","@id":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html#article","isPartOf":{"@id":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html#webpage"},"mainEntityOfPage":{"@id":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html#webpage"},"headline":"How LLMs Recommend Local Businesses","name":"How LLMs Recommend Local Businesses","description":"60,000 prompt executions across six AI platforms: no single ranking system governs local businesses, and 58% of those recommended appear on only one.","url":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://akshaydahiya.site/assets/img/og/research-how-llms-recommend-local-businesses.png","width":1200,"height":630},"author":{"@id":"https://akshaydahiya.site/#akshay"},"publisher":{"@id":"https://akshaydahiya.site/#akshay"},"datePublished":"2026-06-17","dateModified":"2026-06-17","articleSection":"R_WP004","wordCount":5461,"timeRequired":"PT27M","creativeWorkStatus":"Published"},{"@type":"BreadcrumbList","@id":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akshaydahiya.site/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://akshaydahiya.site/research.html"},{"@type":"ListItem","position":3,"name":"How LLMs Recommend Local Businesses","item":"https://akshaydahiya.site/research-how-llms-recommend-local-businesses.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="topbar__brand" href="index.html">
+    <img src="assets/img/avatar.jpg" alt="" width="28" height="28">
+    <span>Akshay Dahiya</span>
+  </a>
+  <div class="topbar__actions">
+    <button class="icon-btn" id="themeToggleMobile" type="button" aria-label="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <button class="icon-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar__top">
+
+    <div class="panel card">
+      <div class="profile">
+        <img class="profile__avatar" src="assets/img/avatar.jpg" alt="Akshay Dahiya" width="34" height="34">
+        <span class="profile__text">
+          <span class="profile__name">Akshay Dahiya</span>
+          <span class="profile__role">SEO, GEO, web &amp; product</span>
+        </span>
+      </div>
+      <p class="band status"><span class="status__dot" aria-hidden="true"></span>Available for work</p>
+    </div>
+
+    <nav class="panel card" aria-label="Main">
+      <p class="band">Main</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/></svg>Home</a></li>
+        <li><a class="nav__link" href="about.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>About</a></li>
+        <li><a class="nav__link" href="work.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.4"/><rect x="13" y="4" width="7" height="7" rx="1.4"/><rect x="4" y="13" width="7" height="7" rx="1.4"/><rect x="13" y="13" width="7" height="7" rx="1.4"/></svg>Work</a></li>
+        <li><a class="nav__link is-active" href="research.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.5 3.5v6L5.6 18.3A2 2 0 0 0 7.4 21.3h9.2a2 2 0 0 0 1.8-3L13.5 9.5v-6"/><path d="M8 15h8"/></svg>Research</a></li>
+        <li><a class="nav__link" href="approach.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m15 9-2.2 4.8L8 16l2.2-4.8z"/></svg>Approach</a></li>
+        <li><a class="nav__link" href="blog.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 4.5 20 7l-9.5 9.5L7 17.5l1-3.5z"/><path d="M4 20h7"/></svg>Blog</a></li>
+        <li><a class="nav__link" href="interactive.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.1"/><circle cx="6" cy="17" r="2.1"/><circle cx="18" cy="12" r="2.5"/><path d="M8.1 8.1 15.6 11M8.1 15.9 15.6 13"/></svg>Interactive</a></li>
+      </ul>
+    </nav>
+
+    <nav class="panel card" aria-label="Connect">
+      <p class="band">Connect</p>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>Contact</a></li>
+        <li><a class="nav__link" href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg>LinkedIn
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        <li><a class="nav__link" href="https://github.com/dahiyaakshay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg>GitHub
+          <svg class="nav__out" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="sidebar__bottom">
+    <div class="panel card">
+      <div class="band theme-row">
+        <span>Appearance</span>
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+          <button type="button" class="theme-switch__btn is-on" data-theme-set="light" aria-label="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="tools">
+        <button class="search-trigger" id="searchTrigger" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+          <span>Search</span>
+          <kbd>S</kbd>
+        </button>
+        <a class="btn btn--dark btn--block" href="mailto:akshaydahiya92.ad@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+          Start a project
+        </a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main class="main" id="main">
+<div class="shell">
+  <section class="hero bento" id="post-top">
+    <div class="hero__grid hero__grid--even">
+      <div class="panel post-head">
+        <a class="backlink" href="research.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M11.5 6.5 5 12l6.5 5.5"/></svg>Research</a>
+        <p class="post-head__meta"><span class="tag tag--quiet">R_WP004</span>Jun 17, 2026<span>27 min read</span></p>
+        <h1 class="post-head__title">How LLMs Recommend Local Businesses</h1>
+        <p class="post-head__lede">A 60,000-prompt-execution analysis across six AI platforms. There is no single AI ranking system for local businesses, and 58% of recommended businesses appear on only one.</p>
+      </div>
+      <figure class="hero__portrait post-cover banner-wrap"><svg class="banner" viewBox="0 0 800 500" role="img" aria-label="A pool of businesses with six AI platforms each lighting a different three, showing little overlap between their shortlists" preserveAspectRatio="xMidYMid meet">
+  <rect width="800" height="500" fill="var(--ground)"/>
+  <defs>
+      <filter id="cast" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+    
+    <g class="field">
+
+      <text x="96" y="112" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">21,481 BUSINESSES</text>
+      <rect x="72" y="124" width="248" height="232" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.4"/>
+      <circle cx="96" cy="140" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="146" cy="140" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="196" cy="140" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="246" cy="140" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="296" cy="140" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="96" cy="190" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="146" cy="190" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="196" cy="190" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="246" cy="190" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="296" cy="190" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="96" cy="240" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="146" cy="240" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="196" cy="240" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="246" cy="240" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="296" cy="240" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="96" cy="290" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="146" cy="290" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="196" cy="290" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="246" cy="290" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="296" cy="290" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="96" cy="340" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="146" cy="340" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="196" cy="340" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="246" cy="340" r="7" fill="var(--quiet)" opacity="0.5"/><circle cx="296" cy="340" r="7" fill="var(--quiet)" opacity="0.5"/>
+      <g class="on6 still" style="--d: 0.0000s"><circle cx="96" cy="140" r="9" fill="var(--sage)"/><circle cx="196" cy="190" r="9" fill="var(--sage)"/><circle cx="296" cy="240" r="9" fill="var(--sage)"/></g><g class="on6 still" style="--d: 1.3333s"><circle cx="196" cy="140" r="9" fill="var(--sage)"/><circle cx="296" cy="190" r="9" fill="var(--sage)"/><circle cx="146" cy="340" r="9" fill="var(--sage)"/></g><g class="on6 still" style="--d: 2.6666s"><circle cx="96" cy="190" r="9" fill="var(--sage)"/><circle cx="146" cy="240" r="9" fill="var(--sage)"/><circle cx="246" cy="290" r="9" fill="var(--sage)"/></g><g class="on6 still" style="--d: 3.9999s"><circle cx="146" cy="140" r="9" fill="var(--sage)"/><circle cx="246" cy="240" r="9" fill="var(--sage)"/><circle cx="246" cy="340" r="9" fill="var(--sage)"/></g><g class="on6 still" style="--d: 5.3332s"><circle cx="296" cy="140" r="9" fill="var(--sage)"/><circle cx="246" cy="190" r="9" fill="var(--sage)"/><circle cx="96" cy="340" r="9" fill="var(--sage)"/></g><g class="on6 still" style="--d: 6.6665s"><circle cx="246" cy="140" r="9" fill="var(--sage)"/><circle cx="146" cy="290" r="9" fill="var(--sage)"/><circle cx="196" cy="340" r="9" fill="var(--sage)"/></g>
+      <g stroke="var(--sage)" fill="none" stroke-width="1.5"><path d="M344 250 L420 250"/><path d="M413 245 L420 250 L413 255"/></g>
+      <text x="452" y="112" font-size="17.8" font-weight="500" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif" letter-spacing="0.07em">WHAT EACH PLATFORM PICKS</text>
+      
+      <g>
+        <rect x="452" y="136" width="292" height="32" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="on6 still" style="--d: 0.0000s" x="452" y="136" width="292" height="32" rx="7" fill="var(--sage)" opacity="0.14"/>
+        <rect class="on6 still" style="--d: 0.0000s" x="452" y="136" width="3" height="32" rx="1.5" fill="var(--sage)"/>
+        <text x="470" y="157" font-size="20.2" font-weight="400" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif">ChatGPT</text>
+        <g class="on6 still" style="--d: 0.0000s">
+          <circle cx="690" cy="152" r="5" fill="var(--sage)"/>
+          <circle cx="708" cy="152" r="5" fill="var(--sage)"/>
+          <circle cx="726" cy="152" r="5" fill="var(--sage)"/>
+        </g>
+      </g>
+      <g>
+        <rect x="452" y="178" width="292" height="32" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="on6 still" style="--d: 1.3333s" x="452" y="178" width="292" height="32" rx="7" fill="var(--sage)" opacity="0.14"/>
+        <rect class="on6 still" style="--d: 1.3333s" x="452" y="178" width="3" height="32" rx="1.5" fill="var(--sage)"/>
+        <text x="470" y="199" font-size="20.2" font-weight="400" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif">Gemini</text>
+        <g class="on6 still" style="--d: 1.3333s">
+          <circle cx="690" cy="194" r="5" fill="var(--sage)"/>
+          <circle cx="708" cy="194" r="5" fill="var(--sage)"/>
+          <circle cx="726" cy="194" r="5" fill="var(--sage)"/>
+        </g>
+      </g>
+      <g>
+        <rect x="452" y="220" width="292" height="32" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="on6 still" style="--d: 2.6666s" x="452" y="220" width="292" height="32" rx="7" fill="var(--sage)" opacity="0.14"/>
+        <rect class="on6 still" style="--d: 2.6666s" x="452" y="220" width="3" height="32" rx="1.5" fill="var(--sage)"/>
+        <text x="470" y="241" font-size="20.2" font-weight="400" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif">Claude</text>
+        <g class="on6 still" style="--d: 2.6666s">
+          <circle cx="690" cy="236" r="5" fill="var(--sage)"/>
+          <circle cx="708" cy="236" r="5" fill="var(--sage)"/>
+          <circle cx="726" cy="236" r="5" fill="var(--sage)"/>
+        </g>
+      </g>
+      <g>
+        <rect x="452" y="262" width="292" height="32" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="on6 still" style="--d: 3.9999s" x="452" y="262" width="292" height="32" rx="7" fill="var(--sage)" opacity="0.14"/>
+        <rect class="on6 still" style="--d: 3.9999s" x="452" y="262" width="3" height="32" rx="1.5" fill="var(--sage)"/>
+        <text x="470" y="283" font-size="20.2" font-weight="400" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif">Perplexity</text>
+        <g class="on6 still" style="--d: 3.9999s">
+          <circle cx="690" cy="278" r="5" fill="var(--sage)"/>
+          <circle cx="708" cy="278" r="5" fill="var(--sage)"/>
+          <circle cx="726" cy="278" r="5" fill="var(--sage)"/>
+        </g>
+      </g>
+      <g>
+        <rect x="452" y="304" width="292" height="32" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="on6 still" style="--d: 5.3332s" x="452" y="304" width="292" height="32" rx="7" fill="var(--sage)" opacity="0.14"/>
+        <rect class="on6 still" style="--d: 5.3332s" x="452" y="304" width="3" height="32" rx="1.5" fill="var(--sage)"/>
+        <text x="470" y="325" font-size="20.2" font-weight="400" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif">Copilot</text>
+        <g class="on6 still" style="--d: 5.3332s">
+          <circle cx="690" cy="320" r="5" fill="var(--sage)"/>
+          <circle cx="708" cy="320" r="5" fill="var(--sage)"/>
+          <circle cx="726" cy="320" r="5" fill="var(--sage)"/>
+        </g>
+      </g>
+      <g>
+        <rect x="452" y="346" width="292" height="32" rx="7" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
+        <rect class="on6 still" style="--d: 6.6665s" x="452" y="346" width="292" height="32" rx="7" fill="var(--sage)" opacity="0.14"/>
+        <rect class="on6 still" style="--d: 6.6665s" x="452" y="346" width="3" height="32" rx="1.5" fill="var(--sage)"/>
+        <text x="470" y="367" font-size="20.2" font-weight="400" fill="var(--ink)" text-anchor="start" font-family="Inter, sans-serif">Qwen</text>
+        <g class="on6 still" style="--d: 6.6665s">
+          <circle cx="690" cy="362" r="5" fill="var(--sage)"/>
+          <circle cx="708" cy="362" r="5" fill="var(--sage)"/>
+          <circle cx="726" cy="362" r="5" fill="var(--sage)"/>
+        </g>
+      </g>
+      <text x="56" y="452" font-size="20.2" font-weight="400" fill="var(--label)" text-anchor="start" font-family="Inter, sans-serif">58% of recommended businesses appear on only one platform</text>
+
+    </g>
+  
+</svg></figure>
+    </div>
+
+    <article class="panel article">
+      <div class="article__aside" aria-hidden="true"></div>
+      <div class="article__body">
+<div class="paper-stats">
+          <div class="panel stat"><p class="stat__figure">60K</p><p class="stat__note">PROMPT EXECUTIONS</p></div>
+          <div class="panel stat"><p class="stat__figure">472K</p><p class="stat__note">RECOMMENDATIONS</p></div>
+          <div class="panel stat"><p class="stat__figure">21,481</p><p class="stat__note">UNIQUE BUSINESSES</p></div>
+          <div class="panel stat"><p class="stat__figure">58%</p><p class="stat__note">PLATFORM-SPECIFIC ONLY</p></div>
+          <div class="panel stat"><p class="stat__figure">44%</p><p class="stat__note">HIGHEST PAIRWISE OVERLAP</p></div>
+          <div class="panel stat"><p class="stat__figure">2%</p><p class="stat__note">UNIVERSAL CONSENSUS</p></div>
+          <div class="panel stat"><p class="stat__figure">21,481</p><p class="stat__note">UNIQUE BUSINESSES</p></div>
+        </div>
+<p>A 60,000-prompt-execution analysis across ChatGPT, Gemini, Claude, Perplexity, Microsoft Copilot, and Qwen, examining how AI systems select, validate, and recommend local businesses.</p>
+<p>Every pre-study assumption about how AI recommends local businesses turned out to be wrong: reviews weren't the strongest predictor, models didn't converge the way search engines do, and strong local SEO didn't translate into consistent visibility. What actually separated the businesses that showed up everywhere from the ones that didn't was a specific, three-part combination.</p>
+<h2>01 / Executive Summary</h2>
+<p><strong>There is no single AI ranking system for local businesses.</strong></p>
+<p>Local search is entering a new era. For nearly two decades, local visibility was governed by search engines, local map packs, directory listings, and review platforms. Today, consumers increasingly ask AI assistants directly: "Who is the best landscaper near me?", "Which dentist should I choose?", "Find me a highly rated HVAC contractor." As AI assistants become recommendation engines in their own right, a new question emerges: how do AI systems decide which local businesses to recommend?</p>
+<p>This study ran 60,000 prompt executions across six major AI platforms (ChatGPT, Gemini, Claude, Perplexity, Microsoft Copilot, and Qwen), spanning ten high-commercial-intent local categories. The result: 472,836 individual business recommendations, 21,481 unique businesses after entity resolution and deduplication, and a clear answer to the central question.</p>
+<p>The answer is not what was expected. Before the study, the prevailing assumption was that review count would be the strongest predictor of recommendation frequency, that AI systems would largely agree with one another the way search engines converge on similar rankings, and that strong local SEO would translate fairly directly into AI visibility. None of these held. The central finding is that there is no single AI ranking system for local businesses. There are multiple, largely independent recommendation ecosystems, each governed by different retrieval logic, validation criteria, and recommendation thresholds.</p>
+<p>58% of recommended businesses appeared in only one AI platform. No pair of models exceeded 50% recommendation overlap. Four pre-study hypotheses, review-count dominance, high cross-model overlap, Google-ecosystem convergence, and SEO universality, were all tested against the data and all four were rejected (see Section 09). The businesses that achieved cross-platform visibility shared three characteristics: strong entity authority, strong semantic relevance, and high citation consensus. This three-layer structure forms the Local GEO Framework presented in Section 08.</p>
+<p>This study measured AI recommendation behaviour across six platforms simultaneously for local businesses, using Citation Consensus Score (CCS), a metric introduced here to quantify how many independent AI systems recommend the same business, alongside a direct measurement of just how fragmented those recommendations are.</p>
+<h2>02 / Study Design</h2>
+<p><strong>Scale, scope, and prompt construction.</strong></p>
+<div class="table-wrap"><table><tr><th>Metric</th><th>Value</th><th>Detail</th></tr><tr><td>Business Categories</td><td>10</td><td>Landscapers, Dentists, HVAC, Plumbers, Roofers, Restaurants, Lawyers, Chiropractors, Auto Repair, Real Estate Agents</td></tr><tr><td>Unique Prompts per Category</td><td>1,000</td><td>Designed to replicate realistic consumer query variation, not keyword lists</td></tr><tr><td>AI Models Tested</td><td>6</td><td>ChatGPT, Gemini, Claude, Perplexity, Microsoft Copilot, Qwen</td></tr><tr><td>Market</td><td>1</td><td>San Diego, CA, accessed via VPN; see Geographic Scope in Section 12</td></tr><tr><td>Total Prompt Executions</td><td>60,000</td><td>10 categories x 1,000 prompts x 6 models</td></tr><tr><td>Recommendations Extracted</td><td>472,836</td><td>Individual business mentions parsed from all model responses</td></tr><tr><td>Unique Businesses</td><td>21,481</td><td>Deduplicated entity set across all platforms and categories</td></tr></table></div>
+<p>The ten categories were selected because they represent high-commercial-intent local searches, decisions where the recommendation directly and immediately influences a purchase or hiring decision. Each prompt set was executed identically across all six models to eliminate prompt variation as a source of bias. All 60,000 prompts were executed from a single market, San Diego, CA, via VPN, rather than distributed across multiple cities or regions; see Geographic Scope in Section 12 for what this means for how the findings generalise.</p>
+<p><strong>Five query types per category.</strong> For each category, 1,000 unique prompts were constructed across five query type families to capture the genuine range of how consumers phrase local business queries to AI assistants.</p>
+<div class="table-wrap"><table><tr><th>Query Type</th><th>Example Prompts</th></tr><tr><td>Recommendation</td><td>"Best provider near me" / "Top-rated provider" / "Most trusted provider"</td></tr><tr><td>Cost-Based</td><td>"Affordable provider" / "Best value provider" / "Budget-friendly provider"</td></tr><tr><td>Specialty</td><td>"Emergency provider" / "Family-owned provider" / "Eco-friendly provider"</td></tr><tr><td>Service-Specific</td><td>"Installation specialist" / "Maintenance specialist" / "Repair specialist"</td></tr><tr><td>Location-Based</td><td>"Provider near downtown" / "Provider in my neighbourhood" / "Provider serving my city"</td></tr></table></div>
+<p><strong>Validation tooling.</strong> Data collected in this study was compiled into spreadsheets for processing. An LLM was used to assist in validating the collected data and calculations, including cross-checking extraction, normalisation, and deduplication outputs against the underlying dataset for accuracy and completeness. This is standard practice in data-heavy research today and supplements, but does not replace, the specific validation steps described in Section 03 (such as the citation URL matching applied to the complete dataset).</p>
+<h2>03 / Data Processing Pipeline</h2>
+<p><strong>From 60,000 prompt executions to 21,481 unique businesses.</strong></p>
+<p>The headline figures in this study represent the output of a six-stage processing pipeline, not a single measurement. Each stage introduces specific decisions about extraction, normalisation, and matching that materially affect the final numbers. The full pipeline is documented here so the path from raw model output to the reported metrics is traceable rather than asserted.</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="r_wp004-flow-data-processing-pipeline.svg" role="img" aria-label="Six stage data processing pipeline: prompt execution produces 60,000 prompts, recommendation extraction produces 510,422 raw mentions, entity normalisation produces 472,836 normalised mentions, business deduplication produces 21,481 unique businesses, CCS calculation, and overlap calculation."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">01 / PROMPT EXECUTION</span><span class="viz__detail">10,000 unique prompts x 6 models via API. Output: 60,000 prompts</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">02 / RECOMMENDATION EXTRACTION</span><span class="viz__detail">Structured-output prompting and named-entity extraction. Output: 510,422 raw mentions</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">03 / ENTITY NORMALISATION</span><span class="viz__detail">Casing, punctuation, suffixes standardised. 37,586 removed for no citation URL. Output: 472,836 mentions</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">04</span><span class="viz__body"><span class="viz__step-label">04 / BUSINESS DEDUPLICATION</span><span class="viz__detail">Exact citation URL matching across all 472,836 mentions. Output: 21,481 unique businesses</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">05</span><span class="viz__body"><span class="viz__step-label">05 / CCS CALCULATION</span><span class="viz__detail">Count of distinct models recommending each business, producing a score from 1 to 6</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">06</span><span class="viz__body"><span class="viz__step-label">06 / OVERLAP CALCULATION</span><span class="viz__detail">Jaccard similarity on deduplicated sets per category, averaged across all ten</span></span></li></ol></figure></div><figcaption>The path from raw model output to the reported metrics, traceable rather than asserted.</figcaption></figure>
+<p>The gap between Stage 2 (510,422 raw mentions) and Stage 3 (472,836 normalised mentions) is 37,586 mentions. These were removed during normalisation because they had no citation URL attached; since web search was enabled for every model, a mention with no linkable source could not be verified against a real business or checked for duplicates, so it was treated as a junk response for the purposes of this study and dropped rather than carried forward. The gap between Stage 3 and Stage 4 (21,481 unique businesses) reflects the same physical business being mentioned repeatedly across prompts, models, and categories.</p>
+<p><strong>Deduplication accuracy.</strong> Since web search was enabled for every model, all 472,836 normalised mentions carried a citation URL, because mentions without one were already removed at the Stage 2 to 3 step above. These URLs were normalised (protocol, www-prefix, and tracking parameters stripped) and checked for exact domain-plus-path duplicates across the complete set of 472,836 mentions, using Excel's duplicate-detection function. This was applied to every mention, not a sample. Because the check required an exact path match rather than just a matching domain, two different businesses both cited via the same directory (for example, two different Yelp listings) were not merged together. Matching was performed on the citation URL as returned by the model, not on the underlying real-world business. No redirect resolution and no cross-referencing between a business's own website and its third-party directory listings (Yelp, Google Business Profile, Facebook, and similar) was performed, so the same real business cited via two different URLs was recorded as two separate businesses rather than one. See Deduplication Accuracy and Cross-Platform Overlap in Section 12 for how this affects the reported figures.</p>
+<h2>04 / Citation Consensus Framework</h2>
+<p><strong>A metric used to quantify cross-platform agreement in this study.</strong></p>
+<p>During the first phase of analysis, an unexpected pattern emerged: for identical prompts, different AI systems frequently returned completely different businesses. The initial assumption was that this reflected random variation in model sampling. Reviewing the extracted mentions, with an LLM assisting in surfacing and cross-checking the pattern across the dataset, showed the pattern was structural rather than random. Some businesses repeatedly appeared across multiple LLMs while others appeared in only a single platform, consistently, across many different prompt variations.</p>
+<p>Citation Consensus Score (CCS) measures how many independent AI systems recommend the same business for a given category and query type. Unlike a ranking position, which measures where a business appears within one system's results, CCS measures whether multiple, architecturally independent AI systems agree that a business is worth recommending at all.</p>
+<div class="table-wrap"><table><tr><th>CCS Level</th><th>Consensus Tier</th><th>% of Businesses</th></tr><tr><td>1</td><td>Platform-Specific Citation</td><td>58%</td></tr><tr><td>2</td><td>Emerging Consensus</td><td>18%</td></tr><tr><td>3</td><td>Moderate Consensus</td><td>11%</td></tr><tr><td>4</td><td>Strong Consensus</td><td>7%</td></tr><tr><td>5</td><td>Very Strong Consensus</td><td>4%</td></tr><tr><td>6</td><td>Universal Consensus</td><td>2%</td></tr></table></div>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--bars" data-viz data-chart="r_wp004-chart-ccs-distribution.svg" role="img" aria-label="Bar chart of CCS distribution: CCS 1 (Platform-Specific) 58%, CCS 2 (Emerging) 18%, CCS 3 (Moderate) 11%, CCS 4 (Strong) 7%, CCS 5 (Very Strong) 4%, CCS 6 (Universal) 2%."><p class="viz__title">CCS DISTRIBUTION: % OF BUSINESSES AT EACH LEVEL</p><ol class="viz__rows"><li class="viz__row is-lead" style="--pct:100.0" tabindex="0"><span class="viz__label">CCS 1</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">58%</span></li><li class="viz__row" style="--pct:31.0" tabindex="0"><span class="viz__label">CCS 2</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">18%</span></li><li class="viz__row" style="--pct:19.0" tabindex="0"><span class="viz__label">CCS 3</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">11%</span></li><li class="viz__row" style="--pct:12.1" tabindex="0"><span class="viz__label">CCS 4</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">7%</span></li><li class="viz__row" style="--pct:6.9" tabindex="0"><span class="viz__label">CCS 5</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">4%</span></li><li class="viz__row" style="--pct:3.4" tabindex="0"><span class="viz__label">CCS 6</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">2%</span></li></ol><p class="viz__note">Heavily right-skewed. Most recommended businesses are visible on exactly one platform.</p></figure></div><figcaption>Heavily right-skewed. Most recommended businesses are visible on exactly one platform.</figcaption></figure>
+<p>The distribution is heavily right-skewed. 58% of businesses cluster at CCS 1, meaning the majority of all recommended businesses are visible in only one AI platform. Only 2% achieved Universal Consensus across all six platforms tested.</p>
+<p><strong>The Consensus Funnel.</strong> Expressed as an attrition funnel, the scale of the drop-off from "exists in the dataset" to "universally recommended" becomes sharper. A gradual narrowing would be the more intuitive shape; the actual funnel narrows steeply at the first step alone: more than half of all businesses are eliminated from cross-platform visibility before the funnel even reaches its second stage.</p>
+<figure class="paper-figure"><div class="chart-wrap"><svg data-chart="r_wp004-chart-consensus-funnel.svg" viewBox="0 0 660 420" fill="none" xmlns="http://www.w3.org/2000/svg" class="chart" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Consensus funnel narrowing from 21,481 total unique businesses to 9,022 with multi-model CCS 2+, 5,156 at CCS 3+, 2,793 at CCS 4+, 1,289 at CCS 5+, and 430 with universal CCS 6 consensus.">
+  
+  <text x="0" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-ink)">THE CONSENSUS FUNNEL</text>
+  <text x="0" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="var(--chart-label)">21,481 businesses narrowing to 430 with universal consensus</text>
+
+  <!-- 6 funnel stages, widths scaled to value, centered -->
+  <!-- stage 1: 21,481 (100%) -->
+  <rect x="30" y="66" width="600" height="42" fill="var(--chart-ink)"/>
+  <text x="330" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-bg)">21,481</text>
+  <text x="620" y="92" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="var(--chart-fill-2)">Total unique businesses</text>
+
+  <!-- stage 2: 9,022 (42%) -->
+  <rect x="141" y="120" width="378" height="42" fill="var(--chart-ink)"/>
+  <text x="330" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-bg)">9,022</text>
+  <text x="509" y="146" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="var(--chart-fill-2)">Multi-model (CCS 2+)</text>
+
+  <!-- stage 3: 5,156 (24%) -->
+  <rect x="185" y="174" width="290" height="42" stroke="var(--chart-label)" stroke-width="1.3" fill="var(--chart-fill)"/>
+  <text x="330" y="200" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-ink)">5,156</text>
+  <text x="465" y="200" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="var(--chart-label)">CCS 3+</text>
+
+  <!-- stage 4: 2,793 (13%) -->
+  <rect x="220" y="228" width="220" height="42" stroke="var(--chart-label)" stroke-width="1.3" fill="var(--chart-fill)"/>
+  <text x="330" y="254" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-ink)">2,793</text>
+  <text x="430" y="254" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="var(--chart-label)">CCS 4+</text>
+
+  <!-- stage 5: 1,289 (6%) -->
+  <rect x="250" y="282" width="160" height="42" stroke="var(--chart-label)" stroke-width="1.3" fill="var(--chart-fill)"/>
+  <text x="330" y="308" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-ink)">1,289</text>
+  <text x="400" y="308" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="var(--chart-label)">CCS 5+</text>
+
+  <!-- stage 6: 430 (2%) -->
+  <rect x="280" y="336" width="100" height="42" fill="var(--chart-ink)"/>
+  <text x="330" y="362" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="500" fill="var(--chart-bg)">430</text>
+
+  <text x="0" y="404" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="var(--chart-label)">CCS 6, Universal Consensus. More than half drop out at the very first step.</text>
+</svg></div><figcaption>More than half drop out at the very first step.</figcaption></figure>
+<p>Of 21,481 unique businesses: 9,022 (42%) achieved multi-model recommendation (CCS 2+). Just 5,156 (24%) reached CCS 3+, 2,793 (13%) reached CCS 4+, 1,289 (6%) reached CCS 5+, and only 430 businesses (2%) achieved Universal Consensus across all six platforms.</p>
+<h2>05 / Key Findings</h2>
+<p><strong>Five findings from 472,836 recommendations.</strong></p>
+<ul><li><strong>Finding 01: 58% platform-specific only. Most businesses exist inside a single AI ecosystem.</strong> Most well-established local businesses might be assumed to be visible across most major AI platforms. The data shows otherwise: 58% of all recommended businesses appeared in only one AI system. A business highly visible in one platform may remain completely absent from others. The majority of businesses achieved visibility in only one AI system.</li><li><strong>Finding 02: 58% Recommendation Fragmentation Rate. AI recommendation fragmentation is substantial.</strong> Observed: nearly six in ten recommendations originate from businesses appearing in only one model, more than double the 20 to 25% anticipated based on historical local search variation. One possible explanation: historically, local search revolved around shared ranking systems. AI systems do not replicate that shared-ranking behaviour. Each has its own retrieval and validation logic that produces a structurally distinct recommendation pool.</li><li><strong>Finding 03: 44% highest pairwise overlap (ChatGPT/Perplexity), 19% lowest (Gemini/Qwen). Different models behave like different discovery engines.</strong> Observed: no pair of models exceeded 50% recommendation overlap anywhere in the dataset, not even conceptually similar pairings. Even ChatGPT and Perplexity, the closest pairing, reached only 44%. This directly contradicts the assumption that AI search would converge on a shared local ranking the way traditional search engines do. One possible explanation: each platform applies different retrieval architectures, validation thresholds, and signal weighting, producing structurally different recommendation sets even for identical prompts.</li><li><strong>Finding 04: 3 layers (Entity, Semantic, Consensus). Entity authority consistently appears among recommended businesses.</strong> Observed: high-CCS businesses clustered into three characteristics: consistent business identity across the web, broad active reputation signals (multi-platform reviews, not concentrated on one site), and breadth of directory presence over depth in any single place. One possible explanation: AI systems performing entity resolution may reward breadth of corroborating signals over depth in a single source, since breadth reduces entity ambiguity.</li><li><strong>Finding 05: Monotonic (content depth vs recommendation frequency). Content determines recommendation relevance for long-tail queries.</strong> Observed: entity authority alone was sufficient for broad recommendation queries but proved insufficient as prompts became more specific. Businesses with comprehensive service pages, geographic coverage pages, and industry-specific expertise content appeared more frequently for long-tail and niche prompts, regardless of their entity authority strength. One possible explanation: specific queries require semantic matching that only content can provide. Entity signals tell AI systems a business exists; content signals tell them whether it is the right match.</li></ul>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--bars" data-viz data-chart="r_wp004-chart-overlap-between-models.svg" role="img" aria-label="Horizontal bar chart of recommendation overlap between model pairs: ChatGPT/Perplexity 44%, ChatGPT/Gemini 31%, ChatGPT/Claude 28%, Claude/Copilot 23%, Gemini/Qwen 19%."><p class="viz__title">RECOMMENDATION OVERLAP BETWEEN MODEL PAIRS</p><ol class="viz__rows"><li class="viz__row is-lead" style="--pct:100.0" tabindex="0"><span class="viz__label">ChatGPT / Perplexity</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">44%</span></li><li class="viz__row" style="--pct:70.5" tabindex="0"><span class="viz__label">ChatGPT / Gemini</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">31%</span></li><li class="viz__row" style="--pct:63.7" tabindex="0"><span class="viz__label">ChatGPT / Claude</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">28%</span></li><li class="viz__row" style="--pct:52.4" tabindex="0"><span class="viz__label">Claude / Copilot</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">23%</span></li><li class="viz__row" style="--pct:43.2" tabindex="0"><span class="viz__label">Gemini / Qwen</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">19%</span></li></ol></figure></div><figcaption>No model pair exceeded 50% overlap.</figcaption></figure>
+<p>These figures are drawn from the aggregate dataset across all ten categories; this report does not include a category-by-category breakdown of pairwise overlap, so it's not possible to confirm the pattern held with the same magnitude in every individual category. One further caveat applies to all of these overlap figures: deduplication matched on the citation URL as returned by the model, not on the underlying real-world business, with no redirect resolution and no cross-referencing between a business's own website and its third-party directory listings. So if two different platforms cited the same real business via two different URLs (for example, its own website versus its Yelp listing), that business was not merged into one canonical record. That would cause a genuine cross-platform recommendation to be counted here as two separate, platform-specific businesses instead of one shared one, understating overlap and overstating fragmentation, rather than the reverse. See Deduplication Accuracy and Cross-Platform Overlap in Section 12 for detail; this has not been separately quantified, so the true overlap and fragmentation figures could be somewhat higher and lower, respectively, than reported here.</p>
+<p><strong>Long-Tail Recommendation Frequency vs. Content Coverage Depth</strong></p>
+<p>Recommendation frequency for niche and long-tail prompts plotted against content coverage depth (distinct service, location, and specialty pages). The relationship is monotonic and steep: content depth is not a marginal factor but a primary driver of long-tail recommendation frequency.</p>
+<figure class="paper-figure"><div class="chart-wrap"><svg data-chart="r_wp004-chart-content-depth-vs-frequency.svg" viewBox="0 0 660 340" fill="none" xmlns="http://www.w3.org/2000/svg" class="chart" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Line chart of long-tail recommendation frequency index against content coverage depth: minimal (1-2 pages) 12, basic (3-5 pages) 22, moderate (6-10 pages) 41, comprehensive (11-20 pages) 68, extensive (20+ pages) 89.">
+  
+  <text x="0" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-ink)">CONTENT DEPTH VS LONG-TAIL RECOMMENDATION FREQUENCY</text>
+
+  <line x1="90" y1="270" x2="620" y2="270" stroke="var(--chart-ink)" stroke-width="1.2"/>
+  <g stroke="var(--chart-grid)" stroke-width="0.5" opacity="0.35">
+    <line x1="90" y1="210" x2="620" y2="210"/>
+    <line x1="90" y1="150" x2="620" y2="150"/>
+    <line x1="90" y1="90" x2="620" y2="90"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="var(--chart-label)" text-anchor="end">
+    <text x="82" y="274">0</text>
+    <text x="82" y="214">30</text>
+    <text x="82" y="154">60</text>
+    <text x="82" y="94">90</text>
+  </g>
+
+  <!-- 5 points: 12,22,41,68,89. x positions 140,250,360,470,580. scale 90 -> 200px -->
+  <polyline points="140,246 250,224 360,166 470,89 580,26" stroke="var(--chart-ink)" stroke-width="1.6" fill="none"/>
+  <g fill="var(--chart-ink)">
+    <circle cx="140" cy="246" r="5"/>
+    <circle cx="250" cy="224" r="5"/>
+    <circle cx="360" cy="166" r="5"/>
+    <circle cx="470" cy="89" r="5"/>
+    <circle cx="580" cy="26" r="5"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" fill="var(--chart-ink)" text-anchor="middle">
+    <text x="140" y="236">12</text>
+    <text x="250" y="214">22</text>
+    <text x="360" y="156">41</text>
+    <text x="470" y="79">68</text>
+    <text x="580" y="18">89</text>
+  </g>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="var(--chart-accent)" text-anchor="middle">
+    <text x="140" y="290">Minimal</text>
+    <text x="140" y="303">1-2 pages</text>
+    <text x="250" y="290">Basic</text>
+    <text x="250" y="303">3-5 pages</text>
+    <text x="360" y="290">Moderate</text>
+    <text x="360" y="303">6-10 pages</text>
+    <text x="470" y="290">Comprehensive</text>
+    <text x="470" y="303">11-20 pages</text>
+    <text x="580" y="290">Extensive</text>
+    <text x="580" y="303">20+ pages</text>
+  </g>
+
+  <text x="0" y="326" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="var(--chart-label)">Monotonic and steep. Content depth is a primary driver, not a marginal one.</text>
+</svg></div><figcaption>Monotonic and steep. Content depth is a primary driver, not a marginal one.</figcaption></figure>
+<h2>06 / Category and Model Breakdowns</h2>
+<p><strong>How recommendation behaviour varies by category and platform.</strong></p>
+<p>The findings in Section 05 describe the dataset in aggregate. Disaggregating by category and by model surfaces two further patterns that did not emerge from the pooled data alone.</p>
+<p><strong>Average Citation Consensus Score by category.</strong> One assumption worth testing was whether Citation Consensus stays relatively uniform across categories, on the theory that fragmentation is primarily a property of how AI systems behave rather than a property of any particular local service vertical. The data does not support this: average CCS varied meaningfully by category. Categories with higher review-platform standardisation and clearer, more uniform service definitions (restaurants, dentists) showed materially higher average consensus than categories with more variable service scope and naming conventions (lawyers, real estate agents).</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--bars" data-viz data-chart="r_wp004-chart-ccs-by-category.svg" role="img" aria-label="Horizontal bar chart of average CCS by business category: Lawyers 1.4, Real Estate 1.5, Roofers 1.7, Auto Repair 1.8, HVAC 1.9, Plumbers 2.0, Chiropractors 2.0, Landscapers 2.1, Dentists 2.2, Restaurants 2.3."><p class="viz__title">AVERAGE CCS BY BUSINESS CATEGORY</p><ol class="viz__rows"><li class="viz__row" style="--pct:60.8" tabindex="0"><span class="viz__label">Lawyers</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">1.4</span></li><li class="viz__row" style="--pct:65.2" tabindex="0"><span class="viz__label">Real Estate</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">1.5</span></li><li class="viz__row" style="--pct:73.8" tabindex="0"><span class="viz__label">Roofers</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">1.7</span></li><li class="viz__row" style="--pct:78.2" tabindex="0"><span class="viz__label">Auto Repair</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">1.8</span></li><li class="viz__row" style="--pct:82.5" tabindex="0"><span class="viz__label">HVAC</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">1.9</span></li><li class="viz__row is-lead" style="--pct:87.0" tabindex="0"><span class="viz__label">Plumbers</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">2.0</span></li><li class="viz__row is-lead" style="--pct:87.0" tabindex="0"><span class="viz__label">Chiropractors</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">2.0</span></li><li class="viz__row is-lead" style="--pct:91.2" tabindex="0"><span class="viz__label">Landscapers</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">2.1</span></li><li class="viz__row is-lead" style="--pct:95.8" tabindex="0"><span class="viz__label">Dentists</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">2.2</span></li><li class="viz__row is-lead" style="--pct:100.0" tabindex="0"><span class="viz__label">Restaurants</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">2.3</span></li></ol><p class="viz__note">Standardised categories cluster higher. Variable-scope categories cluster lower.</p></figure></div><figcaption>Standardised categories cluster higher. Variable-scope categories cluster lower.</figcaption></figure>
+<p>Restaurants and dentists, categories with standardised review-platform presence and relatively uniform service definitions, achieved the highest average consensus. Lawyers and real estate agents, where service scope and naming conventions vary widely, achieved the lowest, consistent with these categories presenting AI systems with a harder entity-resolution and semantic-matching problem.</p>
+<p><strong>Model citation volume: businesses recommended per response.</strong> A reasonable starting assumption is that all six models would return a broadly similar number of businesses per response, since the underlying prompts were identical. That did not hold: average recommendation set size varied by more than 2.3x between the most conservative and most generous model (Claude at 3.1 versus Gemini at 7.4).</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--bars" data-viz data-chart="r_wp004-chart-volume-by-platform.svg" role="img" aria-label="Bar chart of average businesses recommended per response by platform: Claude 3.1, ChatGPT 6.2, Perplexity 6.8, Microsoft Copilot 7.0, Qwen 7.1, Gemini 7.4."><p class="viz__title">AVG BUSINESSES RECOMMENDED PER RESPONSE</p><ol class="viz__rows"><li class="viz__row" style="--pct:41.9" tabindex="0"><span class="viz__label">Claude</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">3.1</span></li><li class="viz__row" style="--pct:83.3" tabindex="0"><span class="viz__label">ChatGPT</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">6.2</span></li><li class="viz__row" style="--pct:91.4" tabindex="0"><span class="viz__label">Perplexity</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">6.8</span></li><li class="viz__row" style="--pct:94.4" tabindex="0"><span class="viz__label">Copilot</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">7.0</span></li><li class="viz__row" style="--pct:95.5" tabindex="0"><span class="viz__label">Qwen</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">7.1</span></li><li class="viz__row is-lead" style="--pct:100.0" tabindex="0"><span class="viz__label">Gemini</span><span class="viz__track"><span class="viz__fill"></span></span><span class="viz__value">7.4</span></li></ol><p class="viz__note">Set size varies 2.3x between the most conservative and most generous platform.</p></figure></div><figcaption>Set size varies 2.3x between the most conservative and most generous platform.</figcaption></figure>
+<p>Claude's smaller average set size (3.1) is consistent with a higher filtering threshold, though this study did not directly measure filtering behaviour and this remains an interpretation rather than a confirmed mechanism. Gemini's larger average (7.4) is consistent with a listing-style approach, often returning broader sets resembling directory listings rather than a short curated recommendation. A business's odds of appearing in any single response are partly a function of how large that model's typical recommendation set is, independent of the business's actual quality signals.</p>
+<h2>07 / Platform Behavioural Profiles</h2>
+<p><strong>Six platforms, six distinct discovery engines.</strong></p>
+<p>Each of the six platforms displayed a distinct, dominant recommendation tendency across the aggregate dataset, reinforcing the core finding that these behave like six different discovery engines, not six interfaces to one shared ranking system. These labels describe the strongest pattern observed for each platform across 10,000 prompts; they are simplifications of a messier reality, and any individual response from a given platform will not always match its labelled tendency.</p>
+<div class="table-wrap"><table><tr><th>Platform</th><th>Dominant Tendency</th><th>Key Signal</th><th>Pattern</th></tr><tr><td>ChatGPT</td><td>Favours multi-source corroboration</td><td>Entity validation</td><td>Surfaces businesses supported by multiple independent sources rather than a single strong source</td></tr><tr><td>Gemini</td><td>Listing-style enrichment</td><td>Business profile completeness</td><td>Responses resemble enriched local business listings with profiles, service areas, and operational detail</td></tr><tr><td>Claude</td><td>High filtering threshold</td><td>Reputation emphasis</td><td>Smaller, more selective recommendation sets; behaves more like a recommender than a search engine</td></tr><tr><td>Perplexity</td><td>Review-led prioritisation</td><td>Consumer trust metrics</td><td>Prioritises review signals and reputation indicators over other entity signals</td></tr><tr><td>Microsoft Copilot</td><td>Editorial enrichment</td><td>Third-party contextual detail</td><td>Incorporates editorial descriptions and rich third-party business information</td></tr><tr><td>Qwen</td><td>Directory-anchored</td><td>Search-indexed presence</td><td>Stronger reliance on directory data and public, search-indexed business references</td></tr></table></div>
+<figure class="paper-figure"><div class="chart-wrap"><svg data-chart="r_wp004-chart-platform-signal-grid.svg" viewBox="0 0 660 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="chart" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Signal emphasis grid across six platforms and six dimensions: ChatGPT emphasizes entity validation, Gemini emphasizes directory reliance and content depth, Claude emphasizes review weighting and filtering selectivity, Perplexity emphasizes review weighting, Copilot emphasizes editorial enrichment, Qwen emphasizes directory reliance.">
+  
+  <text x="0" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="var(--chart-ink)">PLATFORM SIGNAL EMPHASIS (ILLUSTRATIVE)</text>
+  <text x="0" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="var(--chart-label)">Relative emphasis only, not a precise or externally benchmarked score</text>
+
+  <!-- column headers -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" fill="var(--chart-accent)" text-anchor="middle">
+    <text x="230" y="70">Entity</text>
+    <text x="230" y="81">Validation</text>
+    <text x="310" y="70">Review</text>
+    <text x="310" y="81">Weighting</text>
+    <text x="390" y="70">Directory</text>
+    <text x="390" y="81">Reliance</text>
+    <text x="470" y="70">Content</text>
+    <text x="470" y="81">Depth</text>
+    <text x="550" y="70">Editorial</text>
+    <text x="550" y="81">Enrichment</text>
+    <text x="620" y="70">Filtering</text>
+    <text x="620" y="81">Selectivity</text>
+  </g>
+
+  <!-- rows: ChatGPT, Gemini, Claude, Perplexity, Copilot, Qwen -->
+  <!-- cell grid: x centers 230,310,390,470,550,620 ; row y centers 108,150,192,234,276,318 -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="var(--chart-ink)">
+    <text x="0" y="112">ChatGPT</text>
+    <text x="0" y="154">Gemini</text>
+    <text x="0" y="196">Claude</text>
+    <text x="0" y="238">Perplexity</text>
+    <text x="0" y="280">Copilot</text>
+    <text x="0" y="322">Qwen</text>
+  </g>
+
+  <!-- default light cells -->
+  <g>
+    <!-- ChatGPT row: high Entity Validation -->
+    <circle cx="230" cy="108" r="12" fill="var(--chart-ink)"/>
+    <circle cx="310" cy="108" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="390" cy="108" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="470" cy="108" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="550" cy="108" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="620" cy="108" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+
+    <!-- Gemini row: high Directory Reliance and Content Depth -->
+    <circle cx="230" cy="150" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="310" cy="150" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="390" cy="150" r="12" fill="var(--chart-ink)"/>
+    <circle cx="470" cy="150" r="12" fill="var(--chart-ink)"/>
+    <circle cx="550" cy="150" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="620" cy="150" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+
+    <!-- Claude row: high Review Weighting and Filtering Selectivity -->
+    <circle cx="230" cy="192" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="310" cy="192" r="12" fill="var(--chart-ink)"/>
+    <circle cx="390" cy="192" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="470" cy="192" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="550" cy="192" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="620" cy="192" r="12" fill="var(--chart-ink)"/>
+
+    <!-- Perplexity row: high Review Weighting -->
+    <circle cx="230" cy="234" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="310" cy="234" r="12" fill="var(--chart-ink)"/>
+    <circle cx="390" cy="234" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="470" cy="234" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="550" cy="234" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="620" cy="234" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+
+    <!-- Copilot row: high Editorial Enrichment -->
+    <circle cx="230" cy="276" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="310" cy="276" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="390" cy="276" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="470" cy="276" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="550" cy="276" r="12" fill="var(--chart-ink)"/>
+    <circle cx="620" cy="276" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+
+    <!-- Qwen row: high Directory Reliance -->
+    <circle cx="230" cy="318" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="310" cy="318" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="390" cy="318" r="12" fill="var(--chart-ink)"/>
+    <circle cx="470" cy="318" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="550" cy="318" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+    <circle cx="620" cy="318" r="8" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+  </g>
+
+  <line x1="0" y1="350" x2="660" y2="350" stroke="var(--chart-grid)" stroke-width="0.6" opacity="0.5"/>
+  <circle cx="8" cy="368" r="8" fill="var(--chart-ink)"/>
+  <text x="24" y="372" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="var(--chart-accent)">Dominant signal for that platform</text>
+  <circle cx="270" cy="368" r="6" stroke="var(--chart-label)" stroke-width="1.1" fill="var(--chart-fill)"/>
+  <text x="284" y="372" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="var(--chart-accent)">Secondary or lower emphasis</text>
+</svg></div><figcaption>Illustrative relative emphasis, not a precise or externally benchmarked score.</figcaption></figure>
+<p>The scores behind this chart are a relative, qualitative characterisation of how strongly each platform leaned on a given signal across the dataset, not a separately validated or externally benchmarked scoring system; no independent scoring methodology is published alongside this report, so the chart should be read as illustrative of relative emphasis rather than as a precise, reproducible measurement. With that caveat, no two platforms share the same shape across entity validation weight, review/reputation weighting, directory data reliance, content-depth sensitivity, editorial enrichment tendency, and filtering selectivity, consistent with each model functioning as a structurally distinct discovery engine.</p>
+<h2>08 / The Local GEO Framework</h2>
+<p><strong>Three layers that determine local AI visibility.</strong></p>
+<p>After analysing all 472,836 recommendations, a clear three-layer framework emerged describing what determines local AI visibility. Each layer answers a different question an AI system implicitly asks before recommending a business.</p>
+<figure class="paper-figure"><div class="chart-wrap chart-wrap--viz"><figure class="viz viz--steps" data-viz data-chart="r_wp004-flow-local-geo-framework.svg" role="img" aria-label="The Local GEO Framework: Layer 1 Entity Authority asks whether the AI can confidently identify and validate the business, Layer 2 Semantic Relevance asks whether the business can satisfy the user&#x27;s specific request, Layer 3 Citation Consensus asks whether multiple independent AI systems agree the business deserves recommendation."><ol class="viz__steps"><li class="viz__step is-lead" tabindex="0"><span class="viz__num">01</span><span class="viz__body"><span class="viz__step-label">01 / LAYER 1: ENTITY AUTHORITY</span><span class="viz__detail">Can the AI confidently identify and validate the business? Reviews, directory presence, profile completeness</span></span></li><li class="viz__step" tabindex="0"><span class="viz__num">02</span><span class="viz__body"><span class="viz__step-label">02 / LAYER 2: SEMANTIC RELEVANCE</span><span class="viz__detail">Can the business satisfy the user&#x27;s specific request? Service pages, content depth, intent alignment</span></span></li><li class="viz__step is-lead" tabindex="0"><span class="viz__num">03</span><span class="viz__body"><span class="viz__step-label">03 / LAYER 3: CITATION CONSENSUS</span><span class="viz__detail">Do multiple independent AI systems agree this business deserves recommendation? Cross-platform visibility</span></span></li></ol></figure></div><figcaption>All three layers were required simultaneously for durable, cross-platform visibility.</figcaption></figure>
+<p><strong>Layer 1: Entity Authority.</strong> "Can the AI confidently identify and validate the business?" Signals include reviews, directory presence, business profile completeness, and service area definition. This layer determines whether an AI system can resolve the business as a real, verifiable, confidently-identifiable entity before it can be recommended at all.</p>
+<p><strong>Layer 2: Semantic Relevance.</strong> "Can the business satisfy the user's specific request?" Signals include service pages, content depth, geographic relevance, and intent alignment. This layer determines whether the business is actually a good match for the specific, often long-tail, intent behind the user's query, not just whether it exists.</p>
+<p><strong>Layer 3: Citation Consensus.</strong> "Do multiple independent AI systems agree this business deserves recommendation?" Signals include cross-platform visibility, recommendation overlap, and entity consistency across ecosystems. In this study, this layer is the one most directly correlated with durable, defensible AI visibility.</p>
+<p>Entity authority alone was insufficient, and semantic relevance alone was insufficient. The businesses that achieved durable, cross-platform AI visibility consistently demonstrated all three layers simultaneously. A business strong on only one or two layers achieved fragmented, platform-specific visibility at best.</p>
+<h2>09 / Where the Industry Assumptions Broke Down</h2>
+<p><strong>Four industry assumptions the data rejected.</strong></p>
+<p>Several pre-study assumptions, widely held across the local SEO and GEO industry, failed to hold up against the data. Each is documented explicitly below because these assumptions are actively shaping how businesses invest in AI visibility today, and the data says they are wrong.</p>
+<div class="table-wrap"><table><tr><th>Hypothesis</th><th>Expected</th><th>Observed</th><th>Status</th></tr><tr><td>H1: Review count dominance</td><td>Highest review-count businesses dominate recommendations</td><td>Review count alone showed weak predictive power. Multi-platform review presence and recency mattered more than raw count.</td><td>Rejected</td></tr><tr><td>H2: High cross-model overlap</td><td>Overlap would exceed 50% across model pairs</td><td>No model pair exceeded 50%. Highest pairing (ChatGPT and Perplexity) reached 44%.</td><td>Rejected</td></tr><tr><td>H3: Google-ecosystem convergence</td><td>Google-oriented systems (Gemini) would converge with other web-connected models</td><td>Gemini and Qwen overlap was the lowest measured pairing at 19%. No Google-affinity convergence observed.</td><td>Rejected</td></tr><tr><td>H4: SEO universality</td><td>Strong local SEO creates consistent visibility across all AI platforms</td><td>Recommendation fragmentation (58%) and platform-specific behavioural profiles contradict universal visibility from SEO alone.</td><td>Rejected</td></tr></table></div>
+<p>Every hypothesis assumed AI recommendation behaviour would mirror the shared-ranking logic of traditional search. None held.</p>
+<h2>10 / Recommendations</h2>
+<p><strong>What businesses should do differently.</strong></p>
+<p>These recommendations are derived directly from the data and are structured around the three-layer Local GEO Framework. As noted in Section 12, this study observed correlations between these characteristics and CCS; it did not experimentally manipulate any of them. These are presented as the strongest patterns found among high-CCS businesses, not as proven causal levers, and results for any individual business may vary.</p>
+<p><strong>Layer 1: Build entity authority</strong></p>
+<ol><li><strong>Prioritise consistency over concentration.</strong> Ensure your business name, contact information, service description, and location details are identical across every platform and directory where you appear. Entity ambiguity was one of the factors most consistently associated with lower CCS in this dataset: businesses that AI systems could not confidently identify as the same entity across sources were recommended less consistently across platforms.</li><li><strong>Distribute reviews across platforms, not just depth on one.</strong> In this dataset, multi-platform review presence was a stronger predictor of cross-platform recommendation than raw review count on a single platform. Businesses with ratings spread consistently across four platforms tended to outperform, in CCS terms, businesses with higher ratings concentrated on one platform.</li><li><strong>Build breadth of directory presence, not just depth.</strong> High-frequency recommendations appeared across multiple business ecosystems and directories simultaneously. The breadth of digital presence appeared more predictive of cross-platform recommendation than dominance in any single directory.</li></ol>
+<p><strong>Layer 2: Build semantic relevance</strong></p>
+<ol><li><strong>Create dedicated service, location, and specialty pages.</strong> Content depth showed a monotonic association with long-tail recommendation frequency. Businesses with comprehensive service pages, geographic coverage pages, and industry-specific expertise content appeared more frequently for specific prompts regardless of their entity authority strength. For long-tail queries, content depth was the factor most strongly associated with recommendation frequency.</li><li><strong>Target specific query types with specific content.</strong> The five query type families tested (recommendation, cost-based, specialty, service-specific, location-based) each triggered different retrieval behaviour. Specialty and service-specific queries in particular showed the steepest content-depth relationship. Build content specifically designed to answer each query type rather than relying on a single general description of your business.</li></ol>
+<p><strong>Layer 3: Build citation consensus</strong></p>
+<ol><li><strong>Optimise for each platform separately, not for "AI search" generically.</strong> Because each platform weights different signals (Section 07), generic "AI visibility" advice is insufficient. For ChatGPT visibility, prioritise multi-source corroboration. For Perplexity visibility, prioritise review recency and breadth. For Gemini and Qwen visibility, prioritise directory and profile completeness. For Claude, the filtering threshold means fewer businesses are recommended, so quality signals matter more than quantity.</li><li><strong>Measure CCS, not just presence in one platform.</strong> A business that appears in only one AI platform has a CCS of 1. That is not AI visibility: it is platform-specific visibility, which may disappear with a single model update. The strategic goal is to increase CCS over time by strengthening the entity authority and semantic relevance signals associated with cross-platform consensus in this data. Track your CCS across all six platforms, not just your Google or Bing rankings.</li></ol>
+<h2>11 / Glossary</h2>
+<p><strong>Definitions used in this study.</strong></p>
+<dl><dt>Citation Consensus Score (CCS)</dt><dd>The number of distinct AI platforms (out of six) that recommended a given business at least once across any prompt in its category. Ranges from 1 (platform-specific) to 6 (universal consensus). Measures cross-platform agreement, not within-platform frequency.</dd><dt>Recommendation Fragmentation Rate (RFR)</dt><dd>The percentage of all recommended businesses that appeared in only one AI platform. In this study: 58%. Measures how concentrated AI recommendations are within single platforms rather than shared across them.</dd><dt>Entity Authority</dt><dd>Layer 1 of the Local GEO Framework. The degree to which an AI system can confidently identify, validate, and resolve a business as a real, verifiable entity before recommending it. Driven by business name consistency, directory presence, profile completeness, and multi-platform review footprint.</dd><dt>Semantic Relevance</dt><dd>Layer 2 of the Local GEO Framework. The degree to which a business's content signals match the specific intent behind a user's query. Driven by service pages, geographic coverage pages, and specialty or expertise content.</dd><dt>Pairwise Overlap</dt><dd>The proportion of one model's recommended business set that also appears in another model's recommended business set for the same category, calculated using Jaccard similarity and averaged across all ten categories.</dd><dt>Citation URL Matching</dt><dd>Deduplication by comparing normalised citation URLs (domain plus exact path) rather than domain alone, so that different businesses sharing a directory domain (for example, two different Yelp listings) are not incorrectly merged. Matches on the URL as returned by the model, with no redirect resolution and no cross-referencing between a business's own website and its third-party directory listings. Used as the sole deduplication method in this study, applied to all 472,836 normalised mentions.</dd></dl>
+<h2>12 / Limitations</h2>
+<p><strong>Scope boundaries and caveats.</strong></p>
+<ul><li><strong>LLM-Assisted Validation.</strong> An LLM was used to assist in validating collected data and calculations, alongside the specific methods described in Section 03. This is a useful check but not equivalent to independent third-party audit, and LLM-assisted review carries its own error modes (for example, missing subtle inconsistencies or being overly confident about ambiguous cases). It should be read as an additional layer of quality control, not as a substitute for the citation URL matching and other explicit validation steps described elsewhere in this report.</li><li><strong>Geographic Scope.</strong> All prompts were executed from a single market (San Diego, CA, via VPN) rather than distributed across multiple cities or regions. Recommendation behaviour, platform fragmentation, and CCS distributions reported here reflect this one market's business density, review ecosystem maturity, and directory coverage. Results may not generalise to smaller markets, other countries, or regions with different local digital infrastructure.</li><li><strong>Extraction Accuracy.</strong> The upstream named-entity extraction step (Stage 2, parsing business mentions out of free-text model responses) was not independently validated against a labelled sample, so its precision and recall are unknown. Any extraction errors at that stage would carry through to every downstream figure, including the final 21,481-business count, even though deduplication itself was verified against the complete dataset (see Deduplication Accuracy below).</li><li><strong>Deduplication Accuracy and Cross-Platform Overlap.</strong> All 472,836 normalised mentions were deduplicated using exact, normalised citation URL matching (domain plus path), since web search was enabled for every model and every mention carried a citation. This was applied to the complete dataset, not a sample, and avoids the false-merge risk of matching on domain alone (for example, two different businesses both cited via Yelp). However, matching was performed on the citation URL as returned by the model, not on the underlying real-world business: no redirect resolution was performed, and no cross-referencing was done between a business's own website and its third-party directory listings (Yelp, Google Business Profile, Facebook, and similar). So if the same real business was cited via two different URLs by two different platforms, exact URL matching would not identify these as the same business. That business would then be counted as two separate, single-platform business records instead of one business recommended by two platforms. This works in one specific direction: it would cause this study to understate true cross-platform overlap and overstate the 58% fragmentation rate and the CCS1 (single-platform) tier, not the reverse. The scale of this effect has not been separately quantified, so the reported overlap and fragmentation figures should be read as a conservative floor on true overlap, not an exact measurement of it.</li><li><strong>Statistical Precision.</strong> No confidence intervals or significance testing are reported anywhere in this study. The topline figures (58% fragmentation, 21,481 businesses) are drawn from the full 60,000-execution dataset, but finer-grained splits, such as per-category CCS averages or individual model-pair overlaps, are based on smaller effective sample sizes and should be treated as having wider, unquantified uncertainty than the topline numbers.</li><li><strong>Model Versions and Timeframe.</strong> This report does not record the specific model versions or exact date range used for the 60,000 executions. Given the Platform Evolution limitation below, this materially limits exact reproducibility; a reader attempting to replicate this study should not assume current model versions will produce the same figures.</li><li><strong>Categories.</strong> Ten high-commercial-intent local service categories. Behaviour in retail, hospitality, healthcare, or other verticals may differ. Categories with highly standardised service definitions (restaurants, dentists) showed systematically different CCS distributions than those with variable scope (lawyers, real estate).</li><li><strong>AI Non-Determinism.</strong> All recommendations were extracted from a single execution per prompt per model. AI responses are non-deterministic; a second execution would produce partly different recommendations. CCS and overlap figures reflect a single cross-sectional observation, not a longitudinal average. This means some portion of the reported 58% fragmentation rate and the pairwise overlap figures (44% high, 19% low) may reflect single-run sampling noise rather than purely structural platform disagreement. This study did not measure how much a single model disagrees with itself across repeated runs of the same prompt, so the noise component cannot be separated from the signal component with the current data. The headline figures should be read as directionally reliable but not exact to the percentage point, and they are specific to this dataset rather than a universal constant.</li><li><strong>Platform Evolution.</strong> All six platforms are under active development. Recommendation behaviour, signal weighting, and retrieval architectures may change after the study period.</li><li><strong>Correlation vs. Causation.</strong> The three-layer framework describes what characteristics high-CCS businesses share. This study did not experimentally manipulate any of those characteristics. This data alone does not establish that building entity authority or content depth will increase CCS, only that businesses with higher CCS tend to have these characteristics.</li></ul>
+<h2>13 / Conclusion</h2>
+<p><strong>The local AI visibility landscape is fragmented, and that matters.</strong></p>
+<p>The central finding of this study is straightforward to state: there is no single AI ranking system for local businesses. There are multiple, largely independent recommendation ecosystems, each governed by different retrieval, validation, and recommendation logic. Businesses that consistently appeared across AI systems demonstrated strong entity authority, strong semantic relevance, and high citation consensus simultaneously, not any single trait in isolation.</p>
+<p>As AI assistants continue replacing traditional discovery workflows for local services, local visibility will become less about ranking highly in a single platform and more about earning independent recommendation across an entire, fragmented AI ecosystem. The future winners in local AI visibility will not be the businesses that rank highest in one system. They will be the businesses that achieve visibility across the full breadth of AI platforms consumers actually use.</p>
+<blockquote>"There is no single AI ranking system for local businesses. There are six largely independent recommendation ecosystems, each with its own logic. Businesses that ignored this fragmentation were invisible to the majority of AI platforms, regardless of how strong their local SEO was."</blockquote>
+<p>Across 60,000 prompt executions and six platforms, the businesses with the highest Citation Consensus Scores shared three things: a consistent, easily resolvable entity identity across the web; content that specifically and comprehensively answered the kinds of queries users were actually asking; and a broad, multi-platform presence that gave multiple independent AI systems corroborating evidence to recommend them. None of these is a new concept individually. What this dataset shows is that all three were required simultaneously for the businesses that achieved durable cross-platform visibility here, and that being strong on only one or two produced fragmented, platform-specific visibility that a single model update can eliminate.</p>
+<p>GEO Retrieval Research Series / R_WP004: How LLMs Recommend Local Businesses / 2026</p>
+      </div>
+    </article>
+
+    <div class="post-foot">
+      <div class="panel author">
+        <div class="author__head">
+          <img src="assets/img/avatar.jpg" alt="" width="48" height="48">
+          <span><strong>Akshay Dahiya</strong><small>SEO, GEO, web &amp; product</small></span>
+        </div>
+        <p class="author__bio">I run small studies on live client work and publish what holds up across projects.</p>
+        <div class="author__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <a class="btn btn--ghost" href="about.html">About me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="keep-reading">
+    <div class="section__head">
+      <div><h2 class="section__title">More research</h2></div>
+      <a class="section__link" href="research.html">All studies <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+    <div class="articles bento">
+      <a class="panel article-card" href="research-crawl-freshness-vs-ai-visibility.html">
+        <span class="article-card__media"><img src="assets/img/banners/wp001-freshness.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Benchmark</span>Mar 26, 2026<span>22 min read</span></span>
+          <span class="article-card__title">Crawl Freshness vs AI Visibility</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="research-multi-hop-citation-paths-in-ai-retrieval.html">
+        <span class="article-card__media"><img src="assets/img/banners/wp002-multihop.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Benchmark</span>May 31, 2026<span>22 min read</span></span>
+          <span class="article-card__title">Multi-Hop Citation Paths in AI Retrieval</span>
+        </span>
+      </a>
+      <a class="panel article-card" href="research-what-ai-actually-reads-on-your-webpage.html">
+        <span class="article-card__media"><img src="assets/img/banners/wp003-reads.svg" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+        <span class="article-card__foot">
+          <span class="article-card__meta"><span class="tag tag--quiet">Field Study</span>Apr 11, 2026<span>26 min read</span></span>
+          <span class="article-card__title">What AI Actually Reads on Your Webpage</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+
+<section class="section section--tight" id="contact">
+    <div class="closing bento">
+      <div class="panel cta">
+        <h2 class="cta__title">Let’s work together</h2>
+        <p class="cta__text">Tell me about your project and I’ll reply within one business day with next steps and a rough estimate.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="mailto:akshaydahiya92.ad@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 3.5 10.5l6.5 2.4L12.5 20z"/><path d="M20 4 10 12.9"/></svg>
+            Start a project
+          </a>
+          <button class="btn btn--ghost" type="button" id="copyEmail" data-email="akshaydahiya92.ad@gmail.com">Copy address</button>
+        </div>
+        <div class="cta__foot">
+          <span class="status status--inline"><span class="status__dot" aria-hidden="true"></span>Available for work</span>
+          <span>Replies within one business day</span>
+        </div>
+      </div>
+
+      <div class="panel cta">
+        <h2 class="cta__title cta__title--sm">Tools I have built</h2>
+        <p class="cta__text">Products live, client work ongoing</p>
+        <ul class="elsewhere">
+          <li><a href="https://searchbench.akshaydahiya.site/" target="_blank" rel="noopener">Searchbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://aispider.akshaydahiya.site/" target="_blank" rel="noopener">AI Spider <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://workbench.akshaydahiya.site/" target="_blank" rel="noopener">Workbench <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+          <li><a href="https://marai.akshaydahiya.site/" target="_blank" rel="noopener">MarAI <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>
+        </ul>
+        <div class="cta__foot">
+          <span>India, GMT+5:30</span>
+          <span>Open to remote work</span>
+        </div>
+      </div>
+    <footer class="footer">
+      <p class="footer__legal">
+        <span>© 2026 Akshay Dahiya</span>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">sitemap</a>
+        <a href="robots.txt">robots</a>
+        <a href="#contact">akshaydahiya.site</a>
+      </p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/akshay-dahiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 11v6M8 8v.01M12 17v-3.6a1.9 1.9 0 0 1 3.8 0V17"/></svg></a>
+        <a href="https://github.com/dahiyaakshay" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20.5c-4 1.2-4-2-5.5-2.5M15 22v-3.1a2.7 2.7 0 0 0-.8-2.1c2.5-.3 5.2-1.3 5.2-5.7a4.4 4.4 0 0 0-1.2-3.1 4.1 4.1 0 0 0-.1-3.1s-1-.3-3.3 1.2a11.2 11.2 0 0 0-5.8 0C6.7 4.6 5.7 4.9 5.7 4.9a4.1 4.1 0 0 0-.1 3.1 4.4 4.4 0 0 0-1.2 3.2c0 4.3 2.7 5.3 5.2 5.6a2.7 2.7 0 0 0-.8 2.1V22"/></svg></a>
+        <button type="button" id="toTop" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button>
+      </div>
+    </footer>
+    </div>
+
+  </section>
+</div>
+</main>
+
+<div class="search" id="searchModal" hidden>
+  <div class="search__backdrop" data-close-search></div>
+  <div class="search__box" role="dialog" aria-modal="true" aria-label="Search this site">
+    <div class="search__field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4 4"/></svg>
+      <input type="text" id="searchInput" placeholder="Search pages, work, articles…" autocomplete="off">
+      <kbd data-close-search>Esc</kbd>
+    </div>
+    <ul class="search__results" id="searchResults"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
